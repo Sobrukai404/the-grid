@@ -1812,10 +1812,6 @@ body.tron-fx-off #tron-city {
   display: none;
 }
 
-#tron-hud.tron-dragging {
-  cursor: default;
-}
-
 #tron-hud header,
 #tron-hud footer {
   display: flex;
@@ -1832,7 +1828,13 @@ body.tron-fx-off #tron-city {
 }
 
 #tron-hud header {
-  cursor: default;
+  cursor: grab;
+  touch-action: none;
+}
+
+#tron-hud.tron-dragging,
+#tron-hud.tron-dragging header {
+  cursor: grabbing;
 }
 
 #tron-hud header .tron-title-bar {
@@ -2496,172 +2498,6 @@ body.tron-no-canvas #tron-canvas {
 .tron-toast-title {
   font-family: var(--tron-display) !important;
   font-synthesis: none;
-}
-
-[data-tron-disc-scheme="flynn"] .tron-shared-disc {
-  --disc-dark-metal: #111a25;
-  --disc-body-metal: #233240;
-  --disc-edge-metal: #3d5367;
-  --disc-reflection: #8ca0b0;
-  --disc-lens: #cbf5ff;
-}
-
-[data-tron-disc-scheme="quorra"] .tron-shared-disc {
-  --disc-dark-metal: #151b20;
-  --disc-body-metal: #334049;
-  --disc-edge-metal: #53616a;
-  --disc-reflection: #bac8ce;
-  --disc-lens: #f6ffff;
-}
-
-.tron-shared-disc > g {
-  display: none;
-}
-
-[data-tron-disc-scheme="flynn"] .tron-shared-disc > .disc-flynn {
-  display: inline;
-}
-
-[data-tron-disc-scheme="clu"] .tron-shared-disc > .disc-clu {
-  display: inline;
-}
-
-[data-tron-disc-scheme="rinzler"] .tron-shared-disc > .disc-rinzler {
-  display: inline;
-}
-
-[data-tron-disc-scheme="quorra"] .tron-shared-disc > .disc-quorra {
-  display: inline;
-}
-
-[data-tron-disc-scheme="sierra"] .tron-shared-disc > .disc-sierra {
-  display: inline;
-}
-
-[data-tron-disc-scheme="ares"] .tron-shared-disc > .disc-ares {
-  display: inline;
-}
-
-[data-tron-disc-scheme="thorne"] .tron-shared-disc > .disc-thorne {
-  display: inline;
-}
-
-[data-tron-disc-scheme="abraxas"] .tron-shared-disc > .disc-abraxas {
-  display: inline;
-}
-
-[data-tron-disc-scheme="yori"] .tron-shared-disc > .disc-yori {
-  display: inline;
-}
-
-.tron-disc {
-  padding: 0;
-  border: 0;
-  background: none;
-  box-shadow: none;
-}
-
-.tron-rotor {
-  background: none;
-  box-shadow: none;
-  animation: none !important;
-  isolation: isolate;
-}
-
-.tron-rotor::before {
-  content: none;
-}
-
-@property --tron-disc-angle {
-  syntax: "<angle>";
-  inherits: true;
-  initial-value: 0deg;
-}
-
-@keyframes tron-disc-rotate {
-  to {
-    --tron-disc-angle: 360deg;
-  }
-}
-
-.tron-shared-disc {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  color: var(--grid-light);
-  filter: drop-shadow(0 0 4px var(--grid-light));
-  pointer-events: none;
-  animation: tron-disc-rotate 14s linear infinite paused;
-  transform: rotate(var(--tron-disc-angle));
-  transform-origin: center;
-}
-
-.tron-rotor,
-.tron-npv-disc {
-  --tron-disc-art-size: 49%;
-  --tron-disc-art-inset: calc((100% - var(--tron-disc-art-size)) / 2);
-}
-
-.tron-rotor img,
-.tron-npv-disc > .tron-npv-art {
-  width: var(--tron-disc-art-size);
-  height: var(--tron-disc-art-size);
-  border-radius: 50%;
-  object-fit: cover;
-  box-shadow: 0 0 0 2px #000;
-  filter: saturate(0.8) contrast(1.1);
-  z-index: 2;
-}
-
-.tron-npv-disc > .tron-npv-art {
-  position: absolute !important;
-  inset: var(--tron-disc-art-inset);
-  width: var(--tron-disc-art-size) !important;
-  height: var(--tron-disc-art-size) !important;
-  border-radius: 50% !important;
-  transform: none !important;
-  animation: none !important;
-}
-
-.tron-rotor::after,
-.tron-npv-disc::after {
-  content: "";
-  position: absolute;
-  inset: var(--tron-disc-art-inset);
-  border-radius: 50%;
-  z-index: 3;
-  pointer-events: none;
-  background: repeating-linear-gradient(0deg, #0004 0 1px, transparent 1px 4px);
-}
-
-.tron-playing .tron-shared-disc,
-.tron-npv-active > .tron-shared-disc {
-  animation-play-state: running;
-}
-
-body.tron-idle .tron-shared-disc {
-  animation-play-state: paused !important;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .tron-shared-disc {
-    animation: none !important;
-  }
-}
-
-[data-tron-disc-scheme="ares"]
-  :is(.tron-rotor img, .tron-npv-disc > .tron-npv-art),
-[data-tron-disc-scheme="ares"] :is(.tron-rotor, .tron-npv-disc)::after {
-  display: none;
-}
-
-/* The aperture rotates with the disc while the image keeps its orientation. */
-.tron-ares-art {
-  transform-box: view-box;
-  transform-origin: center;
-  transform: rotate(calc(0deg - var(--tron-disc-angle)));
-  filter: saturate(0.8) contrast(1.1);
 }
 
 /* Lyrics view in the main Spotify area */

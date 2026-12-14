@@ -368,7 +368,7 @@
     const g = (t) => {
         try {
             Spicetify.showNotification(t);
-        } catch (t) {}
+        } catch (t) { }
     };
     const m = {
         get(t, e) {
@@ -382,7 +382,7 @@
         set(t, e) {
             try {
                 localStorage.setItem("tron5:" + t, JSON.stringify(e));
-            } catch (t) {}
+            } catch (t) { }
         }
     };
     const v = new Map();
@@ -430,7 +430,7 @@
     };
     let C = m.get("preset", CONFIG.preset);
     if (!t[C]) C = "balanced";
-    let A = () => {};
+    let A = () => { };
     function k(e, o) {
         C = e;
         Object.assign(CONFIG, t[e]);
@@ -496,7 +496,7 @@
         if (D) D.value = scheme === "AUTO" ? defaultScheme : scheme;
         try {
             if (R) R.label = "Esquema: " + scheme;
-        } catch (t) {}
+        } catch (t) { }
     }
     let I;
     function _(t) {
@@ -511,7 +511,7 @@
         e.classList.add("tron-shift");
         try {
             I = document.startViewTransition(o);
-            I.ready.catch(() => {});
+            I.ready.catch(() => { });
             I.finished.then(r, r);
         } catch {
             r();
@@ -555,7 +555,7 @@
         try {
             if (sessionStorage.getItem("tron5:booted")) return;
             sessionStorage.setItem("tron5:booted", "1");
-        } catch (t) {}
+        } catch (t) { }
         const t = document.createElement("div");
         t.id = "tron-boot";
         t.setAttribute("aria-hidden", "true");
@@ -1048,7 +1048,7 @@
                 Lt.mode = o.track?.mode ?? 1;
                 Lt.analyzed = true;
             }
-        } catch (t) {}
+        } catch (t) { }
     }
     function audioSegmentIndex(segments, currentIndex, progress) {
         const current = segments[currentIndex];
@@ -1075,10 +1075,10 @@
                 l < c
                     ? u(a.loudness_start, a.loudness_max, d(l / c, 0, 1))
                     : u(
-                          a.loudness_max,
-                          h,
-                          d((l - c) / Math.max(0.01, M - c), 0, 1)
-                      );
+                        a.loudness_max,
+                        h,
+                        d((l - c) / Math.max(0.01, M - c), 0, 1)
+                    );
             i = Math.pow(d((f + 48) / 48, 0, 1), 1.5);
             const p = a.pitches || [];
             for (let t = 0; t < St; t++) {
@@ -1116,12 +1116,12 @@
                 kt[t] =
                     (0.14 +
                         0.5 *
-                            (0.5 +
-                                0.5 *
-                                    Math.sin(
-                                        e * 0.004 * (1 + (t % 7) * 0.21) +
-                                            t * 0.9
-                                    ))) *
+                        (0.5 +
+                            0.5 *
+                            Math.sin(
+                                e * 0.004 * (1 + (t % 7) * 0.21) +
+                                t * 0.9
+                            ))) *
                     (0.6 + 0.4 * a);
         } else {
             for (let t = 0; t < St; t++)
@@ -1568,6 +1568,148 @@
   <use href="#tron-ares-strut-__DISC_SURFACE__" transform="rotate(120 100 100)"/>
   <use href="#tron-ares-strut-__DISC_SURFACE__" transform="rotate(240 100 100)"/>
 </g>`;
+    // Keep the SVG styles with their markup when Marketplace caches an older user.css.
+    const identityDiscStyles = `[data-tron-disc-scheme="flynn"] .tron-shared-disc {
+  --disc-dark-metal: #111a25;
+  --disc-body-metal: #233240;
+  --disc-edge-metal: #3d5367;
+  --disc-reflection: #8ca0b0;
+  --disc-lens: #cbf5ff;
+}
+
+[data-tron-disc-scheme="quorra"] .tron-shared-disc {
+  --disc-dark-metal: #151b20;
+  --disc-body-metal: #334049;
+  --disc-edge-metal: #53616a;
+  --disc-reflection: #bac8ce;
+  --disc-lens: #f6ffff;
+}
+
+.tron-shared-disc > g {
+  display: none;
+}
+
+${Object.keys(o)
+    .map((scheme) => {
+        const name = scheme.toLowerCase();
+        return `[data-tron-disc-scheme="${name}"] .tron-shared-disc > .disc-${name} { display: inline; }`;
+    })
+    .join("\n")}
+
+.tron-disc {
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.tron-rotor {
+  background: none;
+  box-shadow: none;
+  animation: none !important;
+  isolation: isolate;
+}
+
+.tron-rotor::before {
+  content: none;
+}
+
+@property --tron-disc-angle {
+  syntax: "<angle>";
+  inherits: true;
+  initial-value: 0deg;
+}
+
+@keyframes tron-disc-rotate {
+  to {
+    --tron-disc-angle: 360deg;
+  }
+}
+
+.tron-shared-disc {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  color: var(--grid-light, var(--spice-button, #70e8ff));
+  filter: drop-shadow(0 0 4px currentColor);
+  pointer-events: none;
+  animation: tron-disc-rotate 14s linear infinite paused;
+  transform: rotate(var(--tron-disc-angle));
+  transform-origin: center;
+}
+
+.tron-rotor,
+.tron-npv-disc,
+.tron-pip-disc {
+  --tron-disc-art-size: 49%;
+  --tron-disc-art-inset: calc((100% - var(--tron-disc-art-size)) / 2);
+}
+
+.tron-rotor img,
+.tron-npv-disc > .tron-npv-art,
+.tron-pip-disc > .tron-pip-art {
+  width: var(--tron-disc-art-size);
+  height: var(--tron-disc-art-size);
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 0 2px #000;
+  filter: saturate(0.8) contrast(1.1);
+  z-index: 2;
+}
+
+.tron-npv-disc > .tron-npv-art {
+  position: absolute !important;
+  inset: var(--tron-disc-art-inset);
+  width: var(--tron-disc-art-size) !important;
+  height: var(--tron-disc-art-size) !important;
+  border-radius: 50% !important;
+  transform: none !important;
+  animation: none !important;
+}
+
+.tron-rotor::after,
+.tron-npv-disc::after,
+.tron-pip-disc::after {
+  content: "";
+  position: absolute;
+  inset: var(--tron-disc-art-inset);
+  border-radius: 50%;
+  z-index: 3;
+  pointer-events: none;
+  background: repeating-linear-gradient(0deg, #0004 0 1px, transparent 1px 4px);
+}
+
+.tron-playing .tron-shared-disc,
+.tron-npv-active > .tron-shared-disc {
+  animation-play-state: running;
+}
+
+body.tron-idle .tron-shared-disc {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tron-shared-disc {
+    animation: none !important;
+  }
+}
+
+[data-tron-disc-scheme="ares"]
+  :is(.tron-rotor img, .tron-npv-disc > .tron-npv-art, .tron-pip-art),
+[data-tron-disc-scheme="ares"] :is(.tron-rotor, .tron-npv-disc, .tron-pip-disc)::after {
+  display: none;
+}
+
+/* The aperture rotates with the disc while the image keeps its orientation. */
+.tron-ares-art {
+  transform-box: view-box;
+  transform-origin: center;
+  transform: rotate(calc(0deg - var(--tron-disc-angle)));
+  filter: saturate(0.8) contrast(1.1);
+}
+`;
+
     const identityDiscSvg =
         '<svg class="tron-shared-disc" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true">' +
         machinedDiscSvg +
@@ -1665,13 +1807,28 @@
     let Gt = !!m.get("hudCollapsed", false);
     let Ut = !!m.get("hudHidden", false) || !CONFIG.hud;
     let Wt = m.get("barHidden", CONFIG.hidePlayerBar) !== false;
-    const $t = m.get("hudPos", null);
-    function Yt() {
-        if (!$t) return;
-        Ot.style.right = "auto";
-        Ot.style.bottom = "auto";
-        Ot.style.left = d($t.x, 0, Math.max(0, innerWidth - 120)) + "px";
-        Ot.style.top = d($t.y, 0, Math.max(0, innerHeight - 60)) + "px";
+    const hudCornerInsets = {
+        "top-left": "22px auto auto 22px",
+        "top-right": "22px 22px auto auto",
+        "bottom-left": "auto auto 22px 22px",
+        "bottom-right": "auto 22px 22px auto"
+    };
+    let hudPosition = m.get("hudPos", null);
+    function updateHudPosition() {
+        if (!hudPosition) {
+            Ot.style.removeProperty("inset");
+            return;
+        }
+        const cornerInset = hudCornerInsets[hudPosition.corner];
+        if (typeof cornerInset === "string") {
+            Ot.style.setProperty("inset", cornerInset, "important");
+            return;
+        }
+        const { x, y } = hudPosition;
+        if (!Number.isFinite(x) || !Number.isFinite(y) || !Ot.offsetWidth) return;
+        const left = d(x, 0, Math.max(0, innerWidth - Ot.offsetWidth));
+        const top = d(y, 0, Math.max(0, innerHeight - Ot.offsetHeight));
+        Ot.style.setProperty("inset", `${top}px auto auto ${left}px`, "important");
     }
     function jt() {
         Ot.classList.toggle("tron-collapsed", Gt);
@@ -1696,7 +1853,6 @@
         e[e.length - 2] = "minmax(0, 1fr)";
         t.style.setProperty("grid-template-rows", e.join(" "), "important");
     }
-    Yt();
     jt();
     const Kt = (t) => {
         const e = Math.max(0, Math.floor((Number(t) || 0) / 1e3));
@@ -1711,7 +1867,7 @@
         let o;
         try {
             o = Spicetify.Platform?.PlayerAPI?.getState?.();
-        } catch (t) {}
+        } catch (t) { }
         return e?.item || e?.track || o?.item || o?.track || null;
     };
     function ee(t) {
@@ -1996,7 +2152,7 @@
             ne().setVolume?.(
                 d(
                     (Number(ne().getVolume?.()) || 0) -
-                        Math.sign(t.deltaY) * 0.05,
+                    Math.sign(t.deltaY) * 0.05,
                     0,
                     1
                 )
@@ -2006,35 +2162,62 @@
         },
         { passive: false }
     );
-    let de = null;
-    const ue = Nt("header");
-    h(ue, "pointerdown", (t) => {
-        if (t.target.closest("button, select")) return;
-        const e = Ot.getBoundingClientRect();
-        de = { dx: t.clientX - e.left, dy: t.clientY - e.top };
-        Ot.classList.add("tron-dragging");
-        ue.setPointerCapture?.(t.pointerId);
+    const hudHeader = Nt("header");
+    const hudControls = 'button, select, a, [role="slider"], .tron-meter';
+    let hudDrag = null;
+    h(hudHeader, "pointerdown", (event) => {
+        if (event.button !== 0 || hudDrag || event.target.closest(hudControls))
+            return;
+        const { left, top } = Ot.getBoundingClientRect();
+        hudDrag = {
+            id: event.pointerId,
+            startX: event.clientX,
+            startY: event.clientY,
+            left,
+            top,
+            moved: false
+        };
     });
-    h(ue, "pointermove", (t) => {
-        if (!de) return;
-        Ot.style.right = "auto";
-        Ot.style.bottom = "auto";
-        Ot.style.left = d(t.clientX - de.dx, 0, innerWidth - 80) + "px";
-        Ot.style.top = d(t.clientY - de.dy, 0, innerHeight - 40) + "px";
+    h(window, "pointermove", (event) => {
+        if (hudDrag?.id !== event.pointerId) return;
+        const dx = event.clientX - hudDrag.startX;
+        const dy = event.clientY - hudDrag.startY;
+        if (!hudDrag.moved) {
+            if (Math.hypot(dx, dy) < 4) return;
+            hudHeader.setPointerCapture(event.pointerId);
+            Ot.classList.add("tron-dragging");
+            hudDrag.moved = true;
+        }
+        hudPosition = { x: hudDrag.left + dx, y: hudDrag.top + dy };
+        updateHudPosition();
     });
-    const Me = () => {
-        if (!de) return;
-        de = null;
+    function finishHudDrag(event) {
+        if (hudDrag?.id !== event.pointerId) return;
+        const { moved } = hudDrag;
+        hudDrag = null;
         Ot.classList.remove("tron-dragging");
-        const t = Ot.getBoundingClientRect();
-        m.set("hudPos", { x: Math.round(t.left), y: Math.round(t.top) });
-    };
-    h(ue, "pointerup", Me);
-    h(ue, "pointercancel", Me);
-    h(ue, "dblclick", (t) => {
-        if (t.target.closest("button, select")) return;
-        Ot.style.left = Ot.style.top = Ot.style.right = Ot.style.bottom = "";
-        m.set("hudPos", null);
+        if (!moved) return;
+        const { left, top } = Ot.getBoundingClientRect();
+        hudPosition = { x: left, y: top };
+        m.set("hudPos", hudPosition);
+    }
+    h(window, "pointerup", finishHudDrag);
+    h(window, "pointercancel", finishHudDrag);
+    h(hudHeader, "lostpointercapture", finishHudDrag);
+    h(window, "resize", updateHudPosition);
+    h(Ot, "dblclick", (event) => {
+        if (event.target.closest(hudControls)) return;
+        const bounds = Ot.getBoundingClientRect();
+        const hitSize = 24;
+        const side = event.clientX - bounds.left <= hitSize ? "left"
+            : bounds.right - event.clientX <= hitSize ? "right" : "";
+        const edge = event.clientY - bounds.top <= hitSize ? "top"
+            : bounds.bottom - event.clientY <= hitSize ? "bottom" : "";
+        if (side && edge) hudPosition = { corner: `${edge}-${side}` };
+        else if (hudHeader.contains(event.target)) hudPosition = null;
+        else return;
+        updateHudPosition();
+        m.set("hudPos", hudPosition);
     });
     const updateHudLinks = playbackLinks(
         Nt(".tron-title a"),
@@ -2153,8 +2336,8 @@
                     (Lt.analyzed && Lt.tempo
                         ? `BPM ${Math.round(Lt.tempo)} · ${Lt.key >= 0 ? y[Lt.key] + (Lt.mode ? " MAJ" : " MIN") : "—"} · `
                         : "") +
-                        C.toUpperCase().slice(0, 3) +
-                        " · V1.0.0"
+                    C.toUpperCase().slice(0, 3) +
+                    " · V1.0.0"
                 );
             }
             const n = !!t.getHeart?.(),
@@ -2457,15 +2640,24 @@
   -webkit-app-region: no-drag;
 }
 .tron-pip-visual {
+  position: relative;
+  container-type: size;
+  min-height: 0;
+}
+.tron-pip-disc {
+  --pip-disc-size: max(0px, calc(min(100cqi, 100cqb) - 12px));
+  position: absolute;
+  inset: 0;
+  margin: auto;
   display: grid;
   place-items: center;
-  min-height: 0;
-  overflow: hidden;
-  border: 1px solid var(--grid-edge-hi, #385768);
-  background: repeating-linear-gradient(0deg, #ffffff06 0 1px, transparent 1px 6px), var(--spice-card, #13232d);
-  clip-path: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px);
+  inline-size: var(--pip-disc-size);
+  block-size: var(--pip-disc-size);
 }
-.tron-pip-visual img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.tron-pip-disc > .tron-shared-disc {
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+}
 .tron-pip-player [hidden] { display: none !important; }
 .tron-pip-details { display: grid; gap: 2px; min-width: 0; }
 .tron-pip-details :is(strong, span) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -2595,7 +2787,9 @@
                 ) +
                 Dt('data-pip="close"', "×", "Fechar miniplayer") +
                 "</header>" +
-                '<div class="tron-pip-visual"><img alt="" hidden></div>' +
+                '<div class="tron-pip-visual"><div class="tron-pip-disc">' +
+                renderIdentityDisc("pip") +
+                '<img class="tron-pip-art" alt="" hidden></div></div>' +
                 '<div id="tron-pip-lyrics" class="tron-pip-lyrics" role="region" aria-label="Letra da faixa" tabindex="0" hidden></div>' +
                 '<div class="tron-pip-details"><strong><a class="tron-playback-link"></a></strong><span></span></div>' +
                 '<div class="tron-pip-progress"><span data-pip="elapsed">0:00</span>' +
@@ -2615,7 +2809,7 @@
             const style = doc.createElement("style");
             const fontImport =
                 '@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap");\n';
-            style.textContent = pipWindow ? fontImport + styles : styles;
+            style.textContent = pipWindow ? fontImport + identityDiscStyles + styles : styles;
             doc.head.append(style);
             if (pipWindow) {
                 doc.title = "The Grid · Miniplayer";
@@ -2626,7 +2820,7 @@
             syncButton(true);
 
             const find = (selector) => panel.querySelector(selector);
-            const cover = find("img");
+            const cover = find(".tron-pip-art");
             const updatePipLinks = playbackLinks(
                 find(".tron-pip-details strong a"),
                 find(".tron-pip-details span"),
@@ -2752,8 +2946,10 @@
 
             function refresh() {
                 const root = document.documentElement;
-                if (scheme !== root.dataset.tronDiscScheme) {
-                    scheme = root.dataset.tronDiscScheme;
+                const activeScheme = root.dataset.tronDiscScheme || defaultScheme.toLowerCase();
+                if (scheme !== activeScheme) {
+                    scheme = activeScheme;
+                    if (pipWindow) panel.dataset.tronDiscScheme = scheme;
                     const colors = getComputedStyle(root);
                     for (const token of themeTokens)
                         panel.style.setProperty(
@@ -2769,6 +2965,7 @@
                     cover.hidden = !url;
                     if (url) cover.src = url;
                     else cover.removeAttribute("src");
+                    setIdentityDiscCover(panel, url);
                 }
                 updatePipLinks(item);
                 const player = ne();
@@ -2800,6 +2997,7 @@
                 }
                 if (playing !== !!player.isPlaying?.()) {
                     playing = !!player.isPlaying?.();
+                    panel.classList.toggle("tron-playing", playing);
                     play.innerHTML = playing ? Rt.pause : Rt.play;
                     play.setAttribute(
                         "aria-label",
@@ -3069,8 +3267,8 @@
         h(list, "click", (event) => {
             const line =
                 lines[
-                    event.target.closest("button[data-lyrics-index]")?.dataset
-                        .lyricsIndex
+                event.target.closest("button[data-lyrics-index]")?.dataset
+                    .lyricsIndex
                 ];
             if (synced && line) ne().seek?.(line.start);
         });
@@ -3161,10 +3359,10 @@
         if (!sidebar) return null;
         const slots = sidebar.querySelectorAll(
             '[data-testid="cover-art-slot"], .main-nowPlayingView-coverArtContainer, ' +
-                ".main-nowPlayingWidget-coverArt, .main-nowPlayingView-coverArt, " +
-                '[data-testid="now-playing-view"] [data-testid="cover-art"], ' +
-                '[data-testid="now-playing-view"] img[data-testid="cover-art-image"], ' +
-                '[data-testid="now-playing-widget"] img[data-testid="cover-art-image"]'
+            ".main-nowPlayingWidget-coverArt, .main-nowPlayingView-coverArt, " +
+            '[data-testid="now-playing-view"] [data-testid="cover-art"], ' +
+            '[data-testid="now-playing-view"] img[data-testid="cover-art-image"], ' +
+            '[data-testid="now-playing-widget"] img[data-testid="cover-art-image"]'
         );
         for (const slot of slots) {
             const image = slot.matches("img")
@@ -3417,7 +3615,7 @@
         document.body.classList.toggle(
             "tron-ambient",
             (performance.now() - S.lastMove) / 1e3 > CONFIG.ambientAfterSec &&
-                S.playing
+            S.playing
         );
     }, 3e3);
     const co = [
@@ -3478,7 +3676,7 @@
         while (n.length) {
             try {
                 n.pop()();
-            } catch (t) {}
+            } catch (t) { }
         }
         $.remove();
         Ot.remove();
@@ -3519,8 +3717,18 @@
             return;
         }
         W();
+        const discStyles = document.createElement("style");
+        discStyles.textContent = identityDiscStyles;
+        document.head.append(discStyles);
+        n.push(() => discStyles.remove());
         document.body.prepend($);
         document.body.append(Ot);
+        updateHudPosition();
+        if (window.ResizeObserver) {
+            const hudResizeObserver = new ResizeObserver(updateHudPosition);
+            hudResizeObserver.observe(Ot);
+            n.push(() => hudResizeObserver.disconnect());
+        }
         document.body.classList.toggle("tron-fx-off", !S.enabled);
         ke();
         f(ke, 500);
@@ -3539,20 +3747,20 @@
             n.push(() =>
                 Spicetify.Player.removeEventListener?.("songchange", ke)
             );
-        } catch (t) {}
+        } catch (t) { }
         try {
             Spicetify.Player.addEventListener("onplaypause", ke);
             n.push(() =>
                 Spicetify.Player.removeEventListener?.("onplaypause", ke)
             );
-        } catch (t) {}
+        } catch (t) { }
         try {
             const t = Spicetify.Platform.History.listen(() => {
                 lo();
                 lyricsScreen.close(false);
             });
             if (typeof t === "function") n.push(t);
-        } catch (t) {}
+        } catch (t) { }
         try {
             const t =
                 '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="8" r="6.4"/><circle cx="8" cy="8" r="2.4"/><path d="M8 1.6v3.2M8 11.2v3.2M1.6 8h3.2M11.2 8h3.2"/></svg>';
@@ -3567,7 +3775,7 @@
             );
             R = new Spicetify.Topbar.Button("Esquema", e, G, false, false);
             q();
-        } catch (t) {}
+        } catch (t) { }
         try {
             const t = Spicetify.Keyboard;
             t.registerShortcut({ key: "t", ctrl: true, alt: true }, () =>
@@ -3577,7 +3785,7 @@
             t.registerShortcut({ key: "c", ctrl: true, alt: true }, z);
             t.registerShortcut({ key: "p", ctrl: true, alt: true }, ae.preset);
             t.registerShortcut({ key: "b", ctrl: true, alt: true }, Ee);
-        } catch (t) {}
+        } catch (t) { }
         f($e, 1500);
         animationReady = true;
         updateAnimation();
