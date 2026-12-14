@@ -1,0 +1,18 @@
+{
+  "name": "The Grid",
+  "description": "An immersive TRON-inspired Spotify theme with six color schemes, animated identity discs, a futuristic player console and reactive visual effects.",
+  "preview": "preview/rinzler.png",
+  "usercss": "user.css",
+  "schemes": "color.ini",
+  "readme": "README.md",
+  "include": [
+    "https://sobrukai404.github.io/the-grid/theme.js"
+  ],
+  "tags": [
+    "dark",
+    "tron",
+    "cyberpunk",
+    "animated",
+    "skeuomorphic"
+  ]
+}
