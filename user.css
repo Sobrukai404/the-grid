@@ -2498,6 +2498,22 @@ body.tron-no-canvas #tron-canvas {
   font-synthesis: none;
 }
 
+[data-tron-disc-scheme="flynn"] .tron-shared-disc {
+  --disc-dark-metal: #111a25;
+  --disc-body-metal: #233240;
+  --disc-edge-metal: #3d5367;
+  --disc-reflection: #8ca0b0;
+  --disc-lens: #cbf5ff;
+}
+
+[data-tron-disc-scheme="quorra"] .tron-shared-disc {
+  --disc-dark-metal: #151b20;
+  --disc-body-metal: #334049;
+  --disc-edge-metal: #53616a;
+  --disc-reflection: #bac8ce;
+  --disc-lens: #f6ffff;
+}
+
 .tron-shared-disc > g {
   display: none;
 }

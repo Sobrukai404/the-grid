@@ -534,9 +534,9 @@
             <figure class="preview">
               <img
                 id="scheme-image"
-                src="./preview/grid.webp"
-                width="1440"
-                height="775"
+                src="./preview/grid.png"
+                width="1920"
+                height="1032"
                 fetchpriority="high"
                 alt="Spotify Desktop com o esquema Flynn em ciano, disco de identidade e console flutuante"
               />
@@ -616,7 +616,6 @@
                 style="--swatch: #b8ff37"
                 data-image="thorne"
                 data-color="verde-lima"
-                data-alt="Disco de identidade Thorne com facetas escuras e fissuras verde-lima"
                 aria-pressed="false"
               >
                 Thorne
@@ -627,7 +626,6 @@
                 style="--swatch: #f9ec27"
                 data-image="abraxas"
                 data-color="amarelo elétrico"
-                data-alt="Disco de identidade Abraxas em amarelo elétrico, com trilhas quebradas e fragmentos geométricos"
                 aria-pressed="false"
               >
                 Abraxas
@@ -638,7 +636,6 @@
                 style="--swatch: #ff79c7"
                 data-image="yori"
                 data-color="rosa neon"
-                data-alt="Disco de identidade Yori em rosa neon, com arcos orbitais e quatro junções luminosas"
                 aria-pressed="false"
               >
                 Yori
@@ -735,14 +732,13 @@
           if (scheme.getAttribute("aria-pressed") === "true") return;
 
           const name = scheme.textContent.trim();
-          preview.src = "./preview/" + scheme.dataset.image + ".webp";
+          preview.src = "./preview/" + scheme.dataset.image + ".png";
           preview.alt =
-            scheme.dataset.alt ??
             "Spotify Desktop com o esquema " +
-              name +
-              " em " +
-              scheme.dataset.color +
-              ", disco de identidade e console flutuante";
+            name +
+            " em " +
+            scheme.dataset.color +
+            ", disco de identidade e console flutuante";
           caption.textContent = name;
           showcase.style.setProperty(
             "--preview-accent",

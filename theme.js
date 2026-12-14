@@ -1195,14 +1195,14 @@
     const thorneDiscSvg = `<g class="disc-thorne">
   <path d="M100 3 133 9 164 23 186 49 196 83 194 119 176 153 151 178 119 194 85 197 53 184 26 161 9 131 3 96 12 62 30 34 64 12Z
            M100 49 126 55 146 76 151 103 139 131 117 147 91 151 66 140 51 115 50 89 61 67 79 54Z"
-    fill="#131d19" fill-rule="evenodd" stroke="#526454" stroke-width="1.5"/>
+    fill="url(#tron-detail-alloy-__DISC_SURFACE__)" fill-rule="evenodd" stroke="#526454" stroke-width="1.5"/>
   <path d="M14 65 33 37 67 14 79 36 65 54 43 62 35 85 13 96Z
            M104 6 132 12 163 27 178 46 159 49 147 61 130 48 112 43Z
            M183 55 193 84 190 118 178 142 162 128 165 110 153 96 154 75Z
            M169 151 150 174 117 191 93 193 105 179 110 156 132 146 147 134Z
            M82 192 55 180 29 158 16 136 35 129 50 141 57 157 78 164Z
            M10 101 27 96 42 102 43 117 28 123 15 130Z"
-    fill="#334640" stroke="#0b110e" stroke-width="2"/>
+    fill="#253730" fill-opacity=".91" stroke="#0b110e" stroke-width="2"/>
   <path d="M33 38 66 15 58 38 43 47Z M133 13 163 28 165 38 146 33Z
            M188 76 190 117 180 130 176 110 181 91Z M153 172 120 188 115 175 127 161Z
            M54 178 31 157 47 155 60 170Z M10 102 29 100 21 112 13 116Z"
@@ -1224,17 +1224,30 @@
     stroke-width="2.8" stroke-linecap="round"/>
   <path d="M54 86 60 75 70 68 M143 82 147 93 M84 150 90 152 M50 106 50 113"
     stroke="#edf9e5" stroke-width="1.4" stroke-opacity=".8"/>
+  <path d="M16 94 24 89 30 76 41 72 46 62 61 55 M66 17 70 24 62 40 48 45
+           M147 30 151 39 164 41 169 48 M167 78 172 83 166 94 173 105
+           M181 120 175 124 172 132 166 133 M115 182 127 178 141 167
+           M51 171 53 163 49 158 39 152 M28 117 35 115 40 107"
+    stroke="#a4c3ad" stroke-opacity=".58" stroke-width=".8"/>
+  <path d="M43 64 50 62 59 54 M156 67 164 60 176 55 M155 117 151 129 158 138
+           M109 161 111 170 102 182 M45 136 53 145 56 152 63 159"
+    stroke="#eeffd7" stroke-opacity=".72" stroke-width="1.15" stroke-linecap="round"/>
+  <path d="M19 81 22 74 M86 13 92 11 M189 88l1 8 M145 170l6-6 M63 178l7 4 M14 112l2 6"
+    stroke="currentColor" stroke-opacity=".66" stroke-width="1.1"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" transform="translate(119 31) scale(.78)"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" transform="translate(28 111) scale(.73)"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" transform="translate(134 164) scale(.72)"/>
 </g>`;
     const abraxasDiscSvg = `<g class="disc-abraxas">
   <path d="M100 5 143 15 171 36 190 69 197 107 187 145 160 177 121 193 83 195 47 180 20 154 5 115 8 73 25 42 56 17Z
            M100 49 121 53 143 71 151 97 147 117 134 136 113 149 90 151 67 139 52 118 49 92 60 69 79 54Z"
-    fill="#1c1a10" fill-rule="evenodd" stroke="#645728" stroke-width="1.3"/>
+    fill="url(#tron-detail-alloy-__DISC_SURFACE__)" fill-rule="evenodd" stroke="#645728" stroke-width="1.3"/>
   <path d="M13 76 30 44 53 22 78 15 69 32 58 36 51 57 35 71 40 89 24 102 11 98Z
            M96 11 135 18 159 30 170 41 151 47 136 39 128 47 107 40 96 32Z
            M177 49 188 71 190 90 179 99 183 120 168 141 152 128 157 117 172 117 170 97 158 87 151 66Z
            M185 141 163 171 125 188 102 190 95 174 112 158 129 160 144 140 162 151 171 143Z
            M89 190 52 176 28 156 17 134 30 129 45 135 48 149 63 151 70 165 90 168Z"
-    fill="#37301d" stroke="#0e0d08" stroke-width="2"/>
+    fill="#3b321a" fill-opacity=".92" stroke="#0e0d08" stroke-width="2"/>
   <path d="M21 45 36 31 37 41 29 51 30 60 19 57Z
            M59 20 66 13 82 10 78 22 67 24 70 38 61 43 55 33Z
            M75 43 90 37 101 40 99 49 79 56 65 68 59 65 63 53Z
@@ -1253,9 +1266,24 @@
     stroke-width="2.4" stroke-opacity=".83"/>
   <path d="M4 76h8v6H4z M187 101h10v5h-10z M99 185h9v8h-9z M51 55h6v5h-6z M143 108h8v5h-8z"
     fill="#fff6b2" stroke="none"/>
+  <path d="M19 69h8l5-8h10 M35 51h7l4-4h6 M101 28h8l5-3h9
+           M153 51h13l8 6h4 M167 81h6l4 8h8 M163 146h7l4-6h5
+           M90 166v7l5 4v8 M50 151v5l-7 4 M32 115h8l4 5h6"
+    stroke="#fff4ab" stroke-opacity=".64" stroke-width=".83"/>
+  <path d="M71 28l6-4 4 4-6 5Z M110 42l10 3-7 4-9-3Z
+           M178 105l5-2 3 5-7 4Z M106 157l4 4-6 6-4-3Z
+           M64 173l8 3-1 4-7-2Z M31 145l5-1 4 4-4 4Z"
+    fill="#b58d31" stroke="#151107" stroke-width="1.1"/>
+  <path d="M74 52h6m2 0h3 M127 58h3m2 0h4 M144 128h6m2 0h2
+           M71 151h5m2 0h3 M55 111h4m2 0h2"
+    stroke="#fff9ce" stroke-width="1.2"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" transform="translate(98 24) scale(.82)"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" transform="translate(142 177) scale(.82)"/>
 </g>`;
     const yoriDiscSvg = `<g class="disc-yori">
-  <circle cx="100" cy="100" r="96" fill="#261726" stroke="#633751" stroke-width="1.5"/>
+  <use href="#tron-detail-round-base-__DISC_SURFACE__"/>
+  <circle cx="100" cy="100" r="74" stroke="#6a3d60" stroke-width="43" stroke-opacity=".36"/>
+  <circle cx="100" cy="100" r="96.4" stroke="#d884ac" stroke-width=".8"/>
   <circle cx="100" cy="100" r="87" stroke-width="1.6" stroke-opacity=".65"/>
   <circle cx="100" cy="100" r="57" fill="#140e18" stroke="#7b4368" stroke-width="1.5"/>
   <circle cx="100" cy="100" r="52" stroke-width="2.4" stroke-opacity=".82"/>
@@ -1281,18 +1309,278 @@
   </g>
   <path d="M100 10l4 7h-8z M190 100l-7 4v-8z M100 190l-4-7h8z M10 100l7-4v8z"
     fill="#ffe0f4" stroke="none"/>
+  <circle cx="100" cy="100" r="91" stroke="#eec4dd" stroke-width=".65" stroke-opacity=".72"
+    stroke-dasharray="25 117.94" transform="rotate(37 100 100)"/>
+  <circle cx="100" cy="100" r="77" stroke="#cb9ae7" stroke-width=".85" stroke-opacity=".56"
+    stroke-dasharray="24 96.95" transform="rotate(33 100 100)"/>
+  <path d="M39 48 48 39 M152 39 161 48 M161 152 152 161 M48 161 39 152"
+    stroke="#f6c0e3" stroke-width=".85" stroke-opacity=".78" stroke-linecap="round"/>
+  <path d="M100 44v3 M156 100h-3 M100 156v-3 M44 100h3"
+    stroke="#ffe0f4" stroke-width=".8" stroke-opacity=".7" stroke-linecap="round"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" transform="translate(42 42) scale(.68)"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" transform="translate(158 42) scale(.68)"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" transform="translate(158 158) scale(.68)"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" transform="translate(42 158) scale(.68)"/>
+</g>`;
+    const machinedDiscSvg = `<defs>
+  <linearGradient id="tron-disc-shell-__DISC_SURFACE__" x1="0" y1="5" x2="0" y2="195" gradientUnits="userSpaceOnUse">
+    <stop stop-color="var(--disc-edge-metal)"/>
+    <stop offset=".12" stop-color="var(--disc-body-metal)"/>
+    <stop offset=".37" stop-color="var(--disc-dark-metal)"/>
+    <stop offset=".46" stop-color="var(--disc-body-metal)"/>
+    <stop offset=".496" stop-color="var(--disc-reflection)" stop-opacity=".78"/>
+    <stop offset=".535" stop-color="var(--disc-body-metal)"/>
+    <stop offset=".71" stop-color="var(--disc-dark-metal)"/>
+    <stop offset=".93" stop-color="var(--disc-body-metal)"/>
+    <stop offset="1" stop-color="var(--disc-edge-metal)"/>
+  </linearGradient>
+  <linearGradient id="tron-disc-bore-__DISC_SURFACE__" x1="0" y1="30" x2="0" y2="170" gradientUnits="userSpaceOnUse">
+    <stop stop-color="var(--disc-body-metal)"/>
+    <stop offset=".29" stop-color="#070b10"/>
+    <stop offset=".46" stop-color="var(--disc-dark-metal)"/>
+    <stop offset=".50" stop-color="var(--disc-reflection)"/>
+    <stop offset=".522" stop-color="var(--disc-body-metal)"/>
+    <stop offset=".73" stop-color="#080c11"/>
+    <stop offset="1" stop-color="var(--disc-edge-metal)"/>
+  </linearGradient>
+  <linearGradient id="tron-disc-brace-__DISC_SURFACE__" x1="52" y1="0" x2="64" y2="0" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#040609"/>
+    <stop offset=".22" stop-color="var(--disc-body-metal)"/>
+    <stop offset=".77" stop-color="var(--disc-edge-metal)"/>
+    <stop offset="1" stop-color="#0a1016"/>
+  </linearGradient>
+  <path id="tron-disc-light-track-__DISC_SURFACE__" d="M117.6 34.3 A68 68 0 1 1 82.4 34.3"/>
+  <path id="tron-disc-rib-__DISC_SURFACE__" d="M53.8 18.2 63 13.9 61.9 38.6 53.5 44.6Z"/>
+  <g id="tron-disc-emitter-__DISC_SURFACE__">
+    <circle r="3.8" fill="#080d12" stroke="var(--disc-edge-metal)" stroke-width=".8"/>
+    <circle r="2.85" stroke="currentColor" stroke-opacity=".42" stroke-width=".65"/>
+    <path d="M-3.4 0h.65 M2.75 0h.65 M0-3.4v.65 M0 2.75v.65" stroke="var(--disc-reflection)" stroke-width=".35"/>
+    <circle r="2.28" fill="currentColor" stroke="none"/>
+    <circle r="1.55" fill="var(--disc-lens)" fill-opacity=".82" stroke="none"/>
+  </g>
+  <g id="tron-disc-machined-base-__DISC_SURFACE__">
+    <circle cx="100" cy="100" r="81" stroke="url(#tron-disc-shell-__DISC_SURFACE__)" stroke-width="26"/>
+    <circle cx="100" cy="100" r="58.75" stroke="url(#tron-disc-bore-__DISC_SURFACE__)" stroke-width="19.5"/>
+    <g fill="url(#tron-disc-brace-__DISC_SURFACE__)" stroke="#070d13" stroke-opacity=".8" stroke-width=".55">
+      <use href="#tron-disc-rib-__DISC_SURFACE__"/>
+      <use href="#tron-disc-rib-__DISC_SURFACE__" transform="translate(200 0) scale(-1 1)"/>
+      <use href="#tron-disc-rib-__DISC_SURFACE__" transform="translate(0 200) scale(1 -1)"/>
+      <use href="#tron-disc-rib-__DISC_SURFACE__" transform="rotate(180 100 100)"/>
+    </g>
+    <circle cx="100" cy="100" r="93.9" stroke="currentColor" stroke-width="2.1"/>
+    <circle cx="100" cy="100" r="92.1" stroke="var(--disc-lens)" stroke-width=".5" stroke-opacity=".52"/>
+    <circle cx="100" cy="100" r="90.5" stroke="#03080d" stroke-width="1.1" stroke-opacity=".7"/>
+    <circle cx="100" cy="100" r="73.8" stroke="#05080c" stroke-width="1.45"/>
+    <circle cx="100" cy="100" r="72.65" stroke="var(--disc-reflection)" stroke-opacity=".46" stroke-width=".65"/>
+    <circle cx="100" cy="100" r="64.2" stroke="#05080b" stroke-width="1.05"/>
+    <circle cx="100" cy="100" r="62.9" stroke="var(--disc-reflection)" stroke-opacity=".48" stroke-width=".55"/>
+    <circle cx="100" cy="100" r="61.5" stroke="var(--disc-reflection)" stroke-opacity=".23" stroke-width=".45"/>
+    <circle cx="100" cy="100" r="49.15" stroke="#05080b" stroke-width="1.1"/>
+    <circle cx="100" cy="100" r="50.1" stroke="var(--disc-reflection)" stroke-width=".5" stroke-opacity=".6"/>
+    <g stroke-linecap="round">
+      <use href="#tron-disc-light-track-__DISC_SURFACE__" stroke="#040a10" stroke-width="7.8"/>
+      <use href="#tron-disc-light-track-__DISC_SURFACE__" stroke="currentColor" stroke-width="6.1" stroke-opacity=".22"/>
+      <use href="#tron-disc-light-track-__DISC_SURFACE__" stroke="currentColor" stroke-width="4.5"/>
+      <use href="#tron-disc-light-track-__DISC_SURFACE__" stroke="var(--disc-lens)" stroke-width="2.9"/>
+    </g>
+    <g>
+      <use href="#tron-disc-emitter-__DISC_SURFACE__" x="25" y="56"/>
+      <use href="#tron-disc-emitter-__DISC_SURFACE__" x="175" y="56"/>
+      <use href="#tron-disc-emitter-__DISC_SURFACE__" x="25" y="144"/>
+      <use href="#tron-disc-emitter-__DISC_SURFACE__" x="175" y="144"/>
+      <use href="#tron-disc-emitter-__DISC_SURFACE__" x="61" y="61" transform="translate(7.32 7.32) scale(.88)"/>
+      <use href="#tron-disc-emitter-__DISC_SURFACE__" x="139" y="61" transform="translate(16.68 7.32) scale(.88)"/>
+      <use href="#tron-disc-emitter-__DISC_SURFACE__" x="61" y="139" transform="translate(7.32 16.68) scale(.88)"/>
+      <use href="#tron-disc-emitter-__DISC_SURFACE__" x="139" y="139" transform="translate(16.68 16.68) scale(.88)"/>
+    </g>
+  </g>
+</defs>
+<g class="disc-flynn">
+  <use href="#tron-disc-machined-base-__DISC_SURFACE__"/>
+  <path d="M27 51a88 88 0 0 1 19-21 M154 30a88 88 0 0 1 19 21
+           M27 149a88 88 0 0 0 19 21 M154 170a88 88 0 0 0 19-21"
+    fill="none" stroke="var(--disc-reflection)" stroke-width="1.3" stroke-opacity=".54"/>
+  <path d="M96 38h8 M97 42h6" fill="none" stroke="currentColor" stroke-opacity=".56" stroke-width=".7" stroke-linecap="round"/>
+</g>
+<g class="disc-quorra">
+  <use href="#tron-disc-machined-base-__DISC_SURFACE__"/>
+  <path d="M83 16a86 86 0 0 1 34 0 M83 184a86 86 0 0 0 34 0
+           M16 83a86 86 0 0 0 0 34 M184 83a86 86 0 0 1 0 34"
+    fill="none" stroke="var(--disc-lens)" stroke-width="1.2" stroke-opacity=".82" stroke-linecap="round"/>
+  <circle cx="100" cy="100" r="56.8" stroke="var(--disc-reflection)" stroke-width=".75" stroke-opacity=".55"
+    stroke-dasharray="24 65.2" transform="rotate(78 100 100)"/>
+  <path d="M96 37h8 M98 40h4 M99 43h2" fill="none" stroke="var(--disc-lens)" stroke-opacity=".8" stroke-width=".75" stroke-linecap="round"/>
+</g>`;
+    const mechanicalDiscSvg = `<defs>
+  <linearGradient id="tron-detail-alloy-__DISC_SURFACE__" x1="0" y1="5" x2="0" y2="195" gradientUnits="userSpaceOnUse">
+    <stop stop-color="color-mix(in srgb, currentColor 12%, #242d39)"/>
+    <stop offset=".29" stop-color="#151b23"/>
+    <stop offset=".45" stop-color="#2b333c"/>
+    <stop offset=".5" stop-color="color-mix(in srgb, currentColor 12%, #68737d)"/>
+    <stop offset=".57" stop-color="#222a32"/>
+    <stop offset=".83" stop-color="#11161e"/>
+    <stop offset="1" stop-color="color-mix(in srgb, currentColor 10%, #313b45)"/>
+  </linearGradient>
+  <linearGradient id="tron-detail-bevel-__DISC_SURFACE__" x1="0" y1="7" x2="0" y2="193" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#65717d"/>
+    <stop offset=".22" stop-color="#222b36"/>
+    <stop offset=".49" stop-color="#85929d"/>
+    <stop offset=".56" stop-color="#34424c"/>
+    <stop offset=".78" stop-color="#171d25"/>
+    <stop offset="1" stop-color="#54606a"/>
+  </linearGradient>
+  <g id="tron-detail-round-base-__DISC_SURFACE__">
+    <circle cx="100" cy="100" r="72.5" stroke="#0c1016" stroke-width="49"/>
+    <circle cx="100" cy="100" r="74" stroke="url(#tron-detail-alloy-__DISC_SURFACE__)" stroke-width="44"/>
+    <circle cx="100" cy="100" r="96" stroke="url(#tron-detail-bevel-__DISC_SURFACE__)" stroke-width="1.7"/>
+    <circle cx="100" cy="100" r="93.6" stroke="#090d14" stroke-width=".8"/>
+    <circle cx="100" cy="100" r="57.5" stroke="#090c12" stroke-width="10" stroke-opacity=".64"/>
+    <circle cx="100" cy="100" r="54.1" stroke="url(#tron-detail-bevel-__DISC_SURFACE__)" stroke-width="1.2"/>
+    <circle cx="100" cy="100" r="49.6" stroke="#080b11" stroke-width="1.5"/>
+  </g>
+  <g id="tron-detail-contact-__DISC_SURFACE__">
+    <circle r="3.2" fill="#0b0f16" stroke="#65717d" stroke-width=".7"/>
+    <circle r="1.85" fill="currentColor" stroke-width=".35"/>
+    <path d="M-1 0H1" stroke="#fff" stroke-opacity=".65" stroke-width=".6"/>
+  </g>
+  <path id="tron-clu-bus-__DISC_SURFACE__" d="M101 14h16l8 8h14l17 13v9l13 13h10"/>
+  <path id="tron-rinzler-lock-__DISC_SURFACE__" d="M82 10h36l5 5-7 7H84l-7-7Z"/>
+  <path id="tron-sierra-trace-__DISC_SURFACE__" d="M105 17h14l9 9h15l8 8v10l10 10h12l8 10"/>
+  <g id="tron-sierra-segment-__DISC_SURFACE__">
+    <path d="M101 8h20l16 6 10 7-4 14-11-4-8-9h-21Z"
+      fill="#323342" stroke="#0b0c14" stroke-width="1.4"/>
+    <use href="#tron-sierra-trace-__DISC_SURFACE__" stroke="#0a0d15" stroke-width="4.2"/>
+    <use href="#tron-sierra-trace-__DISC_SURFACE__" stroke-width="1.65"/>
+    <path d="M130 41h8l9 8v8l8 7h8M144 26v6l14 13h6"
+      stroke="#65c7e4" stroke-opacity=".75" stroke-width=".95"/>
+    <path d="M108 13h9m-9 7h8M137 28l4 4m19 20h3"
+      stroke="#efe0ff" stroke-opacity=".72" stroke-width=".8"/>
+    <use href="#tron-detail-contact-__DISC_SURFACE__" transform="translate(181 64) scale(.88)"/>
+    <use href="#tron-detail-contact-__DISC_SURFACE__" transform="translate(163 64) scale(.65)"/>
+  </g>
+</defs>
+<g class="disc-clu">
+  <use href="#tron-detail-round-base-__DISC_SURFACE__"/>
+  <circle cx="100" cy="100" r="95.1" stroke-width="1.4" stroke-opacity=".72"/>
+  <circle cx="100" cy="100" r="64.5" stroke="#5b4931" stroke-width="1.1"/>
+  <path d="M118 25.2 A77 77 0 1 1 82 25.2 M116.5 31 A71 71 0 1 1 83.5 31"
+    stroke="#110c08" stroke-width="5.8" stroke-linecap="square"/>
+  <path d="M118 25.2 A77 77 0 1 1 82 25.2 M116.5 31 A71 71 0 1 1 83.5 31"
+    stroke-width="2.65" stroke-linecap="round"/>
+  <path d="M118 25.2 A77 77 0 1 1 82 25.2" stroke="#ffefd1" stroke-width=".8" stroke-opacity=".92"/>
+  <g stroke="#101117" stroke-width="3.4">
+    <use href="#tron-clu-bus-__DISC_SURFACE__"/>
+    <use href="#tron-clu-bus-__DISC_SURFACE__" transform="translate(200 0) scale(-1 1)"/>
+    <use href="#tron-clu-bus-__DISC_SURFACE__" transform="rotate(180 100 100)"/>
+    <use href="#tron-clu-bus-__DISC_SURFACE__" transform="translate(0 200) scale(1 -1)"/>
+  </g>
+  <g stroke-width="1.1">
+    <use href="#tron-clu-bus-__DISC_SURFACE__"/>
+    <use href="#tron-clu-bus-__DISC_SURFACE__" transform="translate(200 0) scale(-1 1)"/>
+    <use href="#tron-clu-bus-__DISC_SURFACE__" transform="rotate(180 100 100)"/>
+    <use href="#tron-clu-bus-__DISC_SURFACE__" transform="translate(0 200) scale(1 -1)"/>
+  </g>
+  <path d="M93 14h14l-2 4H95ZM93 186h14l-2-4H95Z" fill="currentColor" stroke="none"/>
+  <path d="M90 38h20m-17 3h14 M90 162h20m-17-3h14" stroke="#ffe4b6" stroke-opacity=".64" stroke-width="1"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" x="21" y="57"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" x="179" y="57"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" x="21" y="143"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" x="179" y="143"/>
+</g>
+<g class="disc-rinzler">
+  <use href="#tron-detail-round-base-__DISC_SURFACE__"/>
+  <circle cx="100" cy="100" r="95.3" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="87" stroke="#140b0b" stroke-width="9"/>
+  <circle cx="100" cy="100" r="74.5" stroke="#160b0a" stroke-width="8"/>
+  <circle cx="100" cy="100" r="87" stroke-width="3.5" stroke-dasharray="123 13.66" transform="rotate(4 100 100)"/>
+  <circle cx="100" cy="100" r="74.5" stroke-width="3.3" stroke-dasharray="106 11.02" transform="rotate(46 100 100)"/>
+  <circle cx="100" cy="100" r="90.1" stroke="#ffbb83" stroke-width=".7" stroke-dasharray="114 27.53" transform="rotate(8 100 100)"/>
+  <circle cx="100" cy="100" r="70.4" stroke="#ffd1a5" stroke-width=".75" stroke-opacity=".86" stroke-dasharray="78 32.58" transform="rotate(54 100 100)"/>
+  <circle cx="100" cy="100" r="61" stroke="#963e2b" stroke-width="1.6" stroke-dasharray="41 6.91" transform="rotate(12 100 100)"/>
+  <g fill="#363239" stroke="#0b0c11" stroke-width="1.3">
+    <use href="#tron-rinzler-lock-__DISC_SURFACE__"/>
+    <use href="#tron-rinzler-lock-__DISC_SURFACE__" transform="rotate(90 100 100)"/>
+    <use href="#tron-rinzler-lock-__DISC_SURFACE__" transform="rotate(180 100 100)"/>
+    <use href="#tron-rinzler-lock-__DISC_SURFACE__" transform="rotate(270 100 100)"/>
+  </g>
+  <path d="M88 16h24 M184 88v24 M112 184H88 M16 112V88" stroke-width="1.65" stroke-linecap="round"/>
+  <path d="M76 50l-5 5m10-2-5 5 M124 50l5 5m-10-2 5 5
+           M76 150l-5-5m10 2-5-5 M124 150l5-5m-10 2 5-5"
+    stroke="#ffc29a" stroke-opacity=".73" stroke-width="1.4"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" x="42" y="57"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" x="158" y="57"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" x="42" y="143"/>
+  <use href="#tron-detail-contact-__DISC_SURFACE__" x="158" y="143"/>
+</g>
+<g class="disc-sierra">
+  <use href="#tron-detail-round-base-__DISC_SURFACE__"/>
+  <circle cx="100" cy="100" r="94.7" stroke-width="1.8" stroke-dasharray="57 17.38" transform="rotate(7 100 100)"/>
+  <path d="M100 29 150.2 49.8 171 100 150.2 150.2 100 171 49.8 150.2 29 100 49.8 49.8Z"
+    stroke="#151522" stroke-width="7.2"/>
+  <path d="M100 29 150.2 49.8 171 100 150.2 150.2 100 171 49.8 150.2 29 100 49.8 49.8Z"
+    stroke-width="2.2" stroke-opacity=".86" stroke-dasharray="31 23.34"/>
+  <circle cx="100" cy="100" r="57.5" stroke="#d2b2ff" stroke-width="1.1"
+    stroke-opacity=".82" stroke-dasharray="19 26.16" transform="rotate(13 100 100)"/>
+  <use href="#tron-sierra-segment-__DISC_SURFACE__"/>
+  <use href="#tron-sierra-segment-__DISC_SURFACE__" transform="rotate(90 100 100)"/>
+  <use href="#tron-sierra-segment-__DISC_SURFACE__" transform="rotate(180 100 100)"/>
+  <use href="#tron-sierra-segment-__DISC_SURFACE__" transform="rotate(270 100 100)"/>
+</g>`;
+    const aresDiscSvg = `<g class="disc-ares">
+  <defs>
+    <path id="tron-ares-hull-__DISC_SURFACE__" d="M15.6727 77.3561 Q9.7895 67.1661 11.1231 64.8562 L25.1261 40.6023 Q26.4597 38.2924 38.2262 38.2924 L161.7738 38.2924 Q173.5403 38.2924 174.8739 40.6023 L188.8769 64.8562 Q190.2105 67.1661 184.3273 77.3561 L122.5534 184.3515 Q116.6702 194.5415 114.0030 194.5415 L85.9970 194.5415 Q83.3298 194.5415 77.4466 184.3515 Z"/>
+    <path id="tron-ares-opening-__DISC_SURFACE__" d="M53.4443 87.4987 Q50.1963 81.8729 50.9326 80.5977 L58.6634 67.2075 Q59.3996 65.9323 65.8957 65.9323 L134.1043 65.9323 Q140.6004 65.9323 141.3366 67.2075 L149.0674 80.5977 Q149.8037 81.8729 146.5557 87.4987 L112.4514 146.5691 Q109.2034 152.1948 107.7308 152.1948 L92.2692 152.1948 Q90.7966 152.1948 87.5486 146.5691 Z"/>
+    <clipPath id="__ARES_APERTURE__"><use href="#tron-ares-opening-__DISC_SURFACE__"/></clipPath>
+    <linearGradient id="tron-ares-strut-metal-__DISC_SURFACE__" x1="50" y1="135" x2="145" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141720"/>
+      <stop offset=".24" stop-color="#49505a"/>
+      <stop offset=".5" stop-color="#777a82"/>
+      <stop offset=".64" stop-color="#373941"/>
+      <stop offset="1" stop-color="#191b23"/>
+    </linearGradient>
+    <g id="tron-ares-strut-__DISC_SURFACE__">
+      <path d="M55 135 78 177 84 188H116L122 177 145 135 123 144 110 166H90L77 144Z"
+        fill="url(#tron-ares-strut-metal-__DISC_SURFACE__)" stroke="#111019" stroke-width="1.6"/>
+      <path d="M57 124 78 163Q81 169 88 169H112Q119 169 122 163L143 124"
+        stroke="#1c0d10" stroke-width="9" stroke-linecap="round"/>
+      <path d="M57 124 78 163Q81 169 88 169H112Q119 169 122 163L143 124"
+        stroke="currentColor" stroke-width="4.15" stroke-linecap="round"/>
+      <path d="M60 128 81 162Q83 165 89 165H111Q117 165 119 162L140 128"
+        stroke="#ffc5b9" stroke-opacity=".72" stroke-width=".85" stroke-linecap="round"/>
+      <path d="M86 176H114L111 187H89Z" fill="#23262e" stroke="url(#tron-detail-bevel-__DISC_SURFACE__)" stroke-width="1.2"/>
+      <path d="M93 179V184 M100 179V184 M107 179V184" stroke-width="1.5" stroke-linecap="square"/>
+      <path d="M70 152l3 5m8 9 3 5 M130 152l-3 5m-8 9-3 5" stroke="#c0a6a2" stroke-width=".8" stroke-opacity=".72"/>
+      <use href="#tron-detail-contact-__DISC_SURFACE__" transform="translate(69 146) scale(.73)"/>
+      <use href="#tron-detail-contact-__DISC_SURFACE__" transform="translate(131 146) scale(.73)"/>
+    </g>
+  </defs>
+  <path d="M15.6727 77.3561 Q9.7895 67.1661 11.1231 64.8562 L25.1261 40.6023 Q26.4597 38.2924 38.2262 38.2924 L161.7738 38.2924 Q173.5403 38.2924 174.8739 40.6023 L188.8769 64.8562 Q190.2105 67.1661 184.3273 77.3561 L122.5534 184.3515 Q116.6702 194.5415 114.0030 194.5415 L85.9970 194.5415 Q83.3298 194.5415 77.4466 184.3515 Z M53.4443 87.4987 Q50.1963 81.8729 50.9326 80.5977 L58.6634 67.2075 Q59.3996 65.9323 65.8957 65.9323 L134.1043 65.9323 Q140.6004 65.9323 141.3366 67.2075 L149.0674 80.5977 Q149.8037 81.8729 146.5557 87.4987 L112.4514 146.5691 Q109.2034 152.1948 107.7308 152.1948 L92.2692 152.1948 Q90.7966 152.1948 87.5486 146.5691 Z" fill="url(#tron-detail-alloy-__DISC_SURFACE__)" fill-rule="evenodd" stroke="none"/>
+  <use href="#tron-ares-hull-__DISC_SURFACE__" stroke="#030508" stroke-width="7.3"/>
+  <use href="#tron-ares-hull-__DISC_SURFACE__" stroke="url(#tron-detail-bevel-__DISC_SURFACE__)" stroke-width="4.8"/>
+  <use href="#tron-ares-hull-__DISC_SURFACE__" stroke-width="2.45"/>
+  <use href="#tron-ares-hull-__DISC_SURFACE__" stroke="#ffb9a6" stroke-width=".72" stroke-dasharray="1 3"/>
+  <g clip-path="url(#__ARES_APERTURE__)">
+    <image class="tron-ares-art" x="45" y="45" width="110" height="110" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+  <use href="#tron-ares-opening-__DISC_SURFACE__" stroke="#090a0d" stroke-width="5.1"/>
+  <use href="#tron-ares-opening-__DISC_SURFACE__" stroke-width="2.2"/>
+  <use href="#tron-ares-strut-__DISC_SURFACE__"/>
+  <use href="#tron-ares-strut-__DISC_SURFACE__" transform="rotate(120 100 100)"/>
+  <use href="#tron-ares-strut-__DISC_SURFACE__" transform="rotate(240 100 100)"/>
 </g>`;
     const identityDiscSvg =
-        '<svg class="tron-shared-disc" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true"><g class="disc-flynn"><circle cx="100" cy="100" r="98" fill="#292c2e" stroke="none"/><circle cx="100" cy="100" r="56" fill="#101216" stroke="none"/><circle cx="100" cy="100" r="97" stroke-width="4"/><circle cx="100" cy="100" r="51" stroke-width="2"/><path d="M77 27 A77 77 0 1 0 123 27" stroke-width="5"/></g><g class="disc-clu"><circle cx="100" cy="100" r="98" fill="#292c2e" stroke="none"/><circle cx="100" cy="100" r="56" fill="#101216" stroke="none"/><circle cx="100" cy="100" r="97" stroke-width="1.7"/><circle cx="100" cy="100" r="51" stroke-width="1.6"/><path d="M77 27 A77 77 0 1 0 123 27 M77 33 A71 71 0 1 0 123 33" stroke-width="2.3"/><path d="M77 27 V34 L60 24 V12 M123 27 V34 L140 24 V12 M47 18 V42 L34 53 M153 18 V42 L166 53 M47 182 V158 L34 147 M153 182 V158 L166 147 M60 188 V176 L77 165 M140 188 V176 L123 165" stroke-width="1.2"/></g><g class="disc-rinzler"><circle cx="100" cy="100" r="98" fill="#292c2e" stroke="none"/><circle cx="100" cy="100" r="56" fill="#101216" stroke="none"/><circle cx="100" cy="100" r="97" stroke-width="1.7"/><circle cx="100" cy="100" r="51" stroke-width="1.6"/><path d="M77 27 A77 77 0 1 0 123 27 M77 33 A71 71 0 1 0 123 33" stroke-width="2.3"/><path d="M77 27 V34 L60 24 V12 M123 27 V34 L140 24 V12 M47 18 V42 L34 53 M153 18 V42 L166 53 M47 182 V158 L34 147 M153 182 V158 L166 147 M60 188 V176 L77 165 M140 188 V176 L123 165" stroke-width="1.2"/><circle cx="100" cy="100" r="88" stroke-width="3"/><circle cx="100" cy="100" r="83" stroke-width="1"/></g><g class="disc-quorra"><circle cx="100" cy="100" r="98" fill="#292c2e" stroke="none"/><circle cx="100" cy="100" r="56" fill="#101216" stroke="none"/><circle cx="100" cy="100" r="97" stroke-width="4"/><circle cx="100" cy="100" r="51" stroke-width="2"/><path d="M77 27 A77 77 0 1 0 123 27" stroke-width="5"/></g><g class="disc-sierra"><circle cx="100" cy="100" r="98" fill="#292c2e" stroke="none"/><circle cx="100" cy="100" r="56" fill="#101216" stroke="none"/><circle cx="100" cy="100" r="97" stroke-width="1.7"/><circle cx="100" cy="100" r="51" stroke-width="1.6"/><path d="M77 27 A77 77 0 1 0 123 27 M77 33 A71 71 0 1 0 123 33" stroke-width="2.3"/><path d="M77 27 V34 L60 24 V12 M123 27 V34 L140 24 V12 M47 18 V42 L34 53 M153 18 V42 L166 53 M47 182 V158 L34 147 M153 182 V158 L166 147 M60 188 V176 L77 165 M140 188 V176 L123 165" stroke-width="1.2"/><circle cx="100" cy="100" r="87" stroke-dasharray="3 8" stroke-width="2"/></g><g class="disc-ares"><path d="M15.6727 77.3561 Q9.7895 67.1661 11.1231 64.8562 L25.1261 40.6023 Q26.4597 38.2924 38.2262 38.2924 L161.7738 38.2924 Q173.5403 38.2924 174.8739 40.6023 L188.8769 64.8562 Q190.2105 67.1661 184.3273 77.3561 L122.5534 184.3515 Q116.6702 194.5415 114.0030 194.5415 L85.9970 194.5415 Q83.3298 194.5415 77.4466 184.3515 Z M53.4443 87.4987 Q50.1963 81.8729 50.9326 80.5977 L58.6634 67.2075 Q59.3996 65.9323 65.8957 65.9323 L134.1043 65.9323 Q140.6004 65.9323 141.3366 67.2075 L149.0674 80.5977 Q149.8037 81.8729 146.5557 87.4987 L112.4514 146.5691 Q109.2034 152.1948 107.7308 152.1948 L92.2692 152.1948 Q90.7966 152.1948 87.5486 146.5691 Z" fill="#19171a" fill-rule="evenodd" stroke="none"/><path d="M15.6727 77.3561 Q9.7895 67.1661 11.1231 64.8562 L25.1261 40.6023 Q26.4597 38.2924 38.2262 38.2924 L161.7738 38.2924 Q173.5403 38.2924 174.8739 40.6023 L188.8769 64.8562 Q190.2105 67.1661 184.3273 77.3561 L122.5534 184.3515 Q116.6702 194.5415 114.0030 194.5415 L85.9970 194.5415 Q83.3298 194.5415 77.4466 184.3515 Z" stroke-width="5" stroke-opacity=".35"/><path d="M15.6727 77.3561 Q9.7895 67.1661 11.1231 64.8562 L25.1261 40.6023 Q26.4597 38.2924 38.2262 38.2924 L161.7738 38.2924 Q173.5403 38.2924 174.8739 40.6023 L188.8769 64.8562 Q190.2105 67.1661 184.3273 77.3561 L122.5534 184.3515 Q116.6702 194.5415 114.0030 194.5415 L85.9970 194.5415 Q83.3298 194.5415 77.4466 184.3515 Z" stroke-width="3"/><path d="M15.6727 77.3561 Q9.7895 67.1661 11.1231 64.8562 L25.1261 40.6023 Q26.4597 38.2924 38.2262 38.2924 L161.7738 38.2924 Q173.5403 38.2924 174.8739 40.6023 L188.8769 64.8562 Q190.2105 67.1661 184.3273 77.3561 L122.5534 184.3515 Q116.6702 194.5415 114.0030 194.5415 L85.9970 194.5415 Q83.3298 194.5415 77.4466 184.3515 Z" stroke="#ffab8c" stroke-width=".7" stroke-dasharray=".7 2"/><defs><clipPath id="__ARES_APERTURE__"><path d="M53.4443 87.4987 Q50.1963 81.8729 50.9326 80.5977 L58.6634 67.2075 Q59.3996 65.9323 65.8957 65.9323 L134.1043 65.9323 Q140.6004 65.9323 141.3366 67.2075 L149.0674 80.5977 Q149.8037 81.8729 146.5557 87.4987 L112.4514 146.5691 Q109.2034 152.1948 107.7308 152.1948 L92.2692 152.1948 Q90.7966 152.1948 87.5486 146.5691 Z"/></clipPath></defs><g clip-path="url(#__ARES_APERTURE__)"><image class="tron-ares-art" x="45" y="45" width="110" height="110" preserveAspectRatio="xMidYMid slice"/></g><path d="M53.4443 87.4987 Q50.1963 81.8729 50.9326 80.5977 L58.6634 67.2075 Q59.3996 65.9323 65.8957 65.9323 L134.1043 65.9323 Q140.6004 65.9323 141.3366 67.2075 L149.0674 80.5977 Q149.8037 81.8729 146.5557 87.4987 L112.4514 146.5691 Q109.2034 152.1948 107.7308 152.1948 L92.2692 152.1948 Q90.7966 152.1948 87.5486 146.5691 Z" stroke-width="2.5"/><g transform="rotate(0 100 100)"><path d="M55 135 L78 177 L84 188 L116 188 L122 177 L145 135 L123 144 L110 166 H90 L77 144 Z" fill="#302d31" stroke="none"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke="#591919" stroke-width="7" stroke-linecap="round"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke-width="3.5" stroke-linecap="round"/><path d="M86 176 H114 L111 187 H89 Z" fill="#343236" stroke="#08080a" stroke-width="2"/><path d="M94 178 V184 M106 178 V184" stroke-width="2" stroke-linecap="round"/></g><g transform="rotate(120 100 100)"><path d="M55 135 L78 177 L84 188 L116 188 L122 177 L145 135 L123 144 L110 166 H90 L77 144 Z" fill="#302d31" stroke="none"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke="#591919" stroke-width="7" stroke-linecap="round"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke-width="3.5" stroke-linecap="round"/><path d="M86 176 H114 L111 187 H89 Z" fill="#343236" stroke="#08080a" stroke-width="2"/><path d="M94 178 V184 M106 178 V184" stroke-width="2" stroke-linecap="round"/></g><g transform="rotate(240 100 100)"><path d="M55 135 L78 177 L84 188 L116 188 L122 177 L145 135 L123 144 L110 166 H90 L77 144 Z" fill="#302d31" stroke="none"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke="#591919" stroke-width="7" stroke-linecap="round"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke-width="3.5" stroke-linecap="round"/><path d="M86 176 H114 L111 187 H89 Z" fill="#343236" stroke="#08080a" stroke-width="2"/><path d="M94 178 V184 M106 178 V184" stroke-width="2" stroke-linecap="round"/></g></g>' +
+        '<svg class="tron-shared-disc" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true">' +
+        machinedDiscSvg +
+        mechanicalDiscSvg +
+        aresDiscSvg +
         thorneDiscSvg +
         abraxasDiscSvg +
         yoriDiscSvg +
         "</svg>";
     function renderIdentityDisc(surface) {
-        return identityDiscSvg.replaceAll(
-            "__ARES_APERTURE__",
-            "tron-ares-aperture-" + surface
-        );
+        return identityDiscSvg
+            .replaceAll("__DISC_SURFACE__", surface)
+            .replaceAll("__ARES_APERTURE__", "tron-ares-aperture-" + surface);
     }
     function setIdentityDiscCover(container, url) {
         const artwork = container.querySelector(".tron-ares-art");

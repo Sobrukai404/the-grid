@@ -93,19 +93,19 @@ Sierra's disc is an original artistic interpretation created specifically for th
 
 ### THORNE
 
-![THORNE Identity Disc preview](preview/thorne.webp)
+![THORNE Identity Disc preview](preview/thorne.png)
 
 A lime-green Identity Disc with dark, angular facets separated by luminous fractures.
 
 ### ABRAXAS
 
-![ABRAXAS Identity Disc preview](preview/abraxas.webp)
+![ABRAXAS Identity Disc preview](preview/abraxas.png)
 
 An electric-yellow disc with jagged fragments and broken circuits set against dark facets.
 
 ### YORI
 
-![YORI Identity Disc preview](preview/yori.webp)
+![YORI Identity Disc preview](preview/yori.png)
 
 A neon-pink disc with orbital arcs, violet surfaces, and four illuminated junctions.
 
