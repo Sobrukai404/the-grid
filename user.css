@@ -2502,7 +2502,7 @@ body.tron-no-canvas #tron-canvas {
   display: none;
 }
 
-[data-tron-disc-scheme="grid"] .tron-shared-disc > .disc-grid {
+[data-tron-disc-scheme="flynn"] .tron-shared-disc > .disc-flynn {
   display: inline;
 }
 
@@ -2523,6 +2523,18 @@ body.tron-no-canvas #tron-canvas {
 }
 
 [data-tron-disc-scheme="ares"] .tron-shared-disc > .disc-ares {
+  display: inline;
+}
+
+[data-tron-disc-scheme="thorne"] .tron-shared-disc > .disc-thorne {
+  display: inline;
+}
+
+[data-tron-disc-scheme="abraxas"] .tron-shared-disc > .disc-abraxas {
+  display: inline;
+}
+
+[data-tron-disc-scheme="yori"] .tron-shared-disc > .disc-yori {
   display: inline;
 }
 

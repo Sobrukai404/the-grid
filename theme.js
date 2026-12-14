@@ -2,6 +2,7 @@
 (() => {
     "use strict";
     window.__tronGridCleanup?.();
+    const defaultScheme = "Flynn";
     const CONFIG = {
         preset: "balanced",
         boot: true,
@@ -9,7 +10,17 @@
         cycleGrid: 48,
         hud: true,
         hidePlayerBar: true,
-        topbarSchemes: ["Grid", "CLU", "Rinzler", "Quorra", "Ares", "Sierra"],
+        topbarSchemes: [
+            defaultScheme,
+            "CLU",
+            "Rinzler",
+            "Quorra",
+            "Ares",
+            "Sierra",
+            "Thorne",
+            "Abraxas",
+            "Yori"
+        ],
         toast: "auto",
         ambientAfterSec: 90,
         pauseWhenUnfocusedSec: 3,
@@ -70,7 +81,7 @@
     };
     const e = Object.keys(t);
     const o = {
-        Grid: {
+        Flynn: {
             text: "DCF9FF",
             subtext: "91ADB8",
             main: "080E14",
@@ -231,6 +242,87 @@
             heart: "70E8FF",
             "pill-bg": "130B1B",
             "radio-btn-active": "B26BFF"
+        },
+        Thorne: {
+            text: "EAF8E5",
+            subtext: "A6B8A4",
+            main: "080E0A",
+            "main-elevated": "101915",
+            highlight: "18271D",
+            "highlight-elevated": "22372A",
+            sidebar: "0B130E",
+            player: "101B14",
+            card: "142119",
+            shadow: "000000",
+            "selected-row": "354820",
+            button: "B8FF37",
+            "button-active": "D8FF8D",
+            "button-disabled": "435434",
+            "tab-active": "23311B",
+            notification: "344524",
+            "notification-error": "FF8A56",
+            misc: "34473B",
+            "play-button": "B8FF37",
+            "play-button-active": "D8FF8D",
+            "progress-fg": "B8FF37",
+            "progress-bg": "2D4232",
+            heart: "57E894",
+            "pill-bg": "18271D",
+            "radio-btn-active": "B8FF37"
+        },
+        Abraxas: {
+            text: "FFF9D8",
+            subtext: "BDB58C",
+            main: "0F0D06",
+            "main-elevated": "171409",
+            highlight: "211C0D",
+            "highlight-elevated": "302910",
+            sidebar: "131006",
+            player: "1A1609",
+            card: "211B0D",
+            shadow: "000000",
+            "selected-row": "473B12",
+            button: "F9EC27",
+            "button-active": "FFF787",
+            "button-disabled": "554C25",
+            "tab-active": "2C250D",
+            notification: "4A3F15",
+            "notification-error": "FF7452",
+            misc: "524624",
+            "play-button": "F9EC27",
+            "play-button-active": "FFF787",
+            "progress-fg": "F9EC27",
+            "progress-bg": "3C331B",
+            heart: "FFAB35",
+            "pill-bg": "211B0D",
+            "radio-btn-active": "F9EC27"
+        },
+        Yori: {
+            text: "FCEAF5",
+            subtext: "C2A6B8",
+            main: "100910",
+            "main-elevated": "190F1C",
+            highlight: "28172B",
+            "highlight-elevated": "382039",
+            sidebar: "140C17",
+            player: "1D1120",
+            card: "231427",
+            shadow: "000000",
+            "selected-row": "4D2550",
+            button: "FF79C7",
+            "button-active": "FFB8E5",
+            "button-disabled": "56344C",
+            "tab-active": "301932",
+            notification: "492449",
+            "notification-error": "FF866D",
+            misc: "4C2B48",
+            "play-button": "FF79C7",
+            "play-button-active": "FFB8E5",
+            "progress-fg": "FF79C7",
+            "progress-bg": "372039",
+            heart: "D9A9FF",
+            "pill-bg": "231427",
+            "radio-btn-active": "FF79C7"
         }
     };
     const r =
@@ -354,9 +446,10 @@
     }
     const L = () => S.enabled && CONFIG.canvas && !H.matches;
     const B = () => S.enabled && !H.matches;
-    const E = Object.keys(o.Grid);
+    const E = Object.keys(o[defaultScheme]);
     const T = ["AUTO", ...Object.keys(o)];
     let P = m.get("scheme", "AUTO");
+    if (P === "Grid") P = defaultScheme;
     if (P === "Sark") P = "Sierra";
     if (!T.includes(P)) P = "AUTO";
     let R = null,
@@ -381,7 +474,7 @@
         P = t;
         m.set("scheme", t);
         document.documentElement.dataset.tronDiscScheme = (
-            N() === "AUTO" ? "Grid" : N()
+            N() === "AUTO" ? defaultScheme : N()
         ).toLowerCase();
         F();
         q();
@@ -400,7 +493,7 @@
     }
     function q() {
         const scheme = N();
-        if (D) D.value = scheme === "AUTO" ? "Grid" : scheme;
+        if (D) D.value = scheme === "AUTO" ? defaultScheme : scheme;
         try {
             if (R) R.label = "Esquema: " + scheme;
         } catch (t) {}
@@ -438,11 +531,13 @@
         _(t[(t.indexOf(N()) + 1) % t.length]);
     }
     O(P);
-    window.__tronSetScheme = (t) => {
-        const k = Object.keys(o).find(
-            (k) => k.toLowerCase() === String(t).toLowerCase()
-        );
-        if (k) O(k);
+    window.__tronSetScheme = (name) => {
+        const requested = String(name).toLowerCase();
+        const scheme =
+            requested === "grid"
+                ? defaultScheme
+                : Object.keys(o).find((key) => key.toLowerCase() === requested);
+        if (scheme) O(scheme);
     };
     async function U() {
         try {
@@ -1097,8 +1192,102 @@
         power: '<svg viewBox="0 0 16 16"><path d="M8 1.5v6M4.2 4a5.5 5.5 0 1 0 7.6 0"/></svg>',
         bar: '<svg viewBox="0 0 16 16"><rect x="1.5" y="9.5" width="13" height="4.5" rx="1"/><path d="M4 6V3.5M8 6V2M12 6V4.5"/></svg>'
     };
+    const thorneDiscSvg = `<g class="disc-thorne">
+  <path d="M100 3 133 9 164 23 186 49 196 83 194 119 176 153 151 178 119 194 85 197 53 184 26 161 9 131 3 96 12 62 30 34 64 12Z
+           M100 49 126 55 146 76 151 103 139 131 117 147 91 151 66 140 51 115 50 89 61 67 79 54Z"
+    fill="#131d19" fill-rule="evenodd" stroke="#526454" stroke-width="1.5"/>
+  <path d="M14 65 33 37 67 14 79 36 65 54 43 62 35 85 13 96Z
+           M104 6 132 12 163 27 178 46 159 49 147 61 130 48 112 43Z
+           M183 55 193 84 190 118 178 142 162 128 165 110 153 96 154 75Z
+           M169 151 150 174 117 191 93 193 105 179 110 156 132 146 147 134Z
+           M82 192 55 180 29 158 16 136 35 129 50 141 57 157 78 164Z
+           M10 101 27 96 42 102 43 117 28 123 15 130Z"
+    fill="#334640" stroke="#0b110e" stroke-width="2"/>
+  <path d="M33 38 66 15 58 38 43 47Z M133 13 163 28 165 38 146 33Z
+           M188 76 190 117 180 130 176 110 181 91Z M153 172 120 188 115 175 127 161Z
+           M54 178 31 157 47 155 60 170Z M10 102 29 100 21 112 13 116Z"
+    fill="#596b60" stroke="none"/>
+  <path d="M39 59 49 57 67 51 79 37 82 15 95 9 96 35 88 52 67 57 58 68 44 71 30 94 23 92Z
+           M164 49 180 49 185 57 161 68 156 82 149 82 153 66Z
+           M153 95 167 110 162 128 176 142 171 151 149 136 153 117 146 107Z
+           M112 157 114 170 102 188 88 194 89 176 103 168 104 151Z
+           M38 129 49 131 58 147 63 156 83 161 87 173 79 173 73 167 57 166 48 153Z"
+    fill="currentColor" stroke="none"/>
+  <path d="M32 38 51 37 58 28 66 28 M47 63 43 59 30 64 22 80
+           M102 24 116 30 126 27 140 36 153 37
+           M177 67 174 82 181 89 176 104 185 114
+           M153 143 158 151 139 164 135 173 123 181
+           M34 140 24 141 28 152 40 163 M75 173 70 180 75 188"
+    stroke-width="1.7" stroke-opacity=".73"/>
+  <path d="M61 65 80 53 99 48 123 54 145 75 M151 103 138 130 115 147 91 152
+           M73 146 61 136 49 113 51 91"
+    stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M54 86 60 75 70 68 M143 82 147 93 M84 150 90 152 M50 106 50 113"
+    stroke="#edf9e5" stroke-width="1.4" stroke-opacity=".8"/>
+</g>`;
+    const abraxasDiscSvg = `<g class="disc-abraxas">
+  <path d="M100 5 143 15 171 36 190 69 197 107 187 145 160 177 121 193 83 195 47 180 20 154 5 115 8 73 25 42 56 17Z
+           M100 49 121 53 143 71 151 97 147 117 134 136 113 149 90 151 67 139 52 118 49 92 60 69 79 54Z"
+    fill="#1c1a10" fill-rule="evenodd" stroke="#645728" stroke-width="1.3"/>
+  <path d="M13 76 30 44 53 22 78 15 69 32 58 36 51 57 35 71 40 89 24 102 11 98Z
+           M96 11 135 18 159 30 170 41 151 47 136 39 128 47 107 40 96 32Z
+           M177 49 188 71 190 90 179 99 183 120 168 141 152 128 157 117 172 117 170 97 158 87 151 66Z
+           M185 141 163 171 125 188 102 190 95 174 112 158 129 160 144 140 162 151 171 143Z
+           M89 190 52 176 28 156 17 134 30 129 45 135 48 149 63 151 70 165 90 168Z"
+    fill="#37301d" stroke="#0e0d08" stroke-width="2"/>
+  <path d="M21 45 36 31 37 41 29 51 30 60 19 57Z
+           M59 20 66 13 82 10 78 22 67 24 70 38 61 43 55 33Z
+           M75 43 90 37 101 40 99 49 79 56 65 68 59 65 63 53Z
+           M134 18 153 24 156 31 177 41 172 48 147 42 146 32 131 31Z
+           M174 67 189 66 193 88 182 93 173 86Z
+           M149 79 160 82 165 99 156 105 151 98Z
+           M174 117 190 117 182 135 173 136 165 149 159 143 164 130 171 129Z
+           M147 150 157 155 149 168 130 172 131 185 115 191 110 181 121 174 124 158 135 159Z
+           M49 163 67 157 72 169 82 170 88 186 75 186 72 176 54 178Z
+           M7 108 20 102 26 111 22 120 36 125 33 134 19 132 16 123 9 122Z"
+    fill="currentColor" stroke="none"/>
+  <path d="M31 83 45 83 50 73 61 75 M57 91 61 83 77 73 M100 24 115 27 114 34 127 34
+           M137 55 144 53 151 60 160 58 M169 104 176 108 176 115
+           M111 149 115 143 128 141 137 128 M117 162 105 161 106 154
+           M75 145 67 142 63 130 55 126 M37 148 43 157 53 161"
+    stroke-width="2.4" stroke-opacity=".83"/>
+  <path d="M4 76h8v6H4z M187 101h10v5h-10z M99 185h9v8h-9z M51 55h6v5h-6z M143 108h8v5h-8z"
+    fill="#fff6b2" stroke="none"/>
+</g>`;
+    const yoriDiscSvg = `<g class="disc-yori">
+  <circle cx="100" cy="100" r="96" fill="#261726" stroke="#633751" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="87" stroke-width="1.6" stroke-opacity=".65"/>
+  <circle cx="100" cy="100" r="57" fill="#140e18" stroke="#7b4368" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="52" stroke-width="2.4" stroke-opacity=".82"/>
+  <g stroke-linecap="round">
+    <path d="M42 27 A93 93 0 0 1 158 27 M173 42 A93 93 0 0 1 173 158
+             M158 173 A93 93 0 0 1 42 173 M27 158 A93 93 0 0 1 27 42"
+      stroke-width="3"/>
+    <path d="M27 83 C30 52 55 31 86 26 C69 39 64 55 62 65 C45 66 35 73 27 83Z
+             M173 117 C170 148 145 169 114 174 C131 161 136 145 138 135 C155 134 165 127 173 117Z"
+      fill="#4f284b" stroke="#a65a90" stroke-width="1.5"/>
+    <path d="M117 27 C148 30 169 55 174 86 C161 69 145 64 135 62 C134 45 127 35 117 27Z
+             M83 173 C52 170 31 145 26 114 C39 131 55 136 65 138 C66 155 73 165 83 173Z"
+      fill="#3f233e" stroke="#a65a90" stroke-width="1.5"/>
+    <path d="M31 77 C41 51 57 43 73 37 M123 31 C149 41 157 57 163 73
+             M169 123 C159 149 143 157 127 163 M77 169 C51 159 43 143 37 127"
+      stroke-width="2.4"/>
+    <path d="M100 16 V28 L93 41 H107 L100 28 M184 100 H172 L159 93 V107 L172 100
+             M100 184 V172 L107 159 H93 L100 172 M16 100 H28 L41 107 V93 L28 100"
+      fill="currentColor" stroke-width="1.6"/>
+    <path d="M94 49 A51 51 0 0 1 106 49 M151 94 A51 51 0 0 1 151 106
+             M106 151 A51 51 0 0 1 94 151 M49 106 A51 51 0 0 1 49 94"
+      stroke="#ffe0f4" stroke-width="2.5"/>
+  </g>
+  <path d="M100 10l4 7h-8z M190 100l-7 4v-8z M100 190l-4-7h8z M10 100l7-4v8z"
+    fill="#ffe0f4" stroke="none"/>
+</g>`;
     const identityDiscSvg =
-        '<svg class="tron-shared-disc" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true"><g class="disc-grid"><circle cx="100" cy="100" r="98" fill="#292c2e" stroke="none"/><circle cx="100" cy="100" r="56" fill="#101216" stroke="none"/><circle cx="100" cy="100" r="97" stroke-width="4"/><circle cx="100" cy="100" r="51" stroke-width="2"/><path d="M77 27 A77 77 0 1 0 123 27" stroke-width="5"/></g><g class="disc-clu"><circle cx="100" cy="100" r="98" fill="#292c2e" stroke="none"/><circle cx="100" cy="100" r="56" fill="#101216" stroke="none"/><circle cx="100" cy="100" r="97" stroke-width="1.7"/><circle cx="100" cy="100" r="51" stroke-width="1.6"/><path d="M77 27 A77 77 0 1 0 123 27 M77 33 A71 71 0 1 0 123 33" stroke-width="2.3"/><path d="M77 27 V34 L60 24 V12 M123 27 V34 L140 24 V12 M47 18 V42 L34 53 M153 18 V42 L166 53 M47 182 V158 L34 147 M153 182 V158 L166 147 M60 188 V176 L77 165 M140 188 V176 L123 165" stroke-width="1.2"/></g><g class="disc-rinzler"><circle cx="100" cy="100" r="98" fill="#292c2e" stroke="none"/><circle cx="100" cy="100" r="56" fill="#101216" stroke="none"/><circle cx="100" cy="100" r="97" stroke-width="1.7"/><circle cx="100" cy="100" r="51" stroke-width="1.6"/><path d="M77 27 A77 77 0 1 0 123 27 M77 33 A71 71 0 1 0 123 33" stroke-width="2.3"/><path d="M77 27 V34 L60 24 V12 M123 27 V34 L140 24 V12 M47 18 V42 L34 53 M153 18 V42 L166 53 M47 182 V158 L34 147 M153 182 V158 L166 147 M60 188 V176 L77 165 M140 188 V176 L123 165" stroke-width="1.2"/><circle cx="100" cy="100" r="88" stroke-width="3"/><circle cx="100" cy="100" r="83" stroke-width="1"/></g><g class="disc-quorra"><circle cx="100" cy="100" r="98" fill="#292c2e" stroke="none"/><circle cx="100" cy="100" r="56" fill="#101216" stroke="none"/><circle cx="100" cy="100" r="97" stroke-width="4"/><circle cx="100" cy="100" r="51" stroke-width="2"/><path d="M77 27 A77 77 0 1 0 123 27" stroke-width="5"/></g><g class="disc-sierra"><circle cx="100" cy="100" r="98" fill="#292c2e" stroke="none"/><circle cx="100" cy="100" r="56" fill="#101216" stroke="none"/><circle cx="100" cy="100" r="97" stroke-width="1.7"/><circle cx="100" cy="100" r="51" stroke-width="1.6"/><path d="M77 27 A77 77 0 1 0 123 27 M77 33 A71 71 0 1 0 123 33" stroke-width="2.3"/><path d="M77 27 V34 L60 24 V12 M123 27 V34 L140 24 V12 M47 18 V42 L34 53 M153 18 V42 L166 53 M47 182 V158 L34 147 M153 182 V158 L166 147 M60 188 V176 L77 165 M140 188 V176 L123 165" stroke-width="1.2"/><circle cx="100" cy="100" r="87" stroke-dasharray="3 8" stroke-width="2"/></g><g class="disc-ares"><path d="M15.6727 77.3561 Q9.7895 67.1661 11.1231 64.8562 L25.1261 40.6023 Q26.4597 38.2924 38.2262 38.2924 L161.7738 38.2924 Q173.5403 38.2924 174.8739 40.6023 L188.8769 64.8562 Q190.2105 67.1661 184.3273 77.3561 L122.5534 184.3515 Q116.6702 194.5415 114.0030 194.5415 L85.9970 194.5415 Q83.3298 194.5415 77.4466 184.3515 Z M53.4443 87.4987 Q50.1963 81.8729 50.9326 80.5977 L58.6634 67.2075 Q59.3996 65.9323 65.8957 65.9323 L134.1043 65.9323 Q140.6004 65.9323 141.3366 67.2075 L149.0674 80.5977 Q149.8037 81.8729 146.5557 87.4987 L112.4514 146.5691 Q109.2034 152.1948 107.7308 152.1948 L92.2692 152.1948 Q90.7966 152.1948 87.5486 146.5691 Z" fill="#19171a" fill-rule="evenodd" stroke="none"/><path d="M15.6727 77.3561 Q9.7895 67.1661 11.1231 64.8562 L25.1261 40.6023 Q26.4597 38.2924 38.2262 38.2924 L161.7738 38.2924 Q173.5403 38.2924 174.8739 40.6023 L188.8769 64.8562 Q190.2105 67.1661 184.3273 77.3561 L122.5534 184.3515 Q116.6702 194.5415 114.0030 194.5415 L85.9970 194.5415 Q83.3298 194.5415 77.4466 184.3515 Z" stroke-width="5" stroke-opacity=".35"/><path d="M15.6727 77.3561 Q9.7895 67.1661 11.1231 64.8562 L25.1261 40.6023 Q26.4597 38.2924 38.2262 38.2924 L161.7738 38.2924 Q173.5403 38.2924 174.8739 40.6023 L188.8769 64.8562 Q190.2105 67.1661 184.3273 77.3561 L122.5534 184.3515 Q116.6702 194.5415 114.0030 194.5415 L85.9970 194.5415 Q83.3298 194.5415 77.4466 184.3515 Z" stroke-width="3"/><path d="M15.6727 77.3561 Q9.7895 67.1661 11.1231 64.8562 L25.1261 40.6023 Q26.4597 38.2924 38.2262 38.2924 L161.7738 38.2924 Q173.5403 38.2924 174.8739 40.6023 L188.8769 64.8562 Q190.2105 67.1661 184.3273 77.3561 L122.5534 184.3515 Q116.6702 194.5415 114.0030 194.5415 L85.9970 194.5415 Q83.3298 194.5415 77.4466 184.3515 Z" stroke="#ffab8c" stroke-width=".7" stroke-dasharray=".7 2"/><defs><clipPath id="__ARES_APERTURE__"><path d="M53.4443 87.4987 Q50.1963 81.8729 50.9326 80.5977 L58.6634 67.2075 Q59.3996 65.9323 65.8957 65.9323 L134.1043 65.9323 Q140.6004 65.9323 141.3366 67.2075 L149.0674 80.5977 Q149.8037 81.8729 146.5557 87.4987 L112.4514 146.5691 Q109.2034 152.1948 107.7308 152.1948 L92.2692 152.1948 Q90.7966 152.1948 87.5486 146.5691 Z"/></clipPath></defs><g clip-path="url(#__ARES_APERTURE__)"><image class="tron-ares-art" x="45" y="45" width="110" height="110" preserveAspectRatio="xMidYMid slice"/></g><path d="M53.4443 87.4987 Q50.1963 81.8729 50.9326 80.5977 L58.6634 67.2075 Q59.3996 65.9323 65.8957 65.9323 L134.1043 65.9323 Q140.6004 65.9323 141.3366 67.2075 L149.0674 80.5977 Q149.8037 81.8729 146.5557 87.4987 L112.4514 146.5691 Q109.2034 152.1948 107.7308 152.1948 L92.2692 152.1948 Q90.7966 152.1948 87.5486 146.5691 Z" stroke-width="2.5"/><g transform="rotate(0 100 100)"><path d="M55 135 L78 177 L84 188 L116 188 L122 177 L145 135 L123 144 L110 166 H90 L77 144 Z" fill="#302d31" stroke="none"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke="#591919" stroke-width="7" stroke-linecap="round"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke-width="3.5" stroke-linecap="round"/><path d="M86 176 H114 L111 187 H89 Z" fill="#343236" stroke="#08080a" stroke-width="2"/><path d="M94 178 V184 M106 178 V184" stroke-width="2" stroke-linecap="round"/></g><g transform="rotate(120 100 100)"><path d="M55 135 L78 177 L84 188 L116 188 L122 177 L145 135 L123 144 L110 166 H90 L77 144 Z" fill="#302d31" stroke="none"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke="#591919" stroke-width="7" stroke-linecap="round"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke-width="3.5" stroke-linecap="round"/><path d="M86 176 H114 L111 187 H89 Z" fill="#343236" stroke="#08080a" stroke-width="2"/><path d="M94 178 V184 M106 178 V184" stroke-width="2" stroke-linecap="round"/></g><g transform="rotate(240 100 100)"><path d="M55 135 L78 177 L84 188 L116 188 L122 177 L145 135 L123 144 L110 166 H90 L77 144 Z" fill="#302d31" stroke="none"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke="#591919" stroke-width="7" stroke-linecap="round"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke-width="3.5" stroke-linecap="round"/><path d="M86 176 H114 L111 187 H89 Z" fill="#343236" stroke="#08080a" stroke-width="2"/><path d="M94 178 V184 M106 178 V184" stroke-width="2" stroke-linecap="round"/></g></g></svg>';
+        '<svg class="tron-shared-disc" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true"><g class="disc-flynn"><circle cx="100" cy="100" r="98" fill="#292c2e" stroke="none"/><circle cx="100" cy="100" r="56" fill="#101216" stroke="none"/><circle cx="100" cy="100" r="97" stroke-width="4"/><circle cx="100" cy="100" r="51" stroke-width="2"/><path d="M77 27 A77 77 0 1 0 123 27" stroke-width="5"/></g><g class="disc-clu"><circle cx="100" cy="100" r="98" fill="#292c2e" stroke="none"/><circle cx="100" cy="100" r="56" fill="#101216" stroke="none"/><circle cx="100" cy="100" r="97" stroke-width="1.7"/><circle cx="100" cy="100" r="51" stroke-width="1.6"/><path d="M77 27 A77 77 0 1 0 123 27 M77 33 A71 71 0 1 0 123 33" stroke-width="2.3"/><path d="M77 27 V34 L60 24 V12 M123 27 V34 L140 24 V12 M47 18 V42 L34 53 M153 18 V42 L166 53 M47 182 V158 L34 147 M153 182 V158 L166 147 M60 188 V176 L77 165 M140 188 V176 L123 165" stroke-width="1.2"/></g><g class="disc-rinzler"><circle cx="100" cy="100" r="98" fill="#292c2e" stroke="none"/><circle cx="100" cy="100" r="56" fill="#101216" stroke="none"/><circle cx="100" cy="100" r="97" stroke-width="1.7"/><circle cx="100" cy="100" r="51" stroke-width="1.6"/><path d="M77 27 A77 77 0 1 0 123 27 M77 33 A71 71 0 1 0 123 33" stroke-width="2.3"/><path d="M77 27 V34 L60 24 V12 M123 27 V34 L140 24 V12 M47 18 V42 L34 53 M153 18 V42 L166 53 M47 182 V158 L34 147 M153 182 V158 L166 147 M60 188 V176 L77 165 M140 188 V176 L123 165" stroke-width="1.2"/><circle cx="100" cy="100" r="88" stroke-width="3"/><circle cx="100" cy="100" r="83" stroke-width="1"/></g><g class="disc-quorra"><circle cx="100" cy="100" r="98" fill="#292c2e" stroke="none"/><circle cx="100" cy="100" r="56" fill="#101216" stroke="none"/><circle cx="100" cy="100" r="97" stroke-width="4"/><circle cx="100" cy="100" r="51" stroke-width="2"/><path d="M77 27 A77 77 0 1 0 123 27" stroke-width="5"/></g><g class="disc-sierra"><circle cx="100" cy="100" r="98" fill="#292c2e" stroke="none"/><circle cx="100" cy="100" r="56" fill="#101216" stroke="none"/><circle cx="100" cy="100" r="97" stroke-width="1.7"/><circle cx="100" cy="100" r="51" stroke-width="1.6"/><path d="M77 27 A77 77 0 1 0 123 27 M77 33 A71 71 0 1 0 123 33" stroke-width="2.3"/><path d="M77 27 V34 L60 24 V12 M123 27 V34 L140 24 V12 M47 18 V42 L34 53 M153 18 V42 L166 53 M47 182 V158 L34 147 M153 182 V158 L166 147 M60 188 V176 L77 165 M140 188 V176 L123 165" stroke-width="1.2"/><circle cx="100" cy="100" r="87" stroke-dasharray="3 8" stroke-width="2"/></g><g class="disc-ares"><path d="M15.6727 77.3561 Q9.7895 67.1661 11.1231 64.8562 L25.1261 40.6023 Q26.4597 38.2924 38.2262 38.2924 L161.7738 38.2924 Q173.5403 38.2924 174.8739 40.6023 L188.8769 64.8562 Q190.2105 67.1661 184.3273 77.3561 L122.5534 184.3515 Q116.6702 194.5415 114.0030 194.5415 L85.9970 194.5415 Q83.3298 194.5415 77.4466 184.3515 Z M53.4443 87.4987 Q50.1963 81.8729 50.9326 80.5977 L58.6634 67.2075 Q59.3996 65.9323 65.8957 65.9323 L134.1043 65.9323 Q140.6004 65.9323 141.3366 67.2075 L149.0674 80.5977 Q149.8037 81.8729 146.5557 87.4987 L112.4514 146.5691 Q109.2034 152.1948 107.7308 152.1948 L92.2692 152.1948 Q90.7966 152.1948 87.5486 146.5691 Z" fill="#19171a" fill-rule="evenodd" stroke="none"/><path d="M15.6727 77.3561 Q9.7895 67.1661 11.1231 64.8562 L25.1261 40.6023 Q26.4597 38.2924 38.2262 38.2924 L161.7738 38.2924 Q173.5403 38.2924 174.8739 40.6023 L188.8769 64.8562 Q190.2105 67.1661 184.3273 77.3561 L122.5534 184.3515 Q116.6702 194.5415 114.0030 194.5415 L85.9970 194.5415 Q83.3298 194.5415 77.4466 184.3515 Z" stroke-width="5" stroke-opacity=".35"/><path d="M15.6727 77.3561 Q9.7895 67.1661 11.1231 64.8562 L25.1261 40.6023 Q26.4597 38.2924 38.2262 38.2924 L161.7738 38.2924 Q173.5403 38.2924 174.8739 40.6023 L188.8769 64.8562 Q190.2105 67.1661 184.3273 77.3561 L122.5534 184.3515 Q116.6702 194.5415 114.0030 194.5415 L85.9970 194.5415 Q83.3298 194.5415 77.4466 184.3515 Z" stroke-width="3"/><path d="M15.6727 77.3561 Q9.7895 67.1661 11.1231 64.8562 L25.1261 40.6023 Q26.4597 38.2924 38.2262 38.2924 L161.7738 38.2924 Q173.5403 38.2924 174.8739 40.6023 L188.8769 64.8562 Q190.2105 67.1661 184.3273 77.3561 L122.5534 184.3515 Q116.6702 194.5415 114.0030 194.5415 L85.9970 194.5415 Q83.3298 194.5415 77.4466 184.3515 Z" stroke="#ffab8c" stroke-width=".7" stroke-dasharray=".7 2"/><defs><clipPath id="__ARES_APERTURE__"><path d="M53.4443 87.4987 Q50.1963 81.8729 50.9326 80.5977 L58.6634 67.2075 Q59.3996 65.9323 65.8957 65.9323 L134.1043 65.9323 Q140.6004 65.9323 141.3366 67.2075 L149.0674 80.5977 Q149.8037 81.8729 146.5557 87.4987 L112.4514 146.5691 Q109.2034 152.1948 107.7308 152.1948 L92.2692 152.1948 Q90.7966 152.1948 87.5486 146.5691 Z"/></clipPath></defs><g clip-path="url(#__ARES_APERTURE__)"><image class="tron-ares-art" x="45" y="45" width="110" height="110" preserveAspectRatio="xMidYMid slice"/></g><path d="M53.4443 87.4987 Q50.1963 81.8729 50.9326 80.5977 L58.6634 67.2075 Q59.3996 65.9323 65.8957 65.9323 L134.1043 65.9323 Q140.6004 65.9323 141.3366 67.2075 L149.0674 80.5977 Q149.8037 81.8729 146.5557 87.4987 L112.4514 146.5691 Q109.2034 152.1948 107.7308 152.1948 L92.2692 152.1948 Q90.7966 152.1948 87.5486 146.5691 Z" stroke-width="2.5"/><g transform="rotate(0 100 100)"><path d="M55 135 L78 177 L84 188 L116 188 L122 177 L145 135 L123 144 L110 166 H90 L77 144 Z" fill="#302d31" stroke="none"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke="#591919" stroke-width="7" stroke-linecap="round"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke-width="3.5" stroke-linecap="round"/><path d="M86 176 H114 L111 187 H89 Z" fill="#343236" stroke="#08080a" stroke-width="2"/><path d="M94 178 V184 M106 178 V184" stroke-width="2" stroke-linecap="round"/></g><g transform="rotate(120 100 100)"><path d="M55 135 L78 177 L84 188 L116 188 L122 177 L145 135 L123 144 L110 166 H90 L77 144 Z" fill="#302d31" stroke="none"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke="#591919" stroke-width="7" stroke-linecap="round"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke-width="3.5" stroke-linecap="round"/><path d="M86 176 H114 L111 187 H89 Z" fill="#343236" stroke="#08080a" stroke-width="2"/><path d="M94 178 V184 M106 178 V184" stroke-width="2" stroke-linecap="round"/></g><g transform="rotate(240 100 100)"><path d="M55 135 L78 177 L84 188 L116 188 L122 177 L145 135 L123 144 L110 166 H90 L77 144 Z" fill="#302d31" stroke="none"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke="#591919" stroke-width="7" stroke-linecap="round"/><path d="M57 124 L78 163 Q81 169 88 169 H112 Q119 169 122 163 L143 124" stroke-width="3.5" stroke-linecap="round"/><path d="M86 176 H114 L111 187 H89 Z" fill="#343236" stroke="#08080a" stroke-width="2"/><path d="M94 178 V184 M106 178 V184" stroke-width="2" stroke-linecap="round"/></g></g>' +
+        thorneDiscSvg +
+        abraxasDiscSvg +
+        yoriDiscSvg +
+        "</svg>";
     function renderIdentityDisc(surface) {
         return identityDiscSvg.replaceAll(
             "__ARES_APERTURE__",

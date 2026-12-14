@@ -4,7 +4,7 @@
 
 ![Version](https://img.shields.io/badge/version-1.0.0-70e8ff?style=for-the-badge)
 ![Spicetify](https://img.shields.io/badge/Spicetify-Theme-70e8ff?style=for-the-badge)
-![Themes](https://img.shields.io/badge/Color_Schemes-6-b26bff?style=for-the-badge)
+![Themes](https://img.shields.io/badge/Color_Schemes-9-b26bff?style=for-the-badge)
 
 ## About
 
@@ -17,7 +17,7 @@ Designed for users who want Spotify to feel like a digital world of its own.
 ## Features
 
 - **Skeuomorphic interface** — Metallic surfaces, illuminated borders, futuristic panels and layered visual elements.
-- **Six color schemes** — Inspired by characters and environments from the TRON universe.
+- **Nine color schemes** — Inspired by characters and environments from the TRON universe.
 - **Animated Identity Discs** — Rotating structures surrounding stationary album artwork.
 - **Unique disc designs** — Different geometries and circuit patterns depending on the selected color scheme.
 - **Holographic album artwork** — Digital scanlines and illuminated details.
@@ -33,12 +33,15 @@ Designed for users who want Spotify to feel like a digital world of its own.
 
 | Scheme | Color | Identity Disc |
 | --- | --- | --- |
-| Grid | Cyan | Classic Legacy disc |
+| Flynn | Cyan | Classic Legacy disc |
 | CLU | Gold | Angular illuminated circuits |
 | Rinzler | Orange | Dual-disc inspired design |
 | Quorra | Ice White | Classic ISO-inspired disc |
 | Ares | Red | Symmetrical triangular disc |
 | Sierra | Purple | Custom Automata-inspired disc |
+| Thorne | Lime Green | Faceted disc with luminous fractures |
+| Abraxas | Electric Yellow | Fragmented disc with broken circuits |
+| Yori | Neon Pink | Orbital arcs and illuminated junctions |
 
 Each color scheme changes the overall atmosphere of the interface, including its illumination, panels, controls, backgrounds and Identity Discs.
 
@@ -50,9 +53,9 @@ The discs are rendered using scalable vector graphics and CSS, allowing them to 
 
 The album artwork remains stationary while the surrounding disc rotates independently.
 
-### GRID
+### FLYNN
 
-![GRID Identity Disc preview](preview/grid.png)
+![FLYNN Identity Disc preview](preview/grid.png)
 
 The classic circular Identity Disc inspired by TRON: Legacy, featuring cyan illumination and a dark metallic structure.
 
@@ -87,6 +90,24 @@ A red, industrial-style disc inspired by TRON: Ares, featuring a triangular prof
 A purple Identity Disc inspired by the Automata aesthetic, featuring segmented circuitry and violet illumination.
 
 Sierra's disc is an original artistic interpretation created specifically for this theme.
+
+### THORNE
+
+![THORNE Identity Disc preview](preview/thorne.webp)
+
+A lime-green Identity Disc with dark, angular facets separated by luminous fractures.
+
+### ABRAXAS
+
+![ABRAXAS Identity Disc preview](preview/abraxas.webp)
+
+An electric-yellow disc with jagged fragments and broken circuits set against dark facets.
+
+### YORI
+
+![YORI Identity Disc preview](preview/yori.webp)
+
+A neon-pink disc with orbital arcs, violet surfaces, and four illuminated junctions.
 
 ## Player Console
 
@@ -147,7 +168,7 @@ The directory structure should look like this:
 Apply the theme using the following commands:
 
     spicetify config current_theme "The Grid"
-    spicetify config color_scheme Grid
+    spicetify config color_scheme Flynn
     spicetify config inject_css 1
     spicetify config replace_colors 1
     spicetify config inject_theme_js 1
@@ -157,17 +178,20 @@ Apply the theme using the following commands:
 
 Color schemes can be changed directly through the theme's interface or through the Spicetify command line.
 
-    spicetify config color_scheme Grid
+    spicetify config color_scheme Flynn
     spicetify apply
 
 Available scheme names:
 
-- Grid
+- Flynn
 - CLU
 - Rinzler
 - Quorra
 - Ares
 - Sierra
+- Thorne
+- Abraxas
+- Yori
 
 ## Keyboard Shortcuts
 
@@ -227,6 +251,11 @@ Spotify updates may introduce changes that temporarily affect custom themes.
     └── VERSION
 
 ## Version History
+
+### Unreleased
+
+- Added Thorne, Abraxas, and Yori, each with a distinct color scheme and Identity Disc.
+- Renamed the cyan Grid color scheme to Flynn.
 
 ### V1.0.0 — Initial Release
 

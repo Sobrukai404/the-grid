@@ -8,7 +8,7 @@ Copie a pasta `The Grid` para `%appdata%\spicetify\Themes\` (Windows) ou
 `~/.config/spicetify/Themes/` (Linux/macOS). Para achar a pasta: `spicetify path`.
 
 ```
-spicetify config current_theme "The Grid" color_scheme Grid
+spicetify config current_theme "The Grid" color_scheme Flynn
 spicetify config inject_css 1 replace_colors 1 overwrite_assets 1 inject_theme_js 1
 spicetify apply
 ```
@@ -52,10 +52,10 @@ Se ainda estiver pesado: `Ctrl+Alt+P` até `low`, ou `Ctrl+Alt+T` para desligar 
 
 ## Esquemas
 
-`Grid` · `CLU` · `Rinzler` · `Quorra` · `Ares` · `Sierra`
+`Flynn` · `CLU` · `Rinzler` · `Quorra` · `Ares` · `Sierra` · `Thorne` · `Abraxas` · `Yori`
 
 - Fixo: `spicetify config color_scheme CLU` + `spicetify apply`
-- Ao vivo: botão de meia-lua na **topbar** percorre os seis esquemas (lista em `CONFIG.topbarSchemes`); ◐ no console ou `Ctrl+Alt+C` percorrem todos.
+- Ao vivo: botão de meia-lua na **topbar** percorre os nove esquemas (lista em `CONFIG.topbarSchemes`); ◐ no console ou `Ctrl+Alt+C` percorrem todos.
 
 ## Atalhos
 

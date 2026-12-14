@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="The Grid é um tema para Spotify Desktop via Spicetify com seis esquemas de cor, discos animados, console flutuante e Picture-in-Picture."
+      content="The Grid é um tema para Spotify Desktop via Spicetify com nove esquemas de cor, discos animados, console flutuante e Picture-in-Picture."
     />
     <meta name="theme-color" content="#080d13" />
     <title>The Grid — Tema para Spicetify</title>
@@ -284,7 +284,7 @@
       }
       .scheme-controls {
         display: grid;
-        grid-template-columns: repeat(6, minmax(0, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
         gap: 7px;
         margin-top: 14px;
       }
@@ -432,9 +432,6 @@
         h1 span {
           display: inline;
         }
-        .scheme-controls {
-          grid-template-columns: repeat(6, minmax(0, 1fr));
-        }
         .feature {
           padding-inline: 19px;
         }
@@ -519,7 +516,7 @@
             </h1>
             <p>
               Um tema inspirado em TRON para o Spotify Desktop, com discos
-              animados, console flutuante e seis esquemas de cor.
+              animados, console flutuante e nove esquemas de cor.
             </p>
             <div class="actions">
               <a class="button" href="#instalar"
@@ -541,11 +538,11 @@
                 width="1440"
                 height="775"
                 fetchpriority="high"
-                alt="Spotify Desktop com o esquema Grid em ciano, disco de identidade e console flutuante"
+                alt="Spotify Desktop com o esquema Flynn em ciano, disco de identidade e console flutuante"
               />
               <figcaption class="preview-caption">
                 <span>Prévia do Spotify</span>
-                <strong id="scheme-name" aria-live="polite">Grid</strong>
+                <strong id="scheme-name" aria-live="polite">Flynn</strong>
               </figcaption>
             </figure>
             <div
@@ -561,7 +558,7 @@
                 data-color="ciano"
                 aria-pressed="true"
               >
-                Grid
+                Flynn
               </button>
               <button
                 class="scheme"
@@ -612,6 +609,39 @@
                 aria-pressed="false"
               >
                 Sierra
+              </button>
+              <button
+                class="scheme"
+                type="button"
+                style="--swatch: #b8ff37"
+                data-image="thorne"
+                data-color="verde-lima"
+                data-alt="Disco de identidade Thorne com facetas escuras e fissuras verde-lima"
+                aria-pressed="false"
+              >
+                Thorne
+              </button>
+              <button
+                class="scheme"
+                type="button"
+                style="--swatch: #f9ec27"
+                data-image="abraxas"
+                data-color="amarelo elétrico"
+                data-alt="Disco de identidade Abraxas em amarelo elétrico, com trilhas quebradas e fragmentos geométricos"
+                aria-pressed="false"
+              >
+                Abraxas
+              </button>
+              <button
+                class="scheme"
+                type="button"
+                style="--swatch: #ff79c7"
+                data-image="yori"
+                data-color="rosa neon"
+                data-alt="Disco de identidade Yori em rosa neon, com arcos orbitais e quatro junções luminosas"
+                aria-pressed="false"
+              >
+                Yori
               </button>
             </div>
           </section>
@@ -707,11 +737,12 @@
           const name = scheme.textContent.trim();
           preview.src = "./preview/" + scheme.dataset.image + ".webp";
           preview.alt =
+            scheme.dataset.alt ??
             "Spotify Desktop com o esquema " +
-            name +
-            " em " +
-            scheme.dataset.color +
-            ", disco de identidade e console flutuante";
+              name +
+              " em " +
+              scheme.dataset.color +
+              ", disco de identidade e console flutuante";
           caption.textContent = name;
           showcase.style.setProperty(
             "--preview-accent",
