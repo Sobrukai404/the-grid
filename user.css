@@ -1806,6 +1806,20 @@ body.tron-fx-off #tron-fx {
   animation-play-state: running;
 }
 
+/* Ares uses the triangular SVG as the entire HUD frame. */
+[data-tron-disc-scheme="ares"] #tron-hud :is(.tron-disc, .tron-rotor) {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+[data-tron-disc-scheme="ares"] #tron-hud .tron-rotor::before,
+[data-tron-disc-scheme="ares"] #tron-hud .tron-rotor::after {
+  content: none;
+}
+
 .tron-info {
   flex: 1;
   min-width: 0;
