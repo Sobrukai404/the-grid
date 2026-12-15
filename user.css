@@ -2,8 +2,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap");
 
 :root {
-  --tron-city-solid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 700'%3E%3Cg fill='%2305090c'%3E%3Crect x='-30' y='303' width='45' height='138'/%3E%3Crect x='13' y='290' width='21' height='151'/%3E%3Crect x='39' y='357' width='36' height='84'/%3E%3Crect x='79' y='375' width='42' height='66'/%3E%3Crect x='121' y='373' width='46' height='68'/%3E%3Crect x='174' y='303' width='35' height='138'/%3E%3Crect x='201' y='343' width='40' height='98'/%3E%3Crect x='243' y='342' width='29' height='99'/%3E%3Crect x='277' y='375' width='24' height='66'/%3E%3Crect x='304' y='330' width='23' height='111'/%3E%3Crect x='336' y='327' width='29' height='114'/%3E%3Crect x='368' y='336' width='20' height='105'/%3E%3Crect x='399' y='319' width='27' height='122'/%3E%3Crect x='437' y='366' width='41' height='75'/%3E%3Crect x='475' y='377' width='30' height='64'/%3E%3Crect x='495' y='312' width='37' height='129'/%3E%3Crect x='541' y='376' width='36' height='65'/%3E%3Crect x='586' y='331' width='26' height='110'/%3E%3Crect x='605' y='400' width='44' height='41'/%3E%3Crect x='658' y='290' width='29' height='151'/%3E%3Crect x='689' y='403' width='30' height='38'/%3E%3Crect x='714' y='350' width='23' height='91'/%3E%3Crect x='724.5' y='306' width='2' height='44'/%3E%3Crect x='727' y='303' width='46' height='138'/%3E%3Crect x='782' y='364' width='20' height='77'/%3E%3Crect x='806' y='384' width='26' height='57'/%3E%3Crect x='840' y='361' width='32' height='80'/%3E%3Crect x='883' y='366' width='26' height='75'/%3E%3Crect x='915' y='365' width='41' height='76'/%3E%3Crect x='968' y='371' width='22' height='70'/%3E%3Crect x='986' y='300' width='42' height='141'/%3E%3Crect x='1021' y='335' width='32' height='106'/%3E%3Crect x='1046' y='336' width='39' height='105'/%3E%3Crect x='1077' y='377' width='25' height='64'/%3E%3Crect x='1112' y='359' width='27' height='82'/%3E%3Crect x='1149' y='353' width='40' height='88'/%3E%3Crect x='1195' y='294' width='24' height='147'/%3E%3Crect x='1219' y='369' width='34' height='72'/%3E%3C/g%3E%3Cg fill='%2305090c'%3E%3Cpath d='M770 210 L792 104 L1016 104 L1038 210 L1002 210 L988 134 L820 134 L806 210 Z'/%3E%3Cpath d='M756 104 L1052 104 L1040 88 L768 88 Z'/%3E%3C/g%3E%3Cg fill='%2304070a'%3E%3Crect x='-30' y='264' width='63' height='177'/%3E%3Crect x='32' y='366.9' width='49' height='74.1'/%3E%3Crect x='39.7' y='327' width='33.6' height='40.9'/%3E%3Crect x='55.5' y='299' width='2' height='28'/%3E%3Crect x='84' y='321' width='31' height='120'/%3E%3Crect x='98.5' y='277' width='2' height='44'/%3E%3Crect x='124' y='382.2' width='37' height='58.8'/%3E%3Crect x='129.7' y='350.8' width='25.7' height='32.5'/%3E%3Crect x='141.5' y='319.8' width='2' height='31'/%3E%3Crect x='152' y='223' width='57' height='218'/%3E%3Crect x='208' y='216' width='61' height='225'/%3E%3Crect x='267' y='207' width='53' height='234'/%3E%3Crect x='321' y='335.5' width='30' height='105.5'/%3E%3Crect x='326.3' y='278.5' width='19.5' height='58'/%3E%3Crect x='360' y='386.1' width='50' height='54.9'/%3E%3Crect x='368.7' y='356.7' width='32.6' height='30.4'/%3E%3Crect x='406' y='387.2' width='60' height='53.8'/%3E%3Crect x='415.6' y='358.4' width='40.8' height='29.8'/%3E%3Crect x='435' y='327.4' width='2' height='31'/%3E%3Crect x='476' y='388.3' width='70' height='52.7'/%3E%3Crect x='485.3' y='360.1' width='51.4' height='29.2'/%3E%3Crect x='549' y='330.6' width='37' height='110.4'/%3E%3Crect x='552.9' y='270.9' width='29.2' height='60.7'/%3E%3Crect x='595' y='323.4' width='47' height='117.6'/%3E%3Crect x='600.3' y='259.8' width='36.3' height='64.6'/%3E%3Crect x='648' y='333.9' width='56' height='107.1'/%3E%3Crect x='656.7' y='276' width='38.6' height='58.9'/%3E%3Crect x='701' y='360.8' width='31' height='80.2'/%3E%3Crect x='705' y='317.6' width='23' height='44.2'/%3E%3Crect x='741' y='354.8' width='48' height='86.2'/%3E%3Crect x='747.6' y='308.2' width='34.8' height='47.5'/%3E%3Crect x='800' y='382.2' width='56' height='58.8'/%3E%3Crect x='806.9' y='350.8' width='42.3' height='32.5'/%3E%3Crect x='827' y='311.8' width='2' height='39'/%3E%3Crect x='863' y='315.1' width='39' height='125.9'/%3E%3Crect x='868.3' y='247' width='28.3' height='69.1'/%3E%3Crect x='893' y='356.4' width='47' height='84.6'/%3E%3Crect x='899' y='310.8' width='35' height='46.6'/%3E%3Crect x='915.5' y='283.8' width='2' height='27'/%3E%3Crect x='932' y='206' width='49' height='235'/%3E%3Crect x='992' y='351.4' width='63' height='89.6'/%3E%3Crect x='998.6' y='303.1' width='49.9' height='49.3'/%3E%3Crect x='1022.5' y='271.1' width='2' height='32'/%3E%3Crect x='1054' y='358.1' width='50' height='82.9'/%3E%3Crect x='1060.9' y='313.4' width='36.2' height='45.7'/%3E%3Crect x='1107' y='349.2' width='55' height='91.8'/%3E%3Crect x='1117.4' y='299.8' width='34.2' height='50.5'/%3E%3Crect x='1158' y='374.6' width='36' height='66.4'/%3E%3Crect x='1164.7' y='338.9' width='22.6' height='36.7'/%3E%3Crect x='1184' y='346' width='55' height='95'/%3E%3C/g%3E%3Cg fill='%23030609'%3E%3Crect x='-30' y='303.6' width='88' height='137.4'/%3E%3Crect x='-14.4' y='229.2' width='56.8' height='75.4'/%3E%3Crect x='51' y='251.9' width='47' height='189.1'/%3E%3Crect x='58.3' y='149.3' width='32.5' height='103.6'/%3E%3Crect x='73.5' y='128.3' width='2' height='21'/%3E%3Crect x='107' y='156' width='76' height='285'/%3E%3Crect x='178' y='298.6' width='63' height='142.4'/%3E%3Crect x='189.1' y='221.5' width='40.9' height='78.1'/%3E%3Crect x='237' y='338.2' width='80' height='102.8'/%3E%3Crect x='248.8' y='282.8' width='56.3' height='56.5'/%3E%3Crect x='327' y='332.8' width='49' height='108.2'/%3E%3Crect x='335.9' y='274.2' width='31.2' height='59.5'/%3E%3Crect x='341.8' y='245' width='19.4' height='30.2'/%3E%3Crect x='350.5' y='216' width='2' height='29'/%3E%3Crect x='376' y='220' width='73' height='221'/%3E%3Crect x='411.5' y='190' width='2' height='30'/%3E%3Crect x='445' y='109' width='45' height='332'/%3E%3Crect x='498' y='287.6' width='58' height='153.4'/%3E%3Crect x='507.1' y='204.5' width='39.8' height='84.1'/%3E%3Crect x='551' y='223' width='88' height='218'/%3E%3Crect x='634' y='299.8' width='48' height='141.2'/%3E%3Crect x='642.3' y='223.2' width='31.4' height='77.5'/%3E%3Crect x='687' y='287' width='91' height='154'/%3E%3Crect x='770' y='314' width='45' height='127'/%3E%3Crect x='775.1' y='245.3' width='34.8' height='69.7'/%3E%3Crect x='810' y='331.1' width='88' height='109.9'/%3E%3Crect x='819.3' y='271.7' width='69.4' height='60.4'/%3E%3Crect x='896' y='290' width='59' height='151'/%3E%3Crect x='961' y='256' width='53' height='185'/%3E%3Crect x='986.5' y='239' width='2' height='17'/%3E%3Crect x='1019' y='353.6' width='74' height='87.4'/%3E%3Crect x='1031.2' y='306.5' width='49.5' height='48.1'/%3E%3Crect x='1036.6' y='283' width='38.7' height='24.6'/%3E%3Crect x='1084' y='199' width='69' height='242'/%3E%3Crect x='1117.5' y='160' width='2' height='39'/%3E%3Crect x='1144' y='251' width='73' height='190'/%3E%3Crect x='1179.5' y='217' width='2' height='34'/%3E%3Crect x='1217' y='349.8' width='92' height='91.2'/%3E%3Crect x='1232.2' y='300.6' width='61.6' height='50.2'/%3E%3C/g%3E%3C/svg%3E");
-  --tron-city-neutral: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 700'%3E%3Cstyle%3E.l0{stroke-width:1.2;stroke-opacity:0.3}.l1{stroke-width:1.2;stroke-opacity:0.5}.l2{stroke-width:1.6;stroke-opacity:0.2}.l3{stroke-width:1.6;stroke-opacity:0.4}.l4{stroke-width:1.6;stroke-opacity:0.9}.l9{stroke-width:2;stroke-opacity:0.8}.l10{stroke-width:3;stroke-opacity:.95}%3C/style%3E%3Cg%3E%3Cg fill='%2305090c'%3E%3Crect x='-30' y='303' width='45' height='138'/%3E%3Crect x='13' y='290' width='21' height='151'/%3E%3Crect x='39' y='357' width='36' height='84'/%3E%3Crect x='79' y='375' width='42' height='66'/%3E%3Crect x='121' y='373' width='46' height='68'/%3E%3Crect x='174' y='303' width='35' height='138'/%3E%3Crect x='201' y='343' width='40' height='98'/%3E%3Crect x='243' y='342' width='29' height='99'/%3E%3Crect x='277' y='375' width='24' height='66'/%3E%3Crect x='304' y='330' width='23' height='111'/%3E%3Crect x='336' y='327' width='29' height='114'/%3E%3Crect x='368' y='336' width='20' height='105'/%3E%3Crect x='399' y='319' width='27' height='122'/%3E%3Crect x='437' y='366' width='41' height='75'/%3E%3Crect x='475' y='377' width='30' height='64'/%3E%3Crect x='495' y='312' width='37' height='129'/%3E%3Crect x='541' y='376' width='36' height='65'/%3E%3Crect x='586' y='331' width='26' height='110'/%3E%3Crect x='605' y='400' width='44' height='41'/%3E%3Crect x='658' y='290' width='29' height='151'/%3E%3Crect x='689' y='403' width='30' height='38'/%3E%3Crect x='714' y='350' width='23' height='91'/%3E%3Crect x='724.5' y='306' width='2' height='44'/%3E%3Crect x='727' y='303' width='46' height='138'/%3E%3Crect x='782' y='364' width='20' height='77'/%3E%3Crect x='806' y='384' width='26' height='57'/%3E%3Crect x='840' y='361' width='32' height='80'/%3E%3Crect x='883' y='366' width='26' height='75'/%3E%3Crect x='915' y='365' width='41' height='76'/%3E%3Crect x='968' y='371' width='22' height='70'/%3E%3Crect x='986' y='300' width='42' height='141'/%3E%3Crect x='1021' y='335' width='32' height='106'/%3E%3Crect x='1046' y='336' width='39' height='105'/%3E%3Crect x='1077' y='377' width='25' height='64'/%3E%3Crect x='1112' y='359' width='27' height='82'/%3E%3Crect x='1149' y='353' width='40' height='88'/%3E%3Crect x='1195' y='294' width='24' height='147'/%3E%3Crect x='1219' y='369' width='34' height='72'/%3E%3C/g%3E%3Cg fill='%2305090c'%3E%3Cpath d='M770 210 L792 104 L1016 104 L1038 210 L1002 210 L988 134 L820 134 L806 210 Z'/%3E%3Cpath d='M756 104 L1052 104 L1040 88 L768 88 Z'/%3E%3C/g%3E%3Cg fill='%2304070a'%3E%3Crect x='-30' y='264' width='63' height='177'/%3E%3Crect x='32' y='366.9' width='49' height='74.1'/%3E%3Crect x='39.7' y='327' width='33.6' height='40.9'/%3E%3Crect x='55.5' y='299' width='2' height='28'/%3E%3Crect x='84' y='321' width='31' height='120'/%3E%3Crect x='98.5' y='277' width='2' height='44'/%3E%3Crect x='124' y='382.2' width='37' height='58.8'/%3E%3Crect x='129.7' y='350.8' width='25.7' height='32.5'/%3E%3Crect x='141.5' y='319.8' width='2' height='31'/%3E%3Crect x='152' y='223' width='57' height='218'/%3E%3Crect x='208' y='216' width='61' height='225'/%3E%3Crect x='267' y='207' width='53' height='234'/%3E%3Crect x='321' y='335.5' width='30' height='105.5'/%3E%3Crect x='326.3' y='278.5' width='19.5' height='58'/%3E%3Crect x='360' y='386.1' width='50' height='54.9'/%3E%3Crect x='368.7' y='356.7' width='32.6' height='30.4'/%3E%3Crect x='406' y='387.2' width='60' height='53.8'/%3E%3Crect x='415.6' y='358.4' width='40.8' height='29.8'/%3E%3Crect x='435' y='327.4' width='2' height='31'/%3E%3Crect x='476' y='388.3' width='70' height='52.7'/%3E%3Crect x='485.3' y='360.1' width='51.4' height='29.2'/%3E%3Crect x='549' y='330.6' width='37' height='110.4'/%3E%3Crect x='552.9' y='270.9' width='29.2' height='60.7'/%3E%3Crect x='595' y='323.4' width='47' height='117.6'/%3E%3Crect x='600.3' y='259.8' width='36.3' height='64.6'/%3E%3Crect x='648' y='333.9' width='56' height='107.1'/%3E%3Crect x='656.7' y='276' width='38.6' height='58.9'/%3E%3Crect x='701' y='360.8' width='31' height='80.2'/%3E%3Crect x='705' y='317.6' width='23' height='44.2'/%3E%3Crect x='741' y='354.8' width='48' height='86.2'/%3E%3Crect x='747.6' y='308.2' width='34.8' height='47.5'/%3E%3Crect x='800' y='382.2' width='56' height='58.8'/%3E%3Crect x='806.9' y='350.8' width='42.3' height='32.5'/%3E%3Crect x='827' y='311.8' width='2' height='39'/%3E%3Crect x='863' y='315.1' width='39' height='125.9'/%3E%3Crect x='868.3' y='247' width='28.3' height='69.1'/%3E%3Crect x='893' y='356.4' width='47' height='84.6'/%3E%3Crect x='899' y='310.8' width='35' height='46.6'/%3E%3Crect x='915.5' y='283.8' width='2' height='27'/%3E%3Crect x='932' y='206' width='49' height='235'/%3E%3Crect x='992' y='351.4' width='63' height='89.6'/%3E%3Crect x='998.6' y='303.1' width='49.9' height='49.3'/%3E%3Crect x='1022.5' y='271.1' width='2' height='32'/%3E%3Crect x='1054' y='358.1' width='50' height='82.9'/%3E%3Crect x='1060.9' y='313.4' width='36.2' height='45.7'/%3E%3Crect x='1107' y='349.2' width='55' height='91.8'/%3E%3Crect x='1117.4' y='299.8' width='34.2' height='50.5'/%3E%3Crect x='1158' y='374.6' width='36' height='66.4'/%3E%3Crect x='1164.7' y='338.9' width='22.6' height='36.7'/%3E%3Crect x='1184' y='346' width='55' height='95'/%3E%3C/g%3E%3Cg fill='%23030609'%3E%3Crect x='-30' y='303.6' width='88' height='137.4'/%3E%3Crect x='-14.4' y='229.2' width='56.8' height='75.4'/%3E%3Crect x='51' y='251.9' width='47' height='189.1'/%3E%3Crect x='58.3' y='149.3' width='32.5' height='103.6'/%3E%3Crect x='73.5' y='128.3' width='2' height='21'/%3E%3Crect x='107' y='156' width='76' height='285'/%3E%3Crect x='178' y='298.6' width='63' height='142.4'/%3E%3Crect x='189.1' y='221.5' width='40.9' height='78.1'/%3E%3Crect x='237' y='338.2' width='80' height='102.8'/%3E%3Crect x='248.8' y='282.8' width='56.3' height='56.5'/%3E%3Crect x='327' y='332.8' width='49' height='108.2'/%3E%3Crect x='335.9' y='274.2' width='31.2' height='59.5'/%3E%3Crect x='341.8' y='245' width='19.4' height='30.2'/%3E%3Crect x='350.5' y='216' width='2' height='29'/%3E%3Crect x='376' y='220' width='73' height='221'/%3E%3Crect x='411.5' y='190' width='2' height='30'/%3E%3Crect x='445' y='109' width='45' height='332'/%3E%3Crect x='498' y='287.6' width='58' height='153.4'/%3E%3Crect x='507.1' y='204.5' width='39.8' height='84.1'/%3E%3Crect x='551' y='223' width='88' height='218'/%3E%3Crect x='634' y='299.8' width='48' height='141.2'/%3E%3Crect x='642.3' y='223.2' width='31.4' height='77.5'/%3E%3Crect x='687' y='287' width='91' height='154'/%3E%3Crect x='770' y='314' width='45' height='127'/%3E%3Crect x='775.1' y='245.3' width='34.8' height='69.7'/%3E%3Crect x='810' y='331.1' width='88' height='109.9'/%3E%3Crect x='819.3' y='271.7' width='69.4' height='60.4'/%3E%3Crect x='896' y='290' width='59' height='151'/%3E%3Crect x='961' y='256' width='53' height='185'/%3E%3Crect x='986.5' y='239' width='2' height='17'/%3E%3Crect x='1019' y='353.6' width='74' height='87.4'/%3E%3Crect x='1031.2' y='306.5' width='49.5' height='48.1'/%3E%3Crect x='1036.6' y='283' width='38.7' height='24.6'/%3E%3Crect x='1084' y='199' width='69' height='242'/%3E%3Crect x='1117.5' y='160' width='2' height='39'/%3E%3Crect x='1144' y='251' width='73' height='190'/%3E%3Crect x='1179.5' y='217' width='2' height='34'/%3E%3Crect x='1217' y='349.8' width='92' height='91.2'/%3E%3Crect x='1232.2' y='300.6' width='61.6' height='50.2'/%3E%3C/g%3E%3C/g%3E%3Cg fill='none' stroke='%23b4bec4' stroke-linecap='butt' stroke-opacity='.5'%3E%3Cg%3E%3Cpath d='M-30 440V303H15V440' class='l0'/%3E%3Cpath d='M-26 312H11' class='l2' stroke-dasharray='5 11 5 5'/%3E%3Cpath d='M13 440V290H34V440' class='l0'/%3E%3Cpath d='M17 299H30' class='l2' stroke-dasharray='2 8 2 2'/%3E%3Cpath d='M39 440V357H75V440' class='l0'/%3E%3Cpath d='M43 366H71' class='l2' stroke-dasharray='2 3 8 3'/%3E%3Cpath d='M79 440V375H121V440' class='l0'/%3E%3Cpath d='M83 384H117' class='l2' stroke-dasharray='2 8 2 5'/%3E%3Cpath d='M121 440V373H167V440' class='l0'/%3E%3Cpath d='M125 382H163' class='l2' stroke-dasharray='11 1 5 5'/%3E%3Cpath d='M174 440V303H209V440' class='l0'/%3E%3Cpath d='M178 312H205' class='l2' stroke-dasharray='5 11 5 3'/%3E%3Cpath d='M201 440V343H241V440' class='l0'/%3E%3Cpath d='M205 352H237' class='l2' stroke-dasharray='8 3 1 5'/%3E%3Cpath d='M243 440V342H272V440' class='l0'/%3E%3Cpath d='M247 351H268' class='l2' stroke-dasharray='5 11 3 11'/%3E%3Cpath d='M277 440V375H301V440' class='l0'/%3E%3Cpath d='M281 384H297' class='l2' stroke-dasharray='5 8 8 5'/%3E%3Cpath d='M304 440V330H327V440' class='l0'/%3E%3Cpath d='M308 339H323' class='l2' stroke-dasharray='3 8 5 11'/%3E%3Cpath d='M336 440V327H365V440' class='l0'/%3E%3Cpath d='M340 336H361' class='l2' stroke-dasharray='5 5 2 3'/%3E%3Cpath d='M368 440V336H388V440' class='l0'/%3E%3Cpath d='M372 345H384' class='l2' stroke-dasharray='11 8 5 5'/%3E%3Cpath d='M399 440V319H426V440' class='l0'/%3E%3Cpath d='M403 328H422' class='l2' stroke-dasharray='1 11 11 1'/%3E%3Cpath d='M437 440V366H478V440' class='l0'/%3E%3Cpath d='M441 375H474' class='l2' stroke-dasharray='5 5 1 5'/%3E%3Cpath d='M475 440V377H505V440' class='l0'/%3E%3Cpath d='M479 386H501' class='l2' stroke-dasharray='11 3 2 8'/%3E%3Cpath d='M495 440V312H532V440' class='l0'/%3E%3Cpath d='M499 321H528' class='l2' stroke-dasharray='1 2 1 11'/%3E%3Cpath d='M541 440V376H577V440' class='l0'/%3E%3Cpath d='M545 385H573' class='l2' stroke-dasharray='3 3 5 2'/%3E%3Cpath d='M586 440V331H612V440' class='l0'/%3E%3Cpath d='M590 340H608' class='l2' stroke-dasharray='1 2 8 3'/%3E%3Cpath d='M605 440V400H649V440' class='l0'/%3E%3Cpath d='M609 409H645' class='l2' stroke-dasharray='5 3 8 8'/%3E%3Cpath d='M658 440V290H687V440' class='l0'/%3E%3Cpath d='M662 299H683' class='l2' stroke-dasharray='11 3 8 8'/%3E%3Cpath d='M689 440V403H719V440' class='l0'/%3E%3Cpath d='M693 412H715' class='l2' stroke-dasharray='8 2 8 3'/%3E%3Ccircle cx='725.5' cy='306' r='1.2' fill='%23fff' fill-opacity='0.3' stroke='none'/%3E%3Cpath d='M714 440V350H737V440' class='l0'/%3E%3Cpath d='M718 359H733' class='l2' stroke-dasharray='11 3 11 11'/%3E%3Cpath d='M727 440V303H773V440' class='l0'/%3E%3Cpath d='M731 312H769' class='l2' stroke-dasharray='11 2 8 1'/%3E%3Cpath d='M782 440V364H802V440' class='l0'/%3E%3Cpath d='M786 373H798' class='l2' stroke-dasharray='3 1 2 11'/%3E%3Cpath d='M806 440V384H832V440' class='l0'/%3E%3Cpath d='M810 393H828' class='l2' stroke-dasharray='8 2 5 5'/%3E%3Cpath d='M840 440V361H872V440' class='l0'/%3E%3Cpath d='M844 370H868' class='l2' stroke-dasharray='11 3 2 5'/%3E%3Cpath d='M883 440V366H909V440' class='l0'/%3E%3Cpath d='M887 375H905' class='l2' stroke-dasharray='3 1 5 1'/%3E%3Cpath d='M915 440V365H956V440' class='l0'/%3E%3Cpath d='M919 374H952' class='l2' stroke-dasharray='11 3 1 2'/%3E%3Cpath d='M968 440V371H990V440' class='l0'/%3E%3Cpath d='M972 380H986' class='l2' stroke-dasharray='8 5 1 3'/%3E%3Cpath d='M986 440V300H1028V440' class='l0'/%3E%3Cpath d='M990 309H1024' class='l2' stroke-dasharray='3 1 5 5'/%3E%3Cpath d='M1021 440V335H1053V440' class='l0'/%3E%3Cpath d='M1025 344H1049' class='l2' stroke-dasharray='5 2 2 11'/%3E%3Cpath d='M1046 440V336H1085V440' class='l0'/%3E%3Cpath d='M1050 345H1081' class='l2' stroke-dasharray='1 11 5 2'/%3E%3Cpath d='M1077 440V377H1102V440' class='l0'/%3E%3Cpath d='M1081 386H1098' class='l2' stroke-dasharray='8 2 11 5'/%3E%3Cpath d='M1112 440V359H1139V440' class='l0'/%3E%3Cpath d='M1116 368H1135' class='l2' stroke-dasharray='2 5 1 5'/%3E%3Cpath d='M1149 440V353H1189V440' class='l0'/%3E%3Cpath d='M1153 362H1185' class='l2' stroke-dasharray='3 3 11 2'/%3E%3Cpath d='M1195 440V294H1219V440' class='l0'/%3E%3Cpath d='M1199 303H1215' class='l2' stroke-dasharray='11 3 8 3'/%3E%3Cpath d='M1219 440V369H1253V440' class='l0'/%3E%3Cpath d='M1223 378H1249' class='l2' stroke-dasharray='3 2 5 8'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M820 140H988' class='l10'/%3E%3Cpath d='M806 206L820 134M1002 206L988 134' stroke-width='2' stroke-opacity='.8'/%3E%3Cpath d='M756 104H1052M792 88H1020' stroke-width='2' stroke-opacity='.9'/%3E%3Cpath d='M840 148V182M870 148V182M904 148V182M938 148V182M968 148V182' stroke-width='2' stroke-opacity='.55' stroke-dasharray='6 4'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M-30 440V264H33V440' class='l1'/%3E%3Cpath d='M-26 273H29M-26 314H29M-26 355H29M-26 396H29' class='l3' stroke-dasharray='11 8 2 3'/%3E%3Ccircle cx='56.5' cy='299' r='1.8' fill='%23fff' fill-opacity='0.58' stroke='none'/%3E%3Cpath d='M32 440V366.9H81V440' class='l1'/%3E%3Cpath d='M36 375.9H77M36 391.1H77M36 406.4H77M36 421.7H77' class='l3' stroke-dasharray='11 11 2 2'/%3E%3Cpath d='M39.7 366.9V327H73.3V366.9' class='l1'/%3E%3Cpath d='M43.7 336H69.3M43.7 349.9H69.3' class='l3' stroke-dasharray='2 11 11 11'/%3E%3Ccircle cx='99.5' cy='277' r='1.8' fill='%23fff' fill-opacity='0.58' stroke='none'/%3E%3Cpath d='M84 440V321H115V440' class='l1'/%3E%3Cpath d='M88 330H111M88 356.8H111M88 383.5H111M88 410.2H111' class='l3' stroke-dasharray='5 3 3 5'/%3E%3Ccircle cx='142.5' cy='319.8' r='1.8' fill='%23fff' fill-opacity='0.58' stroke='none'/%3E%3Cpath d='M124 440V382.2H161V440' class='l1'/%3E%3Cpath d='M128 391.2H157M128 406.5H157M128 421.8H157' class='l3' stroke-dasharray='11 3 3 1'/%3E%3Cpath d='M129.7 382.2V350.8H155.3V382.2' class='l1'/%3E%3Cpath d='M133.7 359.8H151.3' class='l3' stroke-dasharray='8 2 8 8'/%3E%3Cpath d='M152 440V223H209V440' class='l1'/%3E%3Cpath d='M156 232H205M156 283.2H205M156 334.5H205M156 385.8H205' class='l3' stroke-dasharray='2 3 11 8'/%3E%3Cpath d='M208 440V216H269V440' class='l1'/%3E%3Cpath d='M212 225H265M212 278H265M212 331H265M212 384H265' class='l3' stroke-dasharray='2 3 5 5'/%3E%3Cpath d='M267 440V207H320V440' class='l1'/%3E%3Cpath d='M271 216H316M271 271.2H316M271 326.5H316M271 381.8H316' class='l3' stroke-dasharray='8 1 8 3'/%3E%3Cpath d='M321 440V335.5H351V440' class='l1'/%3E%3Cpath d='M325 344.5H347M325 367.6H347M325 390.8H347M325 413.9H347' class='l3' stroke-dasharray='11 11 3 5'/%3E%3Cpath d='M326.3 335.5V278.5H345.7V335.5' class='l1'/%3E%3Cpath d='M330.3 287.5H341.7M330.3 302.5H341.7M330.3 317.5H341.7' class='l3' stroke-dasharray='8 2 3 5'/%3E%3Cpath d='M360 440V386.1H410V440' class='l1'/%3E%3Cpath d='M364 395.1H406M364 409.1H406M364 423H406' class='l3' stroke-dasharray='5 1 11 3'/%3E%3Cpath d='M368.7 386.1V356.7H401.3V386.1' class='l1'/%3E%3Cpath d='M372.7 365.7H397.3' class='l3' stroke-dasharray='1 3 5 1'/%3E%3Ccircle cx='436' cy='327.4' r='1.8' fill='%23fff' fill-opacity='0.58' stroke='none'/%3E%3Cpath d='M406 440V387.2H466V440' class='l1'/%3E%3Cpath d='M410 396.2H462M410 409.8H462M410 423.4H462' class='l3' stroke-dasharray='3 11 5 5'/%3E%3Cpath d='M415.6 387.2V358.4H456.4V387.2' class='l1'/%3E%3Cpath d='M419.6 367.4H452.4' class='l3' stroke-dasharray='1 3 11 3'/%3E%3Cpath d='M476 440V388.3H546V440' class='l1'/%3E%3Cpath d='M480 397.3H542M480 410.5H542M480 423.8H542' class='l3' stroke-dasharray='3 3 1 2'/%3E%3Cpath d='M485.3 388.3V360.1H536.7V388.3' class='l1'/%3E%3Cpath d='M489.3 369.1H532.7' class='l3' stroke-dasharray='1 5 8 2'/%3E%3Cpath d='M549 440V330.6H586V440' class='l1'/%3E%3Cpath d='M553 339.6H582M553 363.9H582M553 388.3H582M553 412.6H582' class='l3' stroke-dasharray='1 5 8 11'/%3E%3Cpath d='M552.9 330.6V270.9H582.1V330.6' class='l1'/%3E%3Cpath d='M556.9 279.9H578.1M556.9 295.8H578.1M556.9 311.7H578.1' class='l3' stroke-dasharray='8 2 5 8'/%3E%3Cpath d='M595 440V323.4H642V440' class='l1'/%3E%3Cpath d='M599 332.4H638M599 358.5H638M599 384.7H638M599 410.9H638' class='l3' stroke-dasharray='5 3 11 3'/%3E%3Cpath d='M600.3 323.4V259.8H636.7V323.4' class='l1'/%3E%3Cpath d='M604.3 268.8H632.7M604.3 286H632.7M604.3 303.2H632.7' class='l3' stroke-dasharray='1 8 2 2'/%3E%3Cpath d='M648 440V333.9H704V440' class='l1'/%3E%3Cpath d='M652 342.9H700M652 366.4H700M652 389.9H700M652 413.5H700' class='l3' stroke-dasharray='8 2 1 2'/%3E%3Cpath d='M656.7 333.9V276H695.3V333.9' class='l1'/%3E%3Cpath d='M660.7 285H691.3M660.7 300.3H691.3M660.7 315.6H691.3' class='l3' stroke-dasharray='8 1 3 11'/%3E%3Cpath d='M701 440V360.8H732V440' class='l1'/%3E%3Cpath d='M705 369.8H728M705 386.6H728M705 403.4H728M705 420.2H728' class='l3' stroke-dasharray='1 11 2 1'/%3E%3Cpath d='M705 360.8V317.6H728V360.8' class='l1'/%3E%3Cpath d='M709 326.6H724M709 342.2H724' class='l3' stroke-dasharray='5 8 11 3'/%3E%3Cpath d='M741 440V354.8H789V440' class='l1'/%3E%3Cpath d='M745 363.8H785M745 382.1H785M745 400.4H785M745 418.7H785' class='l3' stroke-dasharray='8 5 8 2'/%3E%3Cpath d='M747.6 354.8V308.2H782.4V354.8' class='l1'/%3E%3Cpath d='M751.6 317.2H778.4M751.6 334.5H778.4' class='l3' stroke-dasharray='1 2 8 2'/%3E%3Ccircle cx='828' cy='311.8' r='1.8' fill='%23fff' fill-opacity='0.58' stroke='none'/%3E%3Cpath d='M800 440V382.2H856V440' class='l1'/%3E%3Cpath d='M804 391.2H852M804 406.5H852M804 421.8H852' class='l3' stroke-dasharray='5 3 5 1'/%3E%3Cpath d='M806.9 382.2V350.8H849.1V382.2' class='l1'/%3E%3Cpath d='M810.9 359.8H845.1' class='l3' stroke-dasharray='5 3 8 1'/%3E%3Cpath d='M863 440V315.1H902V440' class='l1'/%3E%3Cpath d='M867 324.1H898M867 352.4H898M867 380.6H898M867 408.8H898' class='l3' stroke-dasharray='1 1 1 3'/%3E%3Cpath d='M868.3 315.1V247H896.7V315.1' class='l1'/%3E%3Cpath d='M872.3 256H892.7M872.3 270.1H892.7M872.3 284.1H892.7M872.3 298.1H892.7' class='l3' stroke-dasharray='2 1 3 1'/%3E%3Ccircle cx='916.5' cy='283.8' r='1.8' fill='%23fff' fill-opacity='0.58' stroke='none'/%3E%3Cpath d='M893 440V356.4H940V440' class='l1'/%3E%3Cpath d='M897 365.4H936M897 383.3H936M897 401.2H936M897 419.1H936' class='l3' stroke-dasharray='2 3 8 11'/%3E%3Cpath d='M899 356.4V310.8H934V356.4' class='l1'/%3E%3Cpath d='M903 319.8H930M903 336.6H930' class='l3' stroke-dasharray='8 5 2 11'/%3E%3Cpath d='M932 440V206H981V440' class='l1'/%3E%3Cpath d='M936 215H977M936 270.5H977M936 326H977M936 381.5H977' class='l3' stroke-dasharray='3 1 1 5'/%3E%3Ccircle cx='1023.5' cy='271.1' r='1.8' fill='%23fff' fill-opacity='0.58' stroke='none'/%3E%3Cpath d='M992 440V351.4H1055V440' class='l1'/%3E%3Cpath d='M996 360.4H1051M996 379.6H1051M996 398.7H1051M996 417.9H1051' class='l3' stroke-dasharray='5 8 3 8'/%3E%3Cpath d='M998.6 351.4V303.1H1048.4V351.4' class='l1'/%3E%3Cpath d='M1002.6 312.1H1044.4M1002.6 324.2H1044.4M1002.6 336.3H1044.4' class='l3' stroke-dasharray='2 8 3 3'/%3E%3Cpath d='M1054 440V358.1H1104V440' class='l1'/%3E%3Cpath d='M1058 367.1H1100M1058 384.5H1100M1058 402H1100M1058 419.5H1100' class='l3' stroke-dasharray='1 1 11 1'/%3E%3Cpath d='M1060.9 358.1V313.4H1097.1V358.1' class='l1'/%3E%3Cpath d='M1064.9 322.4H1093.1M1064.9 338.7H1093.1' class='l3' stroke-dasharray='1 11 11 8'/%3E%3Cpath d='M1107 440V349.2H1162V440' class='l1'/%3E%3Cpath d='M1111 358.2H1158M1111 377.9H1158M1111 397.6H1158M1111 417.3H1158' class='l3' stroke-dasharray='2 11 5 1'/%3E%3Cpath d='M1117.4 349.2V299.8H1151.6V349.2' class='l1'/%3E%3Cpath d='M1121.4 308.8H1147.6M1121.4 321.2H1147.6M1121.4 333.8H1147.6' class='l3' stroke-dasharray='1 1 11 3'/%3E%3Cpath d='M1158 440V374.6H1194V440' class='l1'/%3E%3Cpath d='M1162 383.6H1190M1162 396.9H1190M1162 410.3H1190M1162 423.6H1190' class='l3' stroke-dasharray='2 8 8 5'/%3E%3Cpath d='M1164.7 374.6V338.9H1187.3V374.6' class='l1'/%3E%3Cpath d='M1168.7 347.9H1183.3M1168.7 359.7H1183.3' class='l3' stroke-dasharray='11 3 11 5'/%3E%3Cpath d='M1184 440V346H1239V440' class='l1'/%3E%3Cpath d='M1188 355H1235M1188 375.5H1235M1188 396H1235M1188 416.5H1235' class='l3' stroke-dasharray='8 8 11 11'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M-30 440V303.6H58V440' class='l4'/%3E%3Cpath d='M-26 312.6H54M-26 328.2H54M-26 343.7H54M-26 359.2H54M-26 374.8H54M-26 390.4H54M-26 405.9H54M-26 421.4H54' class='l9' stroke-dasharray='3 11 8 11'/%3E%3Cpath d='M-14.4 303.6V229.2H42.4V303.6' class='l4'/%3E%3Cpath d='M-10.4 238.2H38.4M-10.4 253.8H38.4M-10.4 269.4H38.4M-10.4 285H38.4' class='l9' stroke-dasharray='3 1 11 1'/%3E%3Cpath d='M-30 342.9H58' class='l10'/%3E%3Ccircle cx='74.5' cy='128.3' r='1.8' fill='%23fff' fill-opacity='1.0' stroke='none'/%3E%3Cpath d='M51 440V251.9H98V440' class='l4'/%3E%3Cpath d='M55 260.9H94M55 282.9H94M55 304.9H94M55 326.9H94M55 348.9H94M55 371H94M55 393H94M55 415H94' class='l9' stroke-dasharray='8 8 8 2'/%3E%3Cpath d='M58.3 251.9V149.3H90.7V251.9' class='l4'/%3E%3Cpath d='M62.3 158.3H86.7M62.3 173.4H86.7M62.3 188.5H86.7M62.3 203.6H86.7M62.3 218.7H86.7M62.3 233.8H86.7' class='l9' stroke-dasharray='8 11 1 1'/%3E%3Cpath d='M51 335.6H98' class='l10'/%3E%3Cpath d='M107 440V156H183V440' class='l4'/%3E%3Cpath d='M111 165H179M111 199H179M111 233H179M111 267H179M111 301H179M111 335H179M111 369H179M111 403H179' class='l9' stroke-dasharray='2 11 8 3'/%3E%3Cpath d='M178 440V298.6H241V440' class='l4'/%3E%3Cpath d='M182 307.6H237M182 323.8H237M182 340H237M182 356.2H237M182 372.3H237M182 388.5H237M182 404.7H237M182 420.8H237' class='l9' stroke-dasharray='8 8 2 2'/%3E%3Cpath d='M189.1 298.6V221.5H229.9V298.6' class='l4'/%3E%3Cpath d='M193.1 230.5H225.9M193.1 246.8H225.9M193.1 263.1H225.9M193.1 279.4H225.9' class='l9' stroke-dasharray='2 5 2 8'/%3E%3Cpath d='M237 440V338.2H317V440' class='l4'/%3E%3Cpath d='M241 347.2H313M241 362.2H313M241 377.2H313M241 392.1H313M241 407.1H313M241 422H313' class='l9' stroke-dasharray='5 8 11 8'/%3E%3Cpath d='M248.8 338.2V282.8H305.2V338.2' class='l4'/%3E%3Cpath d='M252.8 291.8H301.2M252.8 306.2H301.2M252.8 320.8H301.2' class='l9' stroke-dasharray='2 11 11 8'/%3E%3Cpath d='M237 379H317' class='l10'/%3E%3Ccircle cx='351.5' cy='216' r='1.8' fill='%23fff' fill-opacity='1.0' stroke='none'/%3E%3Cpath d='M327 440V332.8H376V440' class='l4'/%3E%3Cpath d='M331 341.8H372M331 357.6H372M331 373.5H372M331 389.4H372M331 405.2H372M331 421.1H372' class='l9' stroke-dasharray='3 5 5 3'/%3E%3Cpath d='M335.9 332.8V274.2H367.1V332.8' class='l4'/%3E%3Cpath d='M339.9 283.2H363.1M339.9 298.8H363.1M339.9 314.2H363.1' class='l9' stroke-dasharray='5 11 1 5'/%3E%3Cpath d='M341.8 274.2V245H361.2V274.2' class='l4'/%3E%3Cpath d='M345.8 254H357.2' class='l9' stroke-dasharray='5 1 2 8'/%3E%3Ccircle cx='412.5' cy='190' r='1.8' fill='%23fff' fill-opacity='1.0' stroke='none'/%3E%3Cpath d='M376 440V220H449V440' class='l4'/%3E%3Cpath d='M380 229H445M380 255H445M380 281H445M380 307H445M380 333H445M380 359H445M380 385H445M380 411H445' class='l9' stroke-dasharray='8 3 1 3'/%3E%3Cpath d='M445 440V109H490V440' class='l4'/%3E%3Cpath d='M449 118H486M449 157.9H486M449 197.8H486M449 237.6H486M449 277.5H486M449 317.4H486M449 357.2H486M449 397.1H486' class='l9' stroke-dasharray='2 8 5 8'/%3E%3Cpath d='M498 440V287.6H556V440' class='l4'/%3E%3Cpath d='M502 296.6H552M502 314.2H552M502 331.7H552M502 349.3H552M502 366.8H552M502 384.4H552M502 401.9H552M502 419.5H552' class='l9' stroke-dasharray='1 1 8 2'/%3E%3Cpath d='M507.1 287.6V204.5H546.9V287.6' class='l4'/%3E%3Cpath d='M511.1 213.5H542.9M511.1 227.8H542.9M511.1 242H542.9M511.1 256.2H542.9M511.1 270.4H542.9' class='l9' stroke-dasharray='3 1 11 3'/%3E%3Cpath d='M551 440V223H639V440' class='l4'/%3E%3Cpath d='M555 232H635M555 257.6H635M555 283.2H635M555 308.9H635M555 334.5H635M555 360.1H635M555 385.8H635M555 411.4H635' class='l9' stroke-dasharray='1 2 1 8'/%3E%3Cpath d='M551 308.1H639' class='l10'/%3E%3Cpath d='M634 440V299.8H682V440' class='l4'/%3E%3Cpath d='M638 308.8H678M638 324.8H678M638 340.8H678M638 356.8H678M638 372.9H678M638 388.9H678M638 404.9H678M638 421H678' class='l9' stroke-dasharray='1 11 11 2'/%3E%3Cpath d='M642.3 299.8V223.2H673.7V299.8' class='l4'/%3E%3Cpath d='M646.3 232.2H669.7M646.3 248.4H669.7M646.3 264.5H669.7M646.3 280.6H669.7' class='l9' stroke-dasharray='8 2 11 1'/%3E%3Cpath d='M687 440V287H778V440' class='l4'/%3E%3Cpath d='M691 296H774M691 313.6H774M691 331.2H774M691 348.9H774M691 366.5H774M691 384.1H774M691 401.8H774M691 419.4H774' class='l9' stroke-dasharray='8 8 8 11'/%3E%3Cpath d='M770 440V314H815V440' class='l4'/%3E%3Cpath d='M774 323H811M774 339.3H811M774 355.6H811M774 371.9H811M774 388.2H811M774 404.4H811M774 420.7H811' class='l9' stroke-dasharray='2 1 8 11'/%3E%3Cpath d='M775.1 314V245.3H809.9V314' class='l4'/%3E%3Cpath d='M779.1 254.3H805.9M779.1 268.5H805.9M779.1 282.7H805.9M779.1 296.9H805.9' class='l9' stroke-dasharray='3 5 5 5'/%3E%3Cpath d='M810 440V331.1H898V440' class='l4'/%3E%3Cpath d='M814 340.1H894M814 356.2H894M814 372.4H894M814 388.6H894M814 404.7H894M814 420.9H894' class='l9' stroke-dasharray='3 2 8 1'/%3E%3Cpath d='M819.3 331.1V271.7H888.7V331.1' class='l4'/%3E%3Cpath d='M823.3 280.7H884.7M823.3 296.5H884.7M823.3 312.3H884.7' class='l9' stroke-dasharray='3 2 5 1'/%3E%3Cpath d='M810 379H898' class='l10'/%3E%3Cpath d='M896 440V290H955V440' class='l4'/%3E%3Cpath d='M900 299H951M900 316.2H951M900 333.5H951M900 350.8H951M900 368H951M900 385.2H951M900 402.5H951M900 419.8H951' class='l9' stroke-dasharray='2 11 8 1'/%3E%3Ccircle cx='987.5' cy='239' r='1.8' fill='%23fff' fill-opacity='1.0' stroke='none'/%3E%3Cpath d='M961 440V256H1014V440' class='l4'/%3E%3Cpath d='M965 265H1010M965 286.5H1010M965 308H1010M965 329.5H1010M965 351H1010M965 372.5H1010M965 394H1010M965 415.5H1010' class='l9' stroke-dasharray='3 3 8 1'/%3E%3Cpath d='M1019 440V353.6H1093V440' class='l4'/%3E%3Cpath d='M1023 362.6H1089M1023 377.5H1089M1023 392.4H1089M1023 407.3H1089M1023 422.1H1089' class='l9' stroke-dasharray='5 5 3 11'/%3E%3Cpath d='M1031.2 353.6V306.5H1080.8V353.6' class='l4'/%3E%3Cpath d='M1035.2 315.5H1076.8M1035.2 333.1H1076.8' class='l9' stroke-dasharray='11 3 8 1'/%3E%3Cpath d='M1036.6 306.5V283H1075.4V306.5' class='l4'/%3E%3Cpath d='M1040.6 292H1071.4' class='l9' stroke-dasharray='8 3 2 2'/%3E%3Ccircle cx='1118.5' cy='160' r='1.8' fill='%23fff' fill-opacity='1.0' stroke='none'/%3E%3Cpath d='M1084 440V199H1153V440' class='l4'/%3E%3Cpath d='M1088 208H1149M1088 236.6H1149M1088 265.2H1149M1088 293.9H1149M1088 322.5H1149M1088 351.1H1149M1088 379.8H1149M1088 408.4H1149' class='l9' stroke-dasharray='2 3 2 2'/%3E%3Ccircle cx='1180.5' cy='217' r='1.8' fill='%23fff' fill-opacity='1.0' stroke='none'/%3E%3Cpath d='M1144 440V251H1217V440' class='l4'/%3E%3Cpath d='M1148 260H1213M1148 282.1H1213M1148 304.2H1213M1148 326.4H1213M1148 348.5H1213M1148 370.6H1213M1148 392.8H1213M1148 414.9H1213' class='l9' stroke-dasharray='11 2 1 11'/%3E%3Cpath d='M1217 440V349.8H1309V440' class='l4'/%3E%3Cpath d='M1221 358.8H1305M1221 374.4H1305M1221 390.1H1305M1221 405.7H1305M1221 421.4H1305' class='l9' stroke-dasharray='5 1 5 3'/%3E%3Cpath d='M1232.2 349.8V300.6H1293.8V349.8' class='l4'/%3E%3Cpath d='M1236.2 309.6H1289.8M1236.2 322H1289.8M1236.2 334.4H1289.8' class='l9' stroke-dasharray='5 3 11 1'/%3E%3Cpath d='M1217 371.5H1309' class='l10'/%3E%3C/g%3E%3Cpath d='M0 440H1200' stroke-width='2' stroke-opacity='.95'/%3E%3Cpath d='M600 440L-900 700M600 440L-400 700M600 440L0 700M600 440L240 700M600 440L420 700M600 440L600 700M600 440L780 700M600 440L960 700M600 440L1200 700M600 440L1600 700M600 440L2100 700M0 455H1200M0 480H1200M0 520H1200M0 590H1200M0 690H1200' stroke-opacity='.4'/%3E%3C/g%3E%3C/svg%3E");
   --tron-circuit: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%239fdfee' stroke-opacity='.10' stroke-width='1.2'%3E%3Cpath d='M144 36L168 36L168 12L168 12L168 36L168 36'/%3E%3Cpath d='M132 24L132 60L168 60L168 84L132 84L132 36L96 36'/%3E%3Cpath d='M84 36L108 36L108 12L132 12L132 36L72 36L72 84'/%3E%3Cpath d='M132 84L132 108L84 108L84 72'/%3E%3Cpath d='M96 72L96 36L60 36L60 12L96 12L96 48'/%3E%3Cpath d='M96 72L96 96L120 96L120 156L156 156L156 168'/%3E%3Cpath d='M108 96L108 48L60 48L60 12L120 12'/%3E%3Cpath d='M48 120L48 96L84 96L84 156'/%3E%3Cpath d='M96 96L96 72L120 72L120 120L72 120L72 168'/%3E%3C/g%3E%3Cg fill='none' stroke='%239fdfee' stroke-opacity='.18' stroke-width='1'%3E%3Ccircle cx='144' cy='36' r='2.6'/%3E%3Ccircle cx='168' cy='36' r='2.6'/%3E%3Ccircle cx='132' cy='24' r='2.6'/%3E%3Ccircle cx='96' cy='36' r='2.6'/%3E%3Ccircle cx='84' cy='36' r='2.6'/%3E%3Ccircle cx='72' cy='84' r='2.6'/%3E%3Ccircle cx='132' cy='84' r='2.6'/%3E%3Ccircle cx='84' cy='72' r='2.6'/%3E%3Ccircle cx='96' cy='72' r='2.6'/%3E%3Ccircle cx='96' cy='48' r='2.6'/%3E%3Ccircle cx='96' cy='72' r='2.6'/%3E%3Ccircle cx='156' cy='168' r='2.6'/%3E%3Ccircle cx='108' cy='96' r='2.6'/%3E%3Ccircle cx='120' cy='12' r='2.6'/%3E%3Ccircle cx='48' cy='120' r='2.6'/%3E%3Ccircle cx='84' cy='156' r='2.6'/%3E%3Ccircle cx='96' cy='96' r='2.6'/%3E%3Ccircle cx='72' cy='168' r='2.6'/%3E%3C/g%3E%3C/svg%3E");
   --tron-hex: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cg fill='none' stroke='%239fdfee' stroke-opacity='.09' stroke-width='1'%3E%3Cpath d='M28 2L54 17V47L28 62L2 47V17Z'/%3E%3Cpath d='M28 62V80M2 47L-2 49M54 47L58 49M28 80L2 95M28 80L54 95'/%3E%3C/g%3E%3C/svg%3E");
 }
@@ -284,26 +282,6 @@ a:focus-visible,
   background-color: var(--spice-main) !important;
 }
 
-.Root__main-view::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background:
-    radial-gradient(
-      ellipse at 50% 65%,
-      rgba(var(--grid-rgb), 0.28),
-      transparent 55%
-    ),
-    var(--tron-city-neutral) center bottom / cover no-repeat;
-  opacity: 0.85;
-}
-
-body.tron-js .Root__main-view::before {
-  display: none;
-}
-
 .Root__main-view::after {
   content: "";
   position: absolute;
@@ -331,181 +309,12 @@ body.tron-js .Root__main-view::before {
 
 .Root__main-view .main-view-container__scroll-node {
   background:
-    radial-gradient(
-      ellipse at 50% 0%,
-      rgba(var(--grid-rgb), 0.08),
-      transparent 65%
-    ),
-    repeating-linear-gradient(
-      90deg,
-      transparent 0 79px,
-      rgba(var(--grid-rgb), 0.028) 79px 80px
-    ),
     linear-gradient(
       180deg,
-      rgba(var(--spice-rgb-main), 0.93),
-      rgba(var(--spice-rgb-main), 0.62) 55%,
-      rgba(var(--spice-rgb-main), 0.38)
+      rgba(var(--spice-rgb-main), 0.89),
+      rgba(var(--spice-rgb-main), 0.57) 52%,
+      rgba(var(--spice-rgb-main), 0.35)
     ) !important;
-}
-
-#tron-city {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  overflow: hidden;
-  pointer-events: none;
-  border-radius: inherit;
-  contain: strict;
-  --floor-h: calc(var(--city-h, 100%) * 0.3714);
-}
-
-#tron-city > * {
-  position: absolute;
-  inset: 0;
-}
-
-.c-beat,
-.c-lw {
-  position: absolute;
-  inset: 0;
-}
-
-.c-sky {
-  background:
-    radial-gradient(
-      ellipse 65% 14% at 50% calc(100% - var(--floor-h)),
-      rgba(var(--grid-rgb2), 0.32),
-      transparent 98%
-    ),
-    radial-gradient(
-      ellipse 76% 44% at 50% 45%,
-      rgba(103, 48, 214, 0.16),
-      transparent
-    ),
-    linear-gradient(
-      180deg,
-      rgba(0, 0, 0, 0) 0%,
-      rgba(var(--grid-rgb), 0.07) 52%,
-      rgba(var(--grid-rgb), 0.2) 100%
-    );
-}
-
-#tron-city .c-sun {
-  inset: auto 0 var(--floor-h) 0;
-  height: 70%;
-  background: radial-gradient(
-    ellipse 48% 100% at 50% 100%,
-    rgba(var(--grid-rgb), 0.62),
-    rgba(var(--grid-rgb), 0.14) 48%,
-    transparent 72%
-  );
-}
-
-.c-solid {
-  background: var(--tron-city-solid) center bottom / cover no-repeat;
-}
-
-.c-lw {
-  animation: tron-city-flicker 11s steps(1) infinite;
-}
-
-.c-lights {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  color: var(--grid-light);
-}
-
-@keyframes tron-city-flicker {
-  0%,
-  100% {
-    opacity: 1;
-  }
-
-  41% {
-    opacity: 0.78;
-  }
-
-  42% {
-    opacity: 1;
-  }
-
-  77% {
-    opacity: 0.86;
-  }
-}
-
-#tron-city .c-floor {
-  inset: auto 0 0 0;
-  height: var(--floor-h);
-  overflow: hidden;
-  perspective: 420px;
-  perspective-origin: 50% 0%;
-}
-
-.c-floor::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background: linear-gradient(
-    180deg,
-    rgba(var(--spice-rgb-main), 0.78),
-    rgba(var(--spice-rgb-main), 0.12) 70%,
-    transparent
-  );
-}
-
-.c-floor::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 0;
-  height: 2px;
-  z-index: 2;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    var(--grid-light) 20%,
-    #fff 50%,
-    var(--grid-light) 80%,
-    transparent
-  );
-  box-shadow: 0 0 16px 2px rgba(var(--grid-rgb), 0.8);
-}
-
-.c-floor-grid {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: -70%;
-  right: -70%;
-  overflow: hidden;
-  transform: rotateX(66deg);
-  transform-origin: 50% 100%;
-}
-
-.c-floor-grid i {
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: -64px;
-  bottom: 0;
-  background-image:
-    linear-gradient(rgba(var(--grid-rgb), 0.65) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(var(--grid-rgb), 0.65) 1px, transparent 1px);
-  background-size: 64px 64px;
-  will-change: transform;
-  animation: tron-floor 2.6s linear infinite;
-}
-
-@keyframes tron-floor {
-  to {
-    transform: translateY(64px);
-  }
 }
 
 h1,
@@ -1379,8 +1188,7 @@ body[data-tron-playing="true"] .tron-mini-disc {
   pointer-events: none;
 }
 
-body.tron-fx-off #tron-fx,
-body.tron-fx-off #tron-city {
+body.tron-fx-off #tron-fx {
   display: none;
 }
 
@@ -2070,36 +1878,6 @@ body.tron-fx-off #tron-city {
   }
 }
 
-.tron-meter {
-  position: relative;
-  height: 8px;
-  margin-top: 7px;
-  cursor: pointer;
-  background: repeating-linear-gradient(
-    90deg,
-    #020609 0 7px,
-    var(--grid-edge) 7px 9px
-  );
-  border: 1px solid var(--grid-edge);
-  box-shadow: inset 0 2px 4px #000;
-}
-
-.tron-meter span {
-  display: block;
-  height: 100%;
-  background: repeating-linear-gradient(
-    90deg,
-    var(--grid-light) 0 7px,
-    transparent 7px 9px
-  );
-  box-shadow: 0 0 8px rgba(var(--grid-rgb), 0.8);
-  transition: width 0.3s linear;
-}
-
-.tron-meter:hover {
-  border-color: var(--grid-light);
-}
-
 .tron-times {
   display: flex;
   justify-content: space-between;
@@ -2391,8 +2169,6 @@ body.tron-no-bar .Root__top-container {
   row-gap: 0 !important;
 }
 
-body.tron-idle .c-floor-grid i,
-body.tron-idle .c-lw,
 body.tron-idle .tron-runner b,
 body.tron-idle .tron-corner,
 body.tron-idle #tron-scanlines::after,
@@ -2402,8 +2178,6 @@ body.tron-idle .tron-mini-disc {
   animation-play-state: paused !important;
 }
 
-body.tron-low .c-floor-grid i,
-body.tron-low .c-lw,
 body.tron-low .tron-runner b,
 body.tron-low .tron-corner,
 body.tron-low #tron-scanlines::after,
@@ -2429,8 +2203,6 @@ body.tron-no-canvas #tron-canvas {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .c-floor-grid i,
-  .c-lw,
   #tron-scanlines::after,
   .tron-corner,
   .tron-runner b,

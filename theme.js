@@ -325,18 +325,204 @@
             "radio-btn-active": "FF79C7"
         }
     };
-    const r =
-        "<svg class='c-lights' viewBox='0 0 1200 700' preserveAspectRatio='xMidYMax slice' aria-hidden='true'><defs><filter id='tron-glow' x='-3%' y='-3%' width='106%' height='106%'><feGaussianBlur stdDeviation='2.6~4</filter><linearGradient id='tron-bm' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='currentColor' stop-opacity='0~4<stop offset='.55' stop-color='currentColor' stop-opacity='.55~4<stop offset='1' stop-color='currentColor' stop-opacity='.95~4</linearGradient></defs><rect x='596' y='0' width='8' height='440' fill='url(#tron-bm)' stroke='none' opacity='.18~4<rect x='599' y='0' width='2' height='440' fill='url(#tron-bm)' stroke='none~4<g id='tron-L' fill='none' stroke='currentColor' stroke-linecap='butt'><g>~3M-30 440V303H15V440'~01.2'~10.3~4~3M-26 312H11'~01.6'~10.2'~211 5 11 5~4~3M13 440V290H34V440'~01.2'~10.3~4~3M17 299H30'~01.6'~10.2'~21 1 8 2~4~3M39 440V357H75V440'~01.2'~10.3~4~3M43 366H71'~01.6'~10.2'~211 11 3 3~4~3M79 440V375H121V440'~01.2'~10.3~4~3M83 384H117'~01.6'~10.2'~22 8 1 2~4~3M121 440V373H167V440'~01.2'~10.3~4~3M125 382H163'~01.6'~10.2'~28 1 8 5~4~3M174 440V303H209V440'~01.2'~10.3~4~3M178 312H205'~01.6'~10.2'~22 2 2 11~4~3M201 440V343H241V440'~01.2'~10.3~4~3M205 352H237'~01.6'~10.2'~28 3 8 2~4~3M243 440V342H272V440'~01.2'~10.3~4~3M247 351H268'~01.6'~10.2'~211 2 3 11~4~3M277 440V375H301V440'~01.2'~10.3~4~3M281 384H297'~01.6'~10.2'~23 2 2 2~4~3M304 440V330H327V440'~01.2'~10.3~4~3M308 339H323'~01.6'~10.2'~21 1 11 11~4~3M336 440V327H365V440'~01.2'~10.3~4~3M340 336H361'~01.6'~10.2'~211 2 11 11~4~3M368 440V336H388V440'~01.2'~10.3~4~3M372 345H384'~01.6'~10.2'~21 2 5 5~4~3M399 440V319H426V440'~01.2'~10.3~4~3M403 328H422'~01.6'~10.2'~21 2 11 3~4~3M437 440V366H478V440'~01.2'~10.3~4~3M441 375H474'~01.6'~10.2'~28 11 3 2~4~3M475 440V377H505V440'~01.2'~10.3~4~3M479 386H501'~01.6'~10.2'~25 2 5 11~4~3M495 440V312H532V440'~01.2'~10.3~4~3M499 321H528'~01.6'~10.2'~22 8 2 8~4~3M541 440V376H577V440'~01.2'~10.3~4~3M545 385H573'~01.6'~10.2'~28 5 1 2~4~3M586 440V331H612V440'~01.2'~10.3~4~3M590 340H608'~01.6'~10.2'~22 11 8 8~4~3M605 440V400H649V440'~01.2'~10.3~4~3M609 409H645'~01.6'~10.2'~21 3 11 1~4~3M658 440V290H687V440'~01.2'~10.3~4~3M662 299H683'~01.6'~10.2'~23 11 2 11~4~3M689 440V403H719V440'~01.2'~10.3~4~3M693 412H715'~01.6'~10.2'~23 8 11 8~4<circle cx='725.5' cy='306' r='1.2' fill='currentColor' fill-opacity='0.3' stroke='none~4~3M714 440V350H737V440'~01.2'~10.3~4~3M718 359H733'~01.6'~10.2'~23 2 5 5~4~3M727 440V303H773V440'~01.2'~10.3~4~3M731 312H769'~01.6'~10.2'~28 2 5 5~4~3M782 440V364H802V440'~01.2'~10.3~4~3M786 373H798'~01.6'~10.2'~28 2 11 5~4~3M806 440V384H832V440'~01.2'~10.3~4~3M810 393H828'~01.6'~10.2'~21 3 8 8~4~3M840 440V361H872V440'~01.2'~10.3~4~3M844 370H868'~01.6'~10.2'~23 3 1 3~4~3M883 440V366H909V440'~01.2'~10.3~4~3M887 375H905'~01.6'~10.2'~23 1 1 5~4~3M915 440V365H956V440'~01.2'~10.3~4~3M919 374H952'~01.6'~10.2'~22 8 2 3~4~3M968 440V371H990V440'~01.2'~10.3~4~3M972 380H986'~01.6'~10.2'~23 3 11 1~4~3M986 440V300H1028V440'~01.2'~10.3~4~3M990 309H1024'~01.6'~10.2'~28 11 3 5~4~3M1021 440V335H1053V440'~01.2'~10.3~4~3M1025 344H1049'~01.6'~10.2'~23 11 1 8~4~3M1046 440V336H1085V440'~01.2'~10.3~4~3M1050 345H1081'~01.6'~10.2'~25 8 11 1~4~3M1077 440V377H1102V440'~01.2'~10.3~4~3M1081 386H1098'~01.6'~10.2'~23 2 8 1~4~3M1112 440V359H1139V440'~01.2'~10.3~4~3M1116 368H1135'~01.6'~10.2'~23 8 2 3~4~3M1149 440V353H1189V440'~01.2'~10.3~4~3M1153 362H1185'~01.6'~10.2'~211 2 3 1~4~3M1195 440V294H1219V440'~01.2'~10.3~4~3M1199 303H1215'~01.6'~10.2'~211 3 1 1~4~3M1219 440V369H1253V440'~01.2'~10.3~4~3M1223 378H1249'~01.6'~10.2'~25 5 2 8~4</g><g>~3M820 140H988'~03'~1.95~4~3M806 206L820 134M1002 206L988 134'~02'~1.8~4~3M756 104H1052M792 88H1020'~02'~1.9~4~3M840 148V182M870 148V182M904 148V182M938 148V182M968 148V182'~02'~1.55'~26 4~4</g><g>~3M-30 440V264H33V440'~01.2'~10.5~4~3M-26 273H29M-26 314H29M-26 355H29M-26 396H29'~01.6'~10.4'~23 1 11 5~4<circle cx='56.5' cy='299' r='1.8' fill='currentColor' fill-opacity='0.58' stroke='none~4~3M32 440V366.9H81V440'~01.2'~10.5~4~3M36 375.9H77M36 391.1H77M36 406.4H77M36 421.7H77'~01.6'~10.4'~25 8 2 5~4~3M39.7 366.9V327H73.3V366.9'~01.2'~10.5~4~3M43.7 336H69.3M43.7 349.9H69.3'~01.6'~10.4'~21 8 5 3~4<circle cx='99.5' cy='277' r='1.8' fill='currentColor' fill-opacity='0.58' stroke='none~4~3M84 440V321H115V440'~01.2'~10.5~4~3M88 330H111M88 356.8H111M88 383.5H111M88 410.2H111'~01.6'~10.4'~22 5 1 11~4<circle cx='142.5' cy='319.8' r='1.8' fill='currentColor' fill-opacity='0.58' stroke='none~4~3M124 440V382.2H161V440'~01.2'~10.5~4~3M128 391.2H157M128 406.5H157M128 421.8H157'~01.6'~10.4'~22 2 5 8~4~3M129.7 382.2V350.8H155.3V382.2'~01.2'~10.5~4~3M133.7 359.8H151.3'~01.6'~10.4'~211 2 8 11~4~3M152 440V223H209V440'~01.2'~10.5~4~3M156 232H205M156 283.2H205M156 334.5H205M156 385.8H205'~01.6'~10.4'~22 8 8 1~4~3M208 440V216H269V440'~01.2'~10.5~4~3M212 225H265M212 278H265M212 331H265M212 384H265'~01.6'~10.4'~23 8 3 1~4~3M267 440V207H320V440'~01.2'~10.5~4~3M271 216H316M271 271.2H316M271 326.5H316M271 381.8H316'~01.6'~10.4'~22 11 5 3~4~3M321 440V335.5H351V440'~01.2'~10.5~4~3M325 344.5H347M325 367.6H347M325 390.8H347M325 413.9H347'~01.6'~10.4'~28 2 2 2~4~3M326.3 335.5V278.5H345.7V335.5'~01.2'~10.5~4~3M330.3 287.5H341.7M330.3 302.5H341.7M330.3 317.5H341.7'~01.6'~10.4'~22 3 1 2~4~3M360 440V386.1H410V440'~01.2'~10.5~4~3M364 395.1H406M364 409.1H406M364 423H406'~01.6'~10.4'~22 5 1 8~4~3M368.7 386.1V356.7H401.3V386.1'~01.2'~10.5~4~3M372.7 365.7H397.3'~01.6'~10.4'~23 2 5 5~4<circle cx='436' cy='327.4' r='1.8' fill='currentColor' fill-opacity='0.58' stroke='none~4~3M406 440V387.2H466V440'~01.2'~10.5~4~3M410 396.2H462M410 409.8H462M410 423.4H462'~01.6'~10.4'~28 3 11 11~4~3M415.6 387.2V358.4H456.4V387.2'~01.2'~10.5~4~3M419.6 367.4H452.4'~01.6'~10.4'~28 8 2 11~4~3M476 440V388.3H546V440'~01.2'~10.5~4~3M480 397.3H542M480 410.5H542M480 423.8H542'~01.6'~10.4'~23 8 8 5~4~3M485.3 388.3V360.1H536.7V388.3'~01.2'~10.5~4~3M489.3 369.1H532.7'~01.6'~10.4'~23 2 11 2~4~3M549 440V330.6H586V440'~01.2'~10.5~4~3M553 339.6H582M553 363.9H582M553 388.3H582M553 412.6H582'~01.6'~10.4'~211 3 8 8~4~3M552.9 330.6V270.9H582.1V330.6'~01.2'~10.5~4~3M556.9 279.9H578.1M556.9 295.8H578.1M556.9 311.7H578.1'~01.6'~10.4'~28 1 3 2~4~3M595 440V323.4H642V440'~01.2'~10.5~4~3M599 332.4H638M599 358.5H638M599 384.7H638M599 410.9H638'~01.6'~10.4'~23 8 3 8~4~3M600.3 323.4V259.8H636.7V323.4'~01.2'~10.5~4~3M604.3 268.8H632.7M604.3 286H632.7M604.3 303.2H632.7'~01.6'~10.4'~211 2 1 1~4~3M648 440V333.9H704V440'~01.2'~10.5~4~3M652 342.9H700M652 366.4H700M652 389.9H700M652 413.5H700'~01.6'~10.4'~211 11 8 2~4~3M656.7 333.9V276H695.3V333.9'~01.2'~10.5~4~3M660.7 285H691.3M660.7 300.3H691.3M660.7 315.6H691.3'~01.6'~10.4'~25 11 5 1~4~3M701 440V360.8H732V440'~01.2'~10.5~4~3M705 369.8H728M705 386.6H728M705 403.4H728M705 420.2H728'~01.6'~10.4'~211 8 2 3~4~3M705 360.8V317.6H728V360.8'~01.2'~10.5~4~3M709 326.6H724M709 342.2H724'~01.6'~10.4'~23 8 1 1~4~3M741 440V354.8H789V440'~01.2'~10.5~4~3M745 363.8H785M745 382.1H785M745 400.4H785M745 418.7H785'~01.6'~10.4'~28 2 3 8~4~3M747.6 354.8V308.2H782.4V354.8'~01.2'~10.5~4~3M751.6 317.2H778.4M751.6 334.5H778.4'~01.6'~10.4'~22 11 8 5~4<circle cx='828' cy='311.8' r='1.8' fill='currentColor' fill-opacity='0.58' stroke='none~4~3M800 440V382.2H856V440'~01.2'~10.5~4~3M804 391.2H852M804 406.5H852M804 421.8H852'~01.6'~10.4'~21 2 1 5~4~3M806.9 382.2V350.8H849.1V382.2'~01.2'~10.5~4~3M810.9 359.8H845.1'~01.6'~10.4'~23 5 2 3~4~3M863 440V315.1H902V440'~01.2'~10.5~4~3M867 324.1H898M867 352.4H898M867 380.6H898M867 408.8H898'~01.6'~10.4'~25 8 1 1~4~3M868.3 315.1V247H896.7V315.1'~01.2'~10.5~4~3M872.3 256H892.7M872.3 270.1H892.7M872.3 284.1H892.7M872.3 298.1H892.7'~01.6'~10.4'~22 1 11 1~4<circle cx='916.5' cy='283.8' r='1.8' fill='currentColor' fill-opacity='0.58' stroke='none~4~3M893 440V356.4H940V440'~01.2'~10.5~4~3M897 365.4H936M897 383.3H936M897 401.2H936M897 419.1H936'~01.6'~10.4'~211 11 11 2~4~3M899 356.4V310.8H934V356.4'~01.2'~10.5~4~3M903 319.8H930M903 336.6H930'~01.6'~10.4'~23 8 5 8~4~3M932 440V206H981V440'~01.2'~10.5~4~3M936 215H977M936 270.5H977M936 326H977M936 381.5H977'~01.6'~10.4'~211 1 5 8~4<circle cx='1023.5' cy='271.1' r='1.8' fill='currentColor' fill-opacity='0.58' stroke='none~4~3M992 440V351.4H1055V440'~01.2'~10.5~4~3M996 360.4H1051M996 379.6H1051M996 398.7H1051M996 417.9H1051'~01.6'~10.4'~22 1 2 3~4~3M998.6 351.4V303.1H1048.4V351.4'~01.2'~10.5~4~3M1002.6 312.1H1044.4M1002.6 324.2H1044.4M1002.6 336.3H1044.4'~01.6'~10.4'~25 1 3 2~4~3M1054 440V358.1H1104V440'~01.2'~10.5~4~3M1058 367.1H1100M1058 384.5H1100M1058 402H1100M1058 419.5H1100'~01.6'~10.4'~211 2 8 8~4~3M1060.9 358.1V313.4H1097.1V358.1'~01.2'~10.5~4~3M1064.9 322.4H1093.1M1064.9 338.7H1093.1'~01.6'~10.4'~25 5 2 8~4~3M1107 440V349.2H1162V440'~01.2'~10.5~4~3M1111 358.2H1158M1111 377.9H1158M1111 397.6H1158M1111 417.3H1158'~01.6'~10.4'~22 3 11 11~4~3M1117.4 349.2V299.8H1151.6V349.2'~01.2'~10.5~4~3M1121.4 308.8H1147.6M1121.4 321.2H1147.6M1121.4 333.8H1147.6'~01.6'~10.4'~22 1 3 11~4~3M1158 440V374.6H1194V440'~01.2'~10.5~4~3M1162 383.6H1190M1162 396.9H1190M1162 410.3H1190M1162 423.6H1190'~01.6'~10.4'~21 2 5 2~4~3M1164.7 374.6V338.9H1187.3V374.6'~01.2'~10.5~4~3M1168.7 347.9H1183.3M1168.7 359.7H1183.3'~01.6'~10.4'~28 2 3 3~4~3M1184 440V346H1239V440'~01.2'~10.5~4~3M1188 355H1235M1188 375.5H1235M1188 396H1235M1188 416.5H1235'~01.6'~10.4'~28 1 3 8~4</g><g>~3M-30 440V303.6H58V440'~01.6'~10.9~4~3M-26 312.6H54M-26 328.2H54M-26 343.7H54M-26 359.2H54M-26 374.8H54M-26 390.4H54M-26 405.9H54M-26 421.4H54'~02'~10.8'~25 1 1 5~4~3M-14.4 303.6V229.2H42.4V303.6'~01.6'~10.9~4~3M-10.4 238.2H38.4M-10.4 253.8H38.4M-10.4 269.4H38.4M-10.4 285H38.4'~02'~10.8'~25 2 8 1~4<circle cx='74.5' cy='128.3' r='1.8' fill='currentColor' fill-opacity='1.0' stroke='none~4~3M51 440V251.9H98V440'~01.6'~10.9~4~3M55 260.9H94M55 282.9H94M55 304.9H94M55 326.9H94M55 348.9H94M55 371H94M55 393H94M55 415H94'~02'~10.8'~22 11 11 1~4~3M58.3 251.9V149.3H90.7V251.9'~01.6'~10.9~4~3M62.3 158.3H86.7M62.3 173.4H86.7M62.3 188.5H86.7M62.3 203.6H86.7M62.3 218.7H86.7M62.3 233.8H86.7'~02'~10.8'~21 1 8 1~4~3M107 440V156H183V440'~01.6'~10.9~4~3M111 165H179M111 199H179M111 233H179M111 267H179M111 301H179M111 335H179M111 369H179M111 403H179'~02'~10.8'~22 3 2 8~4~3M178 440V298.6H241V440'~01.6'~10.9~4~3M182 307.6H237M182 323.8H237M182 340H237M182 356.2H237M182 372.3H237M182 388.5H237M182 404.7H237M182 420.8H237'~02'~10.8'~21 2 3 11~4~3M189.1 298.6V221.5H229.9V298.6'~01.6'~10.9~4~3M193.1 230.5H225.9M193.1 246.8H225.9M193.1 263.1H225.9M193.1 279.4H225.9'~02'~10.8'~25 8 2 3~4~3M237 440V338.2H317V440'~01.6'~10.9~4~3M241 347.2H313M241 362.2H313M241 377.2H313M241 392.1H313M241 407.1H313M241 422H313'~02'~10.8'~23 8 3 5~4~3M248.8 338.2V282.8H305.2V338.2'~01.6'~10.9~4~3M252.8 291.8H301.2M252.8 306.2H301.2M252.8 320.8H301.2'~02'~10.8'~211 8 11 3~4~3M237 372.4H317'~03'~1.95~4<circle cx='351.5' cy='216' r='1.8' fill='currentColor' fill-opacity='1.0' stroke='none~4~3M327 440V332.8H376V440'~01.6'~10.9~4~3M331 341.8H372M331 357.6H372M331 373.5H372M331 389.4H372M331 405.2H372M331 421.1H372'~02'~10.8'~25 8 8 1~4~3M335.9 332.8V274.2H367.1V332.8'~01.6'~10.9~4~3M339.9 283.2H363.1M339.9 298.8H363.1M339.9 314.2H363.1'~02'~10.8'~28 1 5 3~4~3M341.8 274.2V245H361.2V274.2'~01.6'~10.9~4~3M345.8 254H357.2'~02'~10.8'~21 5 5 2~4~3M327 366.4H376'~03'~1.95~4<circle cx='412.5' cy='190' r='1.8' fill='currentColor' fill-opacity='1.0' stroke='none~4~3M376 440V220H449V440'~01.6'~10.9~4~3M380 229H445M380 255H445M380 281H445M380 307H445M380 333H445M380 359H445M380 385H445M380 411H445'~02'~10.8'~211 8 1 1~4~3M376 302.3H449'~03'~1.95~4~3M445 440V109H490V440'~01.6'~10.9~4~3M449 118H486M449 157.9H486M449 197.8H486M449 237.6H486M449 277.5H486M449 317.4H486M449 357.2H486M449 397.1H486'~02'~10.8'~28 11 11 11~4~3M498 440V287.6H556V440'~01.6'~10.9~4~3M502 296.6H552M502 314.2H552M502 331.7H552M502 349.3H552M502 366.8H552M502 384.4H552M502 401.9H552M502 419.5H552'~02'~10.8'~21 8 8 2~4~3M507.1 287.6V204.5H546.9V287.6'~01.6'~10.9~4~3M511.1 213.5H542.9M511.1 227.8H542.9M511.1 242H542.9M511.1 256.2H542.9M511.1 270.4H542.9'~02'~10.8'~211 1 2 2~4~3M498 361.3H556'~03'~1.95~4~3M551 440V223H639V440'~01.6'~10.9~4~3M555 232H635M555 257.6H635M555 283.2H635M555 308.9H635M555 334.5H635M555 360.1H635M555 385.8H635M555 411.4H635'~02'~10.8'~211 1 5 5~4~3M634 440V299.8H682V440'~01.6'~10.9~4~3M638 308.8H678M638 324.8H678M638 340.8H678M638 356.8H678M638 372.9H678M638 388.9H678M638 404.9H678M638 421H678'~02'~10.8'~25 3 11 3~4~3M642.3 299.8V223.2H673.7V299.8'~01.6'~10.9~4~3M646.3 232.2H669.7M646.3 248.4H669.7M646.3 264.5H669.7M646.3 280.6H669.7'~02'~10.8'~211 3 8 5~4~3M687 440V287H778V440'~01.6'~10.9~4~3M691 296H774M691 313.6H774M691 331.2H774M691 348.9H774M691 366.5H774M691 384.1H774M691 401.8H774M691 419.4H774'~02'~10.8'~211 8 2 5~4~3M770 440V314H815V440'~01.6'~10.9~4~3M774 323H811M774 339.3H811M774 355.6H811M774 371.9H811M774 388.2H811M774 404.4H811M774 420.7H811'~02'~10.8'~22 3 8 3~4~3M775.1 314V245.3H809.9V314'~01.6'~10.9~4~3M779.1 254.3H805.9M779.1 268.5H805.9M779.1 282.7H805.9M779.1 296.9H805.9'~02'~10.8'~28 3 1 5~4~3M810 440V331.1H898V440'~01.6'~10.9~4~3M814 340.1H894M814 356.2H894M814 372.4H894M814 388.6H894M814 404.7H894M814 420.9H894'~02'~10.8'~25 11 11 2~4~3M819.3 331.1V271.7H888.7V331.1'~01.6'~10.9~4~3M823.3 280.7H884.7M823.3 296.5H884.7M823.3 312.3H884.7'~02'~10.8'~23 3 8 1~4~3M896 440V290H955V440'~01.6'~10.9~4~3M900 299H951M900 316.2H951M900 333.5H951M900 350.8H951M900 368H951M900 385.2H951M900 402.5H951M900 419.8H951'~02'~10.8'~23 5 3 11~4<circle cx='987.5' cy='239' r='1.8' fill='currentColor' fill-opacity='1.0' stroke='none~4~3M961 440V256H1014V440'~01.6'~10.9~4~3M965 265H1010M965 286.5H1010M965 308H1010M965 329.5H1010M965 351H1010M965 372.5H1010M965 394H1010M965 415.5H1010'~02'~10.8'~211 1 8 8~4~3M1019 440V353.6H1093V440'~01.6'~10.9~4~3M1023 362.6H1089M1023 377.5H1089M1023 392.4H1089M1023 407.3H1089M1023 422.1H1089'~02'~10.8'~23 3 11 2~4~3M1031.2 353.6V306.5H1080.8V353.6'~01.6'~10.9~4~3M1035.2 315.5H1076.8M1035.2 333.1H1076.8'~02'~10.8'~21 1 2 11~4~3M1036.6 306.5V283H1075.4V306.5'~01.6'~10.9~4~3M1040.6 292H1071.4'~02'~10.8'~23 8 2 2~4<circle cx='1118.5' cy='160' r='1.8' fill='currentColor' fill-opacity='1.0' stroke='none~4~3M1084 440V199H1153V440'~01.6'~10.9~4~3M1088 208H1149M1088 236.6H1149M1088 265.2H1149M1088 293.9H1149M1088 322.5H1149M1088 351.1H1149M1088 379.8H1149M1088 408.4H1149'~02'~10.8'~21 5 3 11~4~3M1084 293.3H1153'~03'~1.95~4<circle cx='1180.5' cy='217' r='1.8' fill='currentColor' fill-opacity='1.0' stroke='none~4~3M1144 440V251H1217V440'~01.6'~10.9~4~3M1148 260H1213M1148 282.1H1213M1148 304.2H1213M1148 326.4H1213M1148 348.5H1213M1148 370.6H1213M1148 392.8H1213M1148 414.9H1213'~02'~10.8'~25 11 3 2~4~3M1217 440V349.8H1309V440'~01.6'~10.9~4~3M1221 358.8H1305M1221 374.4H1305M1221 390.1H1305M1221 405.7H1305M1221 421.4H1305'~02'~10.8'~23 3 2 11~4~3M1232.2 349.8V300.6H1293.8V349.8'~01.6'~10.9~4~3M1236.2 309.6H1289.8M1236.2 322H1289.8M1236.2 334.4H1289.8'~02'~10.8'~22 8 1 3~4</g>~3M0 440H1200'~02'~1.95~4</g><use href='#tron-L' filter='url(#tron-glow)' opacity='.9~4</svg>".replace(
-            /~(\d)/g,
-            (t, e) =>
-                [
-                    " stroke-width='",
-                    " stroke-opacity='",
-                    " stroke-dasharray='",
-                    "<path d='",
-                    "'/>"
-                ][e]
-        );
+    const cityBackdropSvg = `<svg id="tron-window-backdrop" class="tron-backdrop" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="tron-city-sky" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#03060d"/>
+      <stop offset=".59" stop-color="#080e1a"/>
+      <stop offset="1" stop-color="#02050a"/>
+    </linearGradient>
+    <radialGradient id="tron-city-haze" cx=".51" cy=".64" r=".51" gradientTransform="translate(0 .31) scale(1 .52)">
+      <stop stop-color="currentColor" stop-opacity=".35"/>
+      <stop offset=".48" stop-color="currentColor" stop-opacity=".12"/>
+      <stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tron-city-metal" x2="1" y2=".25">
+      <stop stop-color="#050910"/>
+      <stop offset=".55" stop-color="#101c29"/>
+      <stop offset=".57" stop-color="#070d16"/>
+      <stop offset="1" stop-color="#03060c"/>
+    </linearGradient>
+    <linearGradient id="tron-city-road" x2="0" y2="1">
+      <stop stop-color="#111a28"/>
+      <stop offset=".45" stop-color="#060b14"/>
+      <stop offset="1" stop-color="#020409"/>
+    </linearGradient>
+    <linearGradient id="tron-city-horizon" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1920" y2="0">
+      <stop stop-color="currentColor" stop-opacity="0"/>
+      <stop offset=".48" stop-color="currentColor"/>
+      <stop offset=".53" stop-color="#effcff"/>
+      <stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="tron-city-windows" width="22" height="18" patternUnits="userSpaceOnUse">
+      <path d="M2 5h7m4 0h3M2 11h4m7 0h6" fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="1.2"/>
+    </pattern>
+    <filter id="tron-city-glow" filterUnits="userSpaceOnUse" x="-36" y="654" width="1992" height="72">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <g id="tron-city-spire">
+      <path d="M0 0V-183l16-18v-153l16-20v-91l32-34 32 34v91l18 20v150l20 17V0Z"
+            fill="url(#tron-city-metal)" stroke="currentColor" stroke-opacity=".42"/>
+      <path d="M27-354h28v153H27zm49 0h28v153H76zM18-175h96v151H18z" fill="url(#tron-city-windows)"/>
+      <path d="M64-498v-54M64-464v267M16-200h98M1-173h132M8-29h121M33-371h63"
+            fill="none" stroke="currentColor" stroke-opacity=".72"/>
+      <path d="M63-505h2v-35h-2zM20-180h94v3H20z" fill="currentColor"/>
+      <circle cx="64" cy="-553" r="2" fill="#eaffff"/>
+    </g>
+    <g id="tron-city-block">
+      <path d="M0 0v-166l24-16v-62l19-18h110l19 18v62l21 18V0Z"
+            fill="url(#tron-city-metal)" stroke="currentColor" stroke-opacity=".38"/>
+      <path d="M34-240h128v45H34zM15-153h163v128H15z" fill="url(#tron-city-windows)"/>
+      <path d="M24-181h149M10-163h174M0-48h193M53-262v-28h98v28M52-288h99"
+            fill="none" stroke="currentColor" stroke-opacity=".58"/>
+      <path d="M43-253h110m-139 214h160" fill="none" stroke="currentColor" stroke-width="2"/>
+    </g>
+    <g id="tron-city-needle">
+      <path d="M0 0v-112l12-25v-217l19-17 16 17v217l13 25V0Z"
+            fill="url(#tron-city-metal)" stroke="currentColor" stroke-opacity=".48"/>
+      <path d="M18-337h23v189H18zM11-110h38v90H11z" fill="url(#tron-city-windows)"/>
+      <path d="M31-371v-36M12-137h35M5-103h49M32-350v202" fill="none" stroke="currentColor" stroke-opacity=".8"/>
+      <circle cx="31" cy="-408" r="2" fill="currentColor"/>
+    </g>
+  </defs>
+  <path d="M0 0h1920v1080H0z" fill="url(#tron-city-sky)"/>
+  <path class="tron-city-haze" d="M0 0h1920v1080H0z" fill="url(#tron-city-haze)"/>
+  <g fill="currentColor">
+    <path d="M0 170h234l52 52h157m1434-35h-226l-65 65h-113M0 203h174l72 72h147m1527-44h-196l-74 74h-114"
+          fill="none" stroke="currentColor" stroke-opacity=".11"/>
+    <path d="M181 112h8v2h-8zM492 161h6v2h-6zM732 221h4v2h-4zM1084 116h4v2h-4zM1387 167h6v2h-6zM1641 123h8v2h-8z" opacity=".42"/>
+  </g>
+  <path d="M0 688V503h54v-34h34v43h42v-61h34v-52h26v94h32v-35h54v93h49v-122h34v36h49v70h48v-37h55v58h42v-93h34v-31h26v27h26v81h36v-68h32v39h37v-70h44v99h33v-64h30v-26h22v42h34v64h34v-71h34v19h25v-45h42v95h47v-61h43v-36h26v24h42v-23h39v66h47v-102h32v-49h21v57h50v63h37v-34h44v-56h27v-41h28v69h42v31h41v-65h36v-39h23v56h48v-64h30v115h52v-35h40v23h47v-45h36V690H0Z"
+        fill="#0b1521" stroke="currentColor" stroke-opacity=".25" stroke-width="1.5"/>
+  <g opacity=".47">
+    <use href="#tron-city-block" transform="translate(212 679) scale(.87 .78)"/>
+    <use href="#tron-city-needle" transform="translate(450 678) scale(.88 .76)"/>
+    <use href="#tron-city-block" transform="translate(559 679) scale(.72 .53)"/>
+    <use href="#tron-city-spire" transform="translate(731 680) scale(.57 .48)"/>
+    <use href="#tron-city-block" transform="translate(856 680) scale(.6 .38)"/>
+    <use href="#tron-city-needle" transform="translate(1012 680) scale(.7 .45)"/>
+    <use href="#tron-city-block" transform="translate(1082 680) scale(.66 .54)"/>
+    <use href="#tron-city-needle" transform="translate(1266 677) scale(.74 .7)"/>
+    <use href="#tron-city-block" transform="translate(1410 679) scale(.9 .76)"/>
+  </g>
+  <g>
+    <use href="#tron-city-block" transform="translate(-65 697) scale(1.48 1.05)"/>
+    <use href="#tron-city-spire" transform="translate(82 693) scale(1.1 1.07)"/>
+    <use href="#tron-city-needle" transform="translate(269 692) scale(1.05 .93)"/>
+    <use href="#tron-city-block" transform="translate(347 689) scale(.88 .52)"/>
+    <use href="#tron-city-block" transform="translate(1387 689) scale(.84 .56)"/>
+    <use href="#tron-city-spire" transform="translate(1543 693) scale(1.22 1.02)"/>
+    <use href="#tron-city-needle" transform="translate(1714 692) scale(1.26 .91)"/>
+    <use href="#tron-city-block" transform="translate(1794 697) scale(1.21 1.14)"/>
+  </g>
+  <path d="M0 689h1920v391H0z" fill="url(#tron-city-road)"/>
+  <g fill="none" stroke="currentColor" opacity=".24">
+    <path d="M960 681-520 1080m1480-399L-43 1080m1003-399L289 1080m671-399L556 1080m404-399-205 399m205-399v399m0-399 205 399m-205-399 404 399m-404-399 671 399m-671-399 1003 399m-1003-399 1480 399"/>
+    <path d="M0 700h1920M0 714h1920M0 729h1920M0 750h1920M0 776h1920M0 809h1920M0 850h1920M0 905h1920M0 973h1920M0 1061h1920"/>
+  </g>
+  <g class="tron-city-lights" fill="none">
+    <path d="M0 690h1920" stroke="url(#tron-city-horizon)" stroke-width="9" filter="url(#tron-city-glow)"/>
+    <path d="M0 690h1920" stroke="url(#tron-city-horizon)" stroke-width="1.5"/>
+    <path d="m-44 1038 567-219h165l179-97m1100 300-504-207h-189l-214-93"
+          stroke="currentColor" stroke-width="2" opacity=".43"/>
+    <path d="m27 1038 502-201h173l112-59m1030 235-405-177h-172l-121-52"
+          stroke="var(--tron-scene-secondary)" stroke-width="1.4" opacity=".48"/>
+  </g>
+</svg>`;
+
+    const arenaBackdropSvg = `<svg class="tron-backdrop" viewBox="0 0 1920 1080" preserveAspectRatio="xMinYMid slice" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="tron-arena-sky" x2="1" y2=".65">
+      <stop stop-color="#0a1421"/>
+      <stop offset=".56" stop-color="#050913"/>
+      <stop offset="1" stop-color="#02060a"/>
+    </linearGradient>
+    <linearGradient id="tron-arena-light" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1920" y2="0">
+      <stop stop-color="currentColor" stop-opacity="0"/>
+      <stop offset=".32" stop-color="currentColor"/>
+      <stop offset=".55" stop-color="#effcff"/>
+      <stop offset=".82" stop-color="currentColor"/>
+      <stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tron-arena-floor" x2="0" y2="1">
+      <stop stop-color="#101a28"/>
+      <stop offset="1" stop-color="#02050c"/>
+    </linearGradient>
+    <linearGradient id="tron-arena-shade">
+      <stop offset=".38" stop-color="#02050a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#02050a" stop-opacity=".78"/>
+    </linearGradient>
+    <filter id="tron-arena-bloom" x="-22%" y="-30%" width="144%" height="160%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="tron-arena-horizon-glow" filterUnits="userSpaceOnUse" x="-42" y="711" width="2004" height="84">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <path id="tron-arena-trails" d="M-102 1040 384 924h312l231-106 60-65m1016 304-535-128h-225l-186-112-70-64"/>
+  </defs>
+  <path d="M0 0h1920v1080H0z" fill="url(#tron-arena-sky)"/>
+  <g fill="none" stroke="currentColor">
+    <path d="m-85 260 237-235h1091l230 188h529M-55 296 179 60h1043l227 188h553M-60 332 198 95h1009l228 188h568"
+          stroke-opacity=".17"/>
+    <path d="m0 285 203-204h329m612-29h88l123 102m160 119h396M0 603l177 141h143m960 0h304l337-248"
+          stroke-opacity=".4" stroke-width="1.7"/>
+    <path d="M0 369h106l79-78h79m-264 115h123l78-76m1080-2h277l245-178h117m-472 237h195l173-115h104"
+          stroke-opacity=".2"/>
+    <path d="M30 187h134m364-72h343m446 0h186m199 205h182M42 687h146m1438 5h265"
+          stroke-opacity=".35" stroke-width="2" stroke-dasharray="21 8 3 8"/>
+  </g>
+  <path d="M0 753h1920v327H0z" fill="url(#tron-arena-floor)"/>
+  <g fill="none" stroke="currentColor" opacity=".24">
+    <path d="M987 753-920 1080m1907-327L-437 1080m1424-327L-32 1080m1019-327-669 327m669-327-393 327m393-327-184 327m184-327v327m0-327 183 327m-183-327 400 327m-400-327 669 327m-669-327 995 327"/>
+    <path d="M0 761h1920M0 773h1920M0 788h1920M0 807h1920M0 832h1920M0 866h1920M0 912h1920M0 974h1920M0 1059h1920"/>
+  </g>
+  <g fill="none" opacity=".67">
+    <path d="M0 753h1920" stroke="url(#tron-arena-light)" stroke-width="13" filter="url(#tron-arena-horizon-glow)"/>
+    <path d="M0 753h1920" stroke="url(#tron-arena-light)" stroke-width="1.7"/>
+    <use href="#tron-arena-trails" stroke="currentColor" stroke-width="9" filter="url(#tron-arena-bloom)"/>
+    <use href="#tron-arena-trails" stroke="currentColor" stroke-width="2.3"/>
+    <path d="m-115 1016 476-112h317l205-86m1072 198-466-109h-238l-155-86"
+          stroke="var(--tron-scene-secondary)" stroke-width="1.5"/>
+  </g>
+  <path d="M0 0h1920v1080H0z" fill="url(#tron-arena-shade)"/>
+</svg>`;
+
+    const backdropStyles = `
+.tron-backdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  color: var(--grid-light, #70e8ff);
+  --tron-scene-secondary: rgb(var(--grid-rgb2, 100, 158, 255));
+  pointer-events: none;
+  user-select: none;
+}
+#tron-window-backdrop {
+  position: fixed;
+  z-index: 0;
+}
+body.tron-has-backdrop .Root__top-container {
+  background: transparent !important;
+}
+body.tron-has-backdrop .Root__main-view {
+  background-color: transparent !important;
+}
+.tron-pip-player > .tron-backdrop {
+  z-index: -1;
+}
+.tron-pip-player:not(.tron-fullscreen) > .tron-backdrop {
+  opacity: .66;
+}
+.tron-fullscreen > .tron-backdrop {
+  position: fixed;
+}
+`;
+
+    function renderArenaBackdrop(surface) {
+        return arenaBackdropSvg.replaceAll("tron-arena-", "tron-arena-" + surface + "-");
+    }
+
     const n = [];
     let i = false;
     const a = (t, e) => (e || document).querySelector(t);
@@ -632,7 +818,7 @@
     }
     function rt(t) {
         const e =
-            CONFIG.canvasArea === "main" ? it || a(".Root__main-view") : null;
+            CONFIG.canvasArea === "main" ? canvasMainView || a(".Root__main-view") : null;
         let o = 0,
             r = 0,
             n = window.innerWidth,
@@ -657,45 +843,30 @@
     }
     A = () => rt(true);
     h(window, "resize", () => rt(true));
-    let nt = null,
-        it = null,
-        at = null,
-        st = null,
-        lt = null;
-    function ct() {
-        if (!it) return;
-        rt();
-        const t = it.getBoundingClientRect();
-        if (nt)
-            nt.style.setProperty(
-                "--city-h",
-                Math.max(t.height, (t.width * 7) / 12).toFixed(0) + "px"
-            );
-    }
-    function dt() {
-        if (!CONFIG.city || !S.enabled) return;
-        const t = a(".Root__main-view");
-        if (!t) return;
-        if (nt && nt.isConnected && nt.parentElement === t) return;
-        nt?.remove();
-        at?.disconnect();
-        it = t;
-        nt = document.createElement("div");
-        nt.id = "tron-city";
-        nt.setAttribute("aria-hidden", "true");
-        nt.innerHTML =
-            '<div class="c-sky"></div><div class="c-sun"></div><div class="c-solid"></div><div class="c-beat"><div class="c-lw">' +
-            r +
-            '</div></div><div class="c-floor"><div class="c-floor-grid"><i></i></div></div>';
-        st = nt.querySelector(".c-beat");
-        lt = nt.querySelector(".c-sun");
-        t.prepend(nt);
-        document.body.classList.add("tron-js");
-        ct();
-        if (window.ResizeObserver) {
-            at = new ResizeObserver(ct);
-            at.observe(t);
+    let cityBackdrop = null;
+    let canvasMainView = null;
+    let canvasViewObserver = null;
+    let cityLights = null;
+    let cityHaze = null;
+
+    function mountWindowBackdrop() {
+        if (!CONFIG.city) return;
+        const mainView = a(".Root__main-view");
+        if (mainView !== canvasMainView) {
+            canvasViewObserver?.disconnect();
+            canvasMainView = mainView;
+            if (mainView && window.ResizeObserver) {
+                canvasViewObserver = new ResizeObserver(() => rt());
+                canvasViewObserver.observe(mainView);
+            }
+            rt();
         }
+        if (cityBackdrop?.isConnected) return;
+        document.body.insertAdjacentHTML("afterbegin", cityBackdropSvg);
+        cityBackdrop = document.getElementById("tron-window-backdrop");
+        cityLights = cityBackdrop.querySelector(".tron-city-lights");
+        cityHaze = cityBackdrop.querySelector(".tron-city-haze");
+        document.body.classList.add("tron-has-backdrop");
     }
     const ut = [
         [".Root__main-view", "h edge-t"],
@@ -1729,6 +1900,156 @@ body.tron-idle .tron-shared-disc {
         if (url) artwork?.setAttribute("href", url);
         else artwork?.removeAttribute("href");
     }
+    const lightCycleSvg = `<svg class="tron-light-cycle" viewBox="0 0 44 24" aria-hidden="true" focusable="false">
+  <g fill="#081016" stroke="#020509" stroke-width="2">
+    <circle cx="9" cy="15.5" r="7"/>
+    <circle cx="35" cy="15.5" r="7"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.4">
+    <circle cx="9" cy="15.5" r="5.4"/>
+    <circle cx="35" cy="15.5" r="5.4"/>
+  </g>
+  <g fill="none" stroke="#bacbd2" stroke-width=".65" opacity=".8">
+    <path d="M5.8 17.4a3.7 3.7 0 0 0 5.3 1.1M32 17.7a3.7 3.7 0 0 0 5.8 0"/>
+    <path d="m9 15.5 4.5-4.9m21.5 4.9-4-5.3"/>
+  </g>
+  <path d="M2 11.8C5 9 8 8.5 13 9l6.5-3.2c4.3-1 8.8.8 12.2 2.1l6 .1 3.8 3.1-3.7-.9c-5.2-1.5-8 2.3-9.1 5.9l-14.7 1.4c.6-4.8-4.2-8.6-12-5.7Z"
+        fill="#101b22" stroke="currentColor" stroke-width=".85" stroke-linejoin="round"/>
+  <path d="M15.9 7.3 18.5 4l5.4-.9 5.2 2.3 3.8 3.4-2.1 1-4.4-2.9-4.2-.1-2 3.7-5.5 1.9-1.5-1.4 4.3-2Z"
+        fill="#202c34" stroke="#04080b" stroke-width=".7" stroke-linejoin="round"/>
+  <path d="M23 4.2c.4-2.4 2-3.4 4.1-3 1.8.3 2.5 1.4 2.8 3l-2.4 1.6Z" fill="#101b22"/>
+  <path d="m25.7 2.6 3.5 1m-10 1.9 3.4-.8 4.1 1.1 3.5 3.1m-14.4 3.4 4.4-1.6 2-2.9m-7.3 7.8 11.2-1.2 3.7-3.4"
+        fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m19.6 12.7 4.6-.6m-4 1.8 4.6-.6m14.2-3.3 2.2.9" fill="none" stroke="currentColor" stroke-width=".75" stroke-linecap="round"/>
+</svg>`;
+
+    const lightCycleStyles = `
+.tron-seek {
+  --tron-cycle-width: 44px;
+  /* The rear axle sits at x=9 in the 44-unit viewBox. */
+  --tron-cycle-rear-offset: calc(var(--tron-cycle-width) * 13 / 44);
+  position: relative;
+  height: 24px;
+  min-width: 0;
+  color: var(--grid-light, #70e8ff);
+}
+.tron-seek-hud { margin-top: 4px; }
+.tron-seek-course {
+  position: absolute;
+  inset: 0 calc(var(--tron-cycle-width) / 2);
+  pointer-events: none;
+}
+.tron-seek-course::before {
+  content: "";
+  position: absolute;
+  inset: auto var(--tron-cycle-rear-offset) 1px calc(-1 * var(--tron-cycle-rear-offset));
+  height: 1px;
+  background: currentColor;
+  opacity: .28;
+}
+.tron-seek-trail {
+  position: absolute;
+  left: calc(-1 * var(--tron-cycle-rear-offset));
+  bottom: 2px;
+  width: var(--tron-seek-progress, 0%);
+  height: 11px;
+  mask-image: linear-gradient(to right, transparent, #000 80%);
+  filter: drop-shadow(0 0 4px currentColor);
+}
+.tron-light-cycle {
+  position: absolute;
+  top: 0;
+  left: var(--tron-seek-progress, 0%);
+  width: var(--tron-cycle-width);
+  height: 24px;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 0 3px currentColor);
+}
+.tron-seek > input[type="range"] {
+  position: absolute;
+  inset: 0;
+  appearance: none;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.tron-seek > input::-webkit-slider-thumb {
+  appearance: none;
+  width: var(--tron-cycle-width);
+  height: 24px;
+}
+.tron-seek:has(> input:focus-visible) {
+  outline: 1px solid currentColor;
+  outline-offset: 2px;
+}
+.tron-seek:has(> input:disabled) .tron-seek-course { opacity: .45; }
+.tron-seek > input:disabled { cursor: default; }
+`;
+
+    function renderLightCycleSeek(surface) {
+        const trailGradient = "tron-light-cycle-trail-" + surface;
+        return `<div class="tron-seek tron-seek-${surface}">
+  <div class="tron-seek-course" aria-hidden="true">
+    <svg class="tron-seek-trail" viewBox="0 0 100 11" preserveAspectRatio="none" focusable="false">
+      <linearGradient id="${trailGradient}" x2="0%" y2="100%">
+        <stop stop-color="currentColor" stop-opacity=".05"/>
+        <stop offset="75%" stop-color="currentColor" stop-opacity=".6"/>
+        <stop offset="100%" stop-color="currentColor"/>
+      </linearGradient>
+      <rect width="100" height="11" fill="url(#${trailGradient})"/>
+      <path d="M0 10h100" stroke="currentColor" vector-effect="non-scaling-stroke"/>
+    </svg>
+    ${lightCycleSvg}
+  </div>
+  <input type="range" aria-label="Posição da faixa" min="0" max="0" value="0" disabled>
+</div>`;
+    }
+
+    function updateText(element, text) {
+        if (element.textContent !== text) element.textContent = text;
+    }
+
+    function bindLightCycleSeek(container, elapsed, duration) {
+        const input = container.querySelector("input");
+        let seeking = false;
+        function renderPosition() {
+            const length = Number(input.max);
+            const position = Number(input.value);
+            const progress = (length > 0 ? position / length * 100 : 0) + "%";
+            if (container.style.getPropertyValue("--tron-seek-progress") !== progress) {
+                container.style.setProperty("--tron-seek-progress", progress);
+            }
+            updateText(elapsed, Kt(position));
+            if (input.getAttribute("aria-valuetext") !== elapsed.textContent) {
+                input.setAttribute("aria-valuetext", elapsed.textContent);
+            }
+        }
+
+        input.addEventListener("input", () => {
+            seeking = true;
+            renderPosition();
+        });
+        input.addEventListener("change", () => {
+            ne().seek?.(Number(input.value));
+            seeking = false;
+        });
+        for (const event of ["blur", "pointercancel"]) {
+            input.addEventListener(event, () => {
+                seeking = false;
+            });
+        }
+
+        return (position, length) => {
+            if (input.max !== String(length)) input.max = String(length);
+            input.disabled = length <= 0;
+            if (!seeking || input.disabled) input.value = String(position);
+            renderPosition();
+            updateText(duration, Kt(length));
+        };
+    }
+
     const Dt = (t, e, o) =>
         `<button type="button" ${t} title="${o}" aria-label="${o}">${e}</button>`;
     const Ot = document.createElement("section");
@@ -1762,7 +2083,8 @@ body.tron-idle .tron-shared-disc {
         '<img alt="" hidden></div></div>' +
         '<div class="tron-info"><div class="tron-status"><i></i><span>STANDBY</span><time></time></div>' +
         '<strong class="tron-title"><a class="tron-playback-link">Awaiting signal</a></strong><small class="tron-artist"></small>' +
-        '<div class="tron-meter" title="Clique para buscar"><span></span></div><div class="tron-times"><b></b><b></b></div></div></div>' +
+        renderLightCycleSeek("hud") +
+        '<div class="tron-times"><b>0:00</b><b>0:00</b></div></div></div>' +
         '<div class="tron-spectrum-wrap"><canvas class="tron-spectrum" aria-hidden="true"></canvas></div>' +
         '<small class="tron-mode">SIGNAL SIMULATION</small>' +
         '<div class="tron-transport">' +
@@ -1859,8 +2181,7 @@ body.tron-idle .tron-shared-disc {
         return `${Math.floor(e / 60)}:${String(e % 60).padStart(2, "0")}`;
     };
     let Qt = "",
-        Jt = 0,
-        Zt = 0;
+        Jt = 0;
     const te = () => {
         const t = window.Spicetify?.Player;
         const e = t?.data;
@@ -2102,17 +2423,16 @@ body.tron-idle .tron-shared-disc {
         const o = e.dataset.act,
             r = e.dataset.native;
         if (o && ae[o]) ae[o]();
-        else if (r) {
+        else if (r === "full") {
+            fullscreenPlayer.toggle(e);
+            return;
+        } else if (r) {
             const t = oe(r);
             if (t) t.click();
             else g("Botão indisponível nesta versão do Spotify");
         }
         e.blur();
         scheduleTimeout(ke, 120);
-    });
-    h(Nt(".tron-meter"), "click", (t) => {
-        const e = t.currentTarget.getBoundingClientRect();
-        if (Zt) ne().seek(d((t.clientX - e.left) / e.width, 0, 0.999));
     });
     const se = Nt(".tron-vol");
     let le = false;
@@ -2163,7 +2483,7 @@ body.tron-idle .tron-shared-disc {
         { passive: false }
     );
     const hudHeader = Nt("header");
-    const hudControls = 'button, select, a, [role="slider"], .tron-meter';
+    const hudControls = 'button, select, a, [role="slider"], .tron-seek-hud';
     let hudDrag = null;
     h(hudHeader, "pointerdown", (event) => {
         if (event.button !== 0 || hudDrag || event.target.closest(hudControls))
@@ -2228,9 +2548,9 @@ body.tron-idle .tron-shared-disc {
     const pe = Nt("img"),
         He = Nt(".tron-status span"),
         ye = Nt("time");
-    const ge = Nt(".tron-meter span"),
-        me = Ot.querySelectorAll(".tron-times b"),
-        ve = Nt(".tron-mode"),
+    const [hudElapsed, hudDuration] = Ot.querySelectorAll(".tron-times b");
+    const syncHudSeek = bindLightCycleSeek(Nt(".tron-seek-hud"), hudElapsed, hudDuration);
+    const ve = Nt(".tron-mode"),
         be = Nt(".tron-meta");
     const xe = Nt(".tron-vol span"),
         Ve = Nt(".tron-vol-n"),
@@ -2247,7 +2567,6 @@ body.tron-idle .tron-shared-disc {
                 o = e?.metadata || {};
             S.playing = Boolean(t.isPlaying?.());
             Jt = Number(t.getProgress?.()) || 0;
-            Zt = Number(t.getDuration?.()) || 0;
             b(
                 "playing",
                 (t) => {
@@ -2298,27 +2617,7 @@ body.tron-idle .tron-shared-disc {
                     },
                     new Date().toLocaleTimeString("pt-BR")
                 );
-                b(
-                    "pct",
-                    (t) => {
-                        ge.style.width = t;
-                    },
-                    (Zt ? d((Jt / Zt) * 100, 0, 100) : 0).toFixed(1) + "%"
-                );
-                b(
-                    "t0",
-                    (t) => {
-                        me[0].textContent = t;
-                    },
-                    Kt(Jt)
-                );
-                b(
-                    "t1",
-                    (t) => {
-                        me[1].textContent = t;
-                    },
-                    Kt(Zt)
-                );
+                syncHudSeek(Jt, Number(t.getDuration?.()) || 0);
                 b(
                     "mode",
                     (t) => {
@@ -2481,11 +2780,11 @@ body.tron-idle .tron-shared-disc {
         Pe = setTimeout(() => Q.classList.remove("show"), 4200);
     }
     const trackLyricsCache = new Map();
-    function getTrackLyrics(uri) {
+    function getTrackLyrics(uri, force = false) {
         const track = /^spotify:track:([a-z0-9]+)$/i.exec(uri)?.[1];
         if (!track) return Promise.resolve(null);
         const cached = trackLyricsCache.get(uri);
-        if (cached) return cached;
+        if (cached && !force) return cached;
         const request = (async () => {
             const url =
                 "https://spclient.wg.spotify.com/color-lyrics/v2/track/" +
@@ -2515,7 +2814,7 @@ body.tron-idle .tron-shared-disc {
                 return null;
             throw error;
         });
-        if (trackLyricsCache.size >= 30)
+        if (!trackLyricsCache.has(uri) && trackLyricsCache.size >= 30)
             trackLyricsCache.delete(trackLyricsCache.keys().next().value);
         trackLyricsCache.set(uri, request);
         return request;
@@ -2589,21 +2888,27 @@ body.tron-idle .tron-shared-disc {
         event.preventDefault();
         Spicetify.Platform.History.push(link.getAttribute("href"));
         if (link.ownerDocument !== document) window.focus();
+        return true;
     }
 
-    function createPictureInPicture() {
+    function createPlaybackView(fullscreen = false) {
+        const surface = fullscreen ? "fullscreen" : "pip";
+        const lyricsId = "tron-" + surface + "-lyrics";
         const styles = `.tron-pip-player {
   --pip-accent: var(--grid-light, #70e8ff);
   color-scheme: dark;
+  position: relative;
+  isolation: isolate;
   box-sizing: border-box;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto minmax(28px, 1fr) auto auto auto;
+  grid-template-rows: auto minmax(28px, 1fr) auto;
   gap: 9px;
   width: 100%;
   height: 100dvh;
   padding: 10px;
   overflow: auto;
+  scrollbar-width: none;
   border: 1px solid var(--grid-edge-hi, #385768);
   background: radial-gradient(ellipse at 50% 20%, rgba(var(--grid-rgb, 112,232,255), .20), transparent 64%),
               var(--spice-main, #080e14);
@@ -2643,6 +2948,7 @@ body.tron-idle .tron-shared-disc {
   position: relative;
   container-type: size;
   min-height: 0;
+  overflow: clip;
 }
 .tron-pip-disc {
   --pip-disc-size: max(0px, calc(min(100cqi, 100cqb) - 12px));
@@ -2659,6 +2965,27 @@ body.tron-idle .tron-shared-disc {
   transform-origin: 50% 50%;
 }
 .tron-pip-player [hidden] { display: none !important; }
+.tron-pip-playback {
+  display: grid;
+  gap: 9px;
+  min-width: 0;
+}
+@media (min-width: 360px) and (min-aspect-ratio: 4/3) {
+  .tron-pip-window:not(.tron-pip-lyrics-mode) {
+    grid-template-columns: clamp(96px, 29vw, 210px) minmax(0, 1fr);
+    grid-template-rows: auto minmax(min-content, 1fr);
+    grid-template-areas: "header header" "disc playback";
+    gap: 6px 12px;
+  }
+  .tron-pip-window:not(.tron-pip-lyrics-mode) .tron-pip-header { grid-area: header; }
+  .tron-pip-window:not(.tron-pip-lyrics-mode) .tron-pip-visual { grid-area: disc; }
+  .tron-pip-window:not(.tron-pip-lyrics-mode) .tron-pip-playback {
+    grid-area: playback;
+    align-self: center;
+    gap: 6px;
+  }
+  .tron-pip-window:not(.tron-pip-lyrics-mode) .tron-pip-controls { justify-content: flex-start; }
+}
 .tron-pip-details { display: grid; gap: 2px; min-width: 0; }
 .tron-pip-details :is(strong, span) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .tron-pip-details strong { font: 700 14px/1.35 var(--tron-display, Orbitron, sans-serif); }
@@ -2669,8 +2996,14 @@ body.tron-idle .tron-shared-disc {
 .tron-pip-details .tron-playback-link[href]:focus-visible { outline: 1px solid var(--pip-accent); outline-offset: -1px; }
 .tron-pip-progress { font: 11px/1 var(--tron-mono, Consolas, monospace); color: var(--spice-subtext, #91adb8); }
 .tron-pip-controls { justify-content: center; }
-.tron-pip-player input[type="range"] { flex: 1; min-width: 0; margin: 0; accent-color: var(--pip-accent); cursor: pointer; }
-.tron-pip-player [data-pip="volume"] { flex: 0 1 64px; }
+.tron-pip-progress .tron-seek { flex: 1; }
+.tron-pip-player [data-pip="volume"] {
+  flex: 0 1 64px;
+  min-width: 0;
+  margin: 0;
+  accent-color: var(--pip-accent);
+  cursor: pointer;
+}
 .tron-pip-player button {
   display: grid;
   place-items: center;
@@ -2685,9 +3018,18 @@ body.tron-idle .tron-shared-disc {
   cursor: pointer;
 }
 .tron-pip-player button:hover, .tron-pip-player button[aria-pressed="true"] { border-color: var(--pip-accent); }
-.tron-pip-player button[data-pip="shuffle"][aria-pressed="true"] {
+.tron-pip-player button:is([data-pip="shuffle"], [data-pip="repeat"])[aria-pressed="true"] {
   background: rgba(var(--grid-rgb, 112,232,255), .22);
 }
+.tron-pip-player button[data-pip="repeat"] { position: relative; }
+.tron-pip-player button[data-pip="repeat"][data-mode="2"]::after {
+  content: "1";
+  position: absolute;
+  top: 1px;
+  right: 2px;
+  font: 700 9px/1 var(--tron-mono, Consolas, monospace);
+}
+.tron-pip-player:not(.tron-fullscreen) [data-pip="volume"] { min-width: 42px; }
 .tron-pip-player button:focus-visible { outline: 2px solid var(--pip-accent); outline-offset: 1px; }
 .tron-pip-player button[data-pip="play"] { width: 42px; color: #05070a; background: var(--pip-accent); }
 .tron-pip-player button svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.5; }
@@ -2701,10 +3043,11 @@ body.tron-idle .tron-shared-disc {
   padding: 4px;
   border: 1px solid var(--grid-edge-hi, #385768);
   background: var(--spice-card, #13232d);
-  scrollbar-width: thin;
+  scrollbar-width: none;
 }
 .tron-pip-lyrics p { margin: 0; padding: 7px; }
 .tron-pip-player .tron-pip-lyric {
+  position: relative;
   display: block;
   width: 100%;
   height: auto;
@@ -2717,27 +3060,153 @@ body.tron-idle .tron-shared-disc {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
-@media (prefers-reduced-motion: no-preference) {
-  .tron-pip-player .tron-pip-lyric[aria-current="true"] {
-    animation: tron-pip-lyric-enter 320ms ease-out both;
-  }
-}
-@keyframes tron-pip-lyric-enter {
-  from {
-    opacity: .62;
-    transform: translateX(-4px);
-    text-shadow: 0 0 12px var(--pip-accent);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-    text-shadow: none;
-  }
-}
 .tron-pip-player .tron-pip-lyric[aria-current="true"] {
   border-left-color: var(--pip-accent);
   background: rgba(var(--grid-rgb, 112,232,255), .13);
   color: var(--spice-text, #dcf9ff);
+}
+.tron-pip-player.tron-fullscreen {
+  position: fixed;
+  inset: 0;
+  z-index: 100001;
+  border: 0;
+  gap: clamp(12px, 2.5vh, 28px);
+  padding: clamp(12px, 3vh, 36px) max(clamp(18px, 5vw, 84px), calc((100vw - 1280px) / 2));
+  background: var(--spice-main, #080e14);
+}
+.tron-fullscreen .tron-pip-header {
+  padding-bottom: 10px;
+  font-size: 14px;
+}
+.tron-fullscreen .tron-pip-visual {
+  width: 100%;
+  height: 100%;
+  max-height: min(65vh, 540px);
+  align-self: center;
+}
+.tron-fullscreen .tron-pip-playback { gap: clamp(8px, 2vh, 20px); }
+.tron-fullscreen .tron-pip-details strong { font-size: clamp(21px, 3.4vw, 52px); }
+.tron-fullscreen .tron-pip-details span { font-size: clamp(15px, 1.8vw, 24px); }
+.tron-fullscreen .tron-pip-progress { font-size: clamp(11px, 1.2vw, 15px); }
+.tron-fullscreen .tron-pip-controls { gap: clamp(6px, 1vw, 12px); }
+.tron-fullscreen button { width: 40px; height: 36px; }
+.tron-fullscreen button[data-pip="play"] { width: 58px; }
+.tron-fullscreen [data-pip="volume"] { flex-basis: 104px; }
+.tron-fullscreen.tron-pip-lyrics-mode {
+  grid-template-rows: auto minmax(56px, .7fr) minmax(128px, 1fr) auto;
+}
+.tron-fullscreen.tron-pip-lyrics-mode .tron-pip-visual { display: block; }
+.tron-fullscreen-lyrics {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--grid-edge-hi, #385768);
+  background:
+    repeating-linear-gradient(0deg, #0002 0 1px, transparent 1px 4px),
+    linear-gradient(135deg,
+      color-mix(in srgb, var(--spice-main, #080e14) 90%, transparent),
+      color-mix(in srgb, var(--spice-card, #13232d) 84%, transparent));
+  box-shadow: inset 0 0 24px #0006;
+  color: var(--pip-accent);
+  font: 500 clamp(14px, 1.5vw, 19px)/1.5 var(--tron-mono, Consolas, monospace);
+}
+.tron-fullscreen-lyrics-toolbar {
+  display: grid;
+  gap: 8px;
+  padding: clamp(9px, 1.25vw, 18px);
+  border-bottom: 1px solid var(--grid-edge-hi, #385768);
+  background: rgba(var(--grid-rgb, 112,232,255), .055);
+}
+.tron-fullscreen-lyrics-heading,
+.tron-fullscreen-lyrics-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.tron-fullscreen-lyrics-heading {
+  justify-content: space-between;
+  gap: 4px 12px;
+  font: 700 11px/1.4 var(--tron-mono, Consolas, monospace);
+  letter-spacing: .13em;
+}
+.tron-fullscreen-lyrics-controls { gap: 6px; }
+.tron-fullscreen-lyrics-controls button {
+  width: auto;
+  min-height: 32px;
+  height: auto;
+  padding: 6px clamp(8px, 1.1vw, 14px);
+  color: var(--spice-text, #dcf9ff);
+  font: 600 13px/1.2 var(--tron-mono, Consolas, monospace);
+  white-space: nowrap;
+}
+.tron-fullscreen-lyrics-controls button:disabled {
+  opacity: .45;
+  cursor: default;
+}
+.tron-fullscreen-lyrics-controls button[aria-pressed="true"] {
+  color: var(--pip-accent);
+  background: rgba(var(--grid-rgb, 112,232,255), .15);
+}
+.tron-fullscreen-lyrics-controls output {
+  min-width: 7ch;
+  font: 700 11px/1.4 var(--tron-mono, Consolas, monospace);
+  text-align: center;
+  white-space: nowrap;
+}
+.tron-fullscreen .tron-pip-lyrics {
+  padding: clamp(8px, 1.5vw, 18px);
+  border: 0;
+  background: transparent;
+}
+.tron-fullscreen .tron-pip-lyric {
+  padding: .35em .6em;
+  font: 500 clamp(15px, 2vw, 28px)/1.5 var(--tron-mono, Consolas, monospace);
+}
+.tron-fullscreen .tron-pip-lyric[aria-current="true"] {
+  color: var(--pip-accent);
+  text-shadow: 0 0 10px rgba(var(--grid-rgb, 112,232,255), .55);
+}
+.tron-terminal-pending { visibility: hidden; }
+.tron-pip-player .tron-pip-lyric[aria-current="true"]:not(.tron-terminal-typing)::after,
+.tron-pip-player .tron-terminal-typed::after {
+  content: "";
+  position: absolute;
+  width: .5em;
+  height: .95em;
+  margin: .25em 0 0 .12em;
+  background: currentColor;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .tron-pip-player .tron-pip-lyric[aria-current="true"]:not(.tron-terminal-typing)::after {
+    animation: tron-terminal-cursor 950ms steps(1) infinite;
+  }
+}
+@keyframes tron-terminal-cursor {
+  50% { opacity: 0; }
+}
+@media (min-width: 760px) and (min-aspect-ratio: 4/3) {
+  .tron-pip-player.tron-fullscreen.tron-pip-lyrics-mode {
+    grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+    grid-template-rows: auto minmax(128px, 1fr) auto;
+    grid-template-areas: "header header" "disc lyrics" "disc playback";
+    column-gap: clamp(24px, 5vw, 76px);
+  }
+  .tron-fullscreen-lyrics { grid-area: lyrics; }
+  .tron-pip-player.tron-fullscreen:not(.tron-pip-lyrics-mode) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: auto minmax(min-content, 1fr);
+    grid-template-areas: "header header" "disc playback";
+    column-gap: clamp(24px, 5vw, 76px);
+  }
+  .tron-fullscreen .tron-pip-header { grid-area: header; }
+  .tron-fullscreen .tron-pip-visual { grid-area: disc; }
+  .tron-fullscreen .tron-pip-playback {
+    grid-area: playback;
+    align-self: center;
+  }
+  .tron-fullscreen .tron-pip-controls { justify-content: flex-start; }
 }`;
         const themeTokens = [
             "--spice-main",
@@ -2747,6 +3216,7 @@ body.tron-idle .tron-shared-disc {
             "--grid-light",
             "--grid-edge-hi",
             "--grid-rgb",
+            "--grid-rgb2",
             "--tron-display",
             "--tron-body",
             "--tron-mono"
@@ -2755,7 +3225,7 @@ body.tron-idle .tron-shared-disc {
         let opening = false;
 
         function syncButton(open) {
-            const button = Nt('[data-act="pip"]');
+            const button = Nt(fullscreen ? '[data-native="full"]' : '[data-act="pip"]');
             button.classList.toggle("on", open);
             button.setAttribute("aria-pressed", String(open));
         }
@@ -2765,35 +3235,58 @@ body.tron-idle .tron-shared-disc {
             const current = view;
             view = null;
             clearInterval(current.timer);
+            current.stopLyricTyping?.();
             current.panel.remove();
             current.style.remove();
             syncButton(false);
             if (!windowAlreadyClosing) current.pipWindow?.close();
+            if (!i && fullscreen) current.trigger?.focus({ preventScroll: true });
         }
 
-        function mount(pipWindow) {
+        function mount(pipWindow, trigger) {
             const doc = pipWindow?.document || document;
             const panel = doc.createElement("section");
-            panel.className = pipWindow
-                ? "tron-pip-player tron-pip-window"
-                : "tron-pip-player tron-pip-inline";
-            panel.setAttribute("aria-label", "Miniplayer The Grid");
+            panel.className = "tron-pip-player " + (
+                fullscreen ? "tron-fullscreen" : pipWindow ? "tron-pip-window" : "tron-pip-inline"
+            );
+            panel.setAttribute("aria-label", fullscreen ? "The Grid em tela cheia" : "Miniplayer The Grid");
+            if (fullscreen) {
+                panel.setAttribute("role", "dialog");
+                panel.setAttribute("aria-modal", "true");
+            }
             panel.innerHTML =
+                renderArenaBackdrop(surface) +
                 '<header class="tron-pip-header"><span>THE GRID</span>' +
                 Dt(
-                    'data-pip="lyrics" aria-pressed="false" aria-controls="tron-pip-lyrics"',
+                    `data-pip="lyrics" aria-pressed="false" aria-controls="${lyricsId}"`,
                     Rt.lyrics,
                     "Letras"
                 ) +
-                Dt('data-pip="close"', "×", "Fechar miniplayer") +
+                Dt('data-pip="close"', "×", fullscreen ? "Sair da tela cheia" : "Fechar miniplayer") +
                 "</header>" +
                 '<div class="tron-pip-visual"><div class="tron-pip-disc">' +
-                renderIdentityDisc("pip") +
+                renderIdentityDisc(surface) +
                 '<img class="tron-pip-art" alt="" hidden></div></div>' +
-                '<div id="tron-pip-lyrics" class="tron-pip-lyrics" role="region" aria-label="Letra da faixa" tabindex="0" hidden></div>' +
+                (fullscreen
+                    ? '<section class="tron-fullscreen-lyrics" hidden>' +
+                        '<header class="tron-fullscreen-lyrics-toolbar">' +
+                        '<div class="tron-fullscreen-lyrics-heading"><span>LYRIC TRANSMISSION</span>' +
+                        '<span data-lyric-source role="status"></span></div>' +
+                        '<div class="tron-fullscreen-lyrics-controls">' +
+                        Dt('data-lyric-action="minus" disabled', "−250 ms", "Atrasar a letra em 250 milissegundos") +
+                        '<output aria-label="Ajuste da letra">0 ms</output>' +
+                        Dt('data-lyric-action="plus" disabled', "+250 ms", "Adiantar a letra em 250 milissegundos") +
+                        Dt('data-lyric-action="reset" disabled', "RESET", "Zerar ajuste da letra") +
+                        Dt('data-lyric-action="auto" aria-pressed="true"', "AUTO", "Acompanhar a linha da letra") +
+                        Dt('data-lyric-action="retry" disabled', "RETRY", "Recarregar a letra") +
+                        "</div></header>"
+                    : "") +
+                `<div id="${lyricsId}" class="tron-pip-lyrics" role="region" aria-label="Letra da faixa" tabindex="0"${fullscreen ? "" : " hidden"}></div>` +
+                (fullscreen ? "</section>" : "") +
+                '<div class="tron-pip-playback">' +
                 '<div class="tron-pip-details"><strong><a class="tron-playback-link"></a></strong><span></span></div>' +
                 '<div class="tron-pip-progress"><span data-pip="elapsed">0:00</span>' +
-                '<input type="range" data-pip="seek" aria-label="Posição da faixa" min="0" max="0" value="0">' +
+                renderLightCycleSeek(surface) +
                 '<span data-pip="duration">0:00</span></div>' +
                 '<div class="tron-pip-controls">' +
                 Dt('data-pip="mute"', Rt.vol, "Silenciar") +
@@ -2805,18 +3298,24 @@ body.tron-idle .tron-shared-disc {
                 Dt('data-pip="prev"', Rt.prev, "Faixa anterior") +
                 Dt('data-pip="play"', Rt.play, "Reproduzir") +
                 Dt('data-pip="next"', Rt.next, "Próxima faixa") +
-                '<input type="range" data-pip="volume" aria-label="Volume" min="0" max="1" step=".01" value="0"></div>';
+                (fullscreen
+                    ? ""
+                    : Dt('data-pip="repeat" aria-pressed="false"', Rt.repeat, "Repetição desativada")) +
+                '<input type="range" data-pip="volume" aria-label="Volume" min="0" max="1" step=".01" value="0"></div></div>';
             const style = doc.createElement("style");
             const fontImport =
                 '@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap");\n';
-            style.textContent = pipWindow ? fontImport + identityDiscStyles + styles : styles;
+            style.textContent = pipWindow
+                ? fontImport + backdropStyles + identityDiscStyles + lightCycleStyles + styles
+                : styles;
             doc.head.append(style);
             if (pipWindow) {
                 doc.title = "The Grid · Miniplayer";
+                doc.documentElement.style.overflow = "hidden";
                 doc.body.style.margin = "0";
             }
             doc.body.append(panel);
-            view = { panel, style, pipWindow };
+            view = { panel, style, pipWindow, trigger, enteredFullscreen: false };
             syncButton(true);
 
             const find = (selector) => panel.querySelector(selector);
@@ -2829,26 +3328,49 @@ body.tron-idle .tron-shared-disc {
             const play = find('[data-pip="play"]');
             const mute = find('[data-pip="mute"]');
             const shuffleButton = find('[data-pip="shuffle"]');
-            const seek = find('[data-pip="seek"]');
+            const repeatButton = find('[data-pip="repeat"]');
+            const repeatLabels = ["Repetição desativada", "Repetir fila", "Repetir faixa"];
             const volume = find('[data-pip="volume"]');
-            const elapsed = find('[data-pip="elapsed"]');
-            const duration = find('[data-pip="duration"]');
-            const setText = (element, text) => {
-                if (element.textContent !== text) element.textContent = text;
-            };
+            const syncPipSeek = bindLightCycleSeek(
+                find(".tron-seek"),
+                find('[data-pip="elapsed"]'),
+                find('[data-pip="duration"]')
+            );
             let scheme = null,
                 coverUrl,
                 playing,
-                muted,
-                seeking = false;
+                muted;
 
             const lyricsButton = find('[data-pip="lyrics"]');
             const lyrics = find(".tron-pip-lyrics");
+            const lyricsPanel = fullscreen ? find(".tron-fullscreen-lyrics") : lyrics;
+            const lyricsToolbar = find(".tron-fullscreen-lyrics-toolbar");
+            let lyricOffset = 0;
+            let followLyrics = true;
             let lyricsOpen = false,
                 lyricsUri = null,
                 lyricsRequest = 0,
                 lyricData = null,
-                activeLyric = -1;
+                activeLyric = -1,
+                stopLyricTyping = null;
+
+            function setLyricsSource(source) {
+                if (!lyricsToolbar) return;
+                updateText(lyricsToolbar.querySelector("[data-lyric-source]"), source);
+                for (const button of lyricsToolbar.querySelectorAll('[data-lyric-action="minus"], [data-lyric-action="plus"], [data-lyric-action="reset"]')) {
+                    button.disabled = !lyricData?.synced;
+                }
+                lyricsToolbar.querySelector('[data-lyric-action="retry"]').disabled =
+                    source === "CONNECTING" || !lyricsUri;
+            }
+
+            function setLyricOffset(offset) {
+                lyricOffset = offset;
+                if (lyricsToolbar) {
+                    const prefix = offset > 0 ? "+" : "";
+                    updateText(lyricsToolbar.querySelector("output"), prefix + offset + " ms");
+                }
+            }
 
             function showLyricStatus(message) {
                 const status = doc.createElement("p");
@@ -2857,28 +3379,85 @@ body.tron-idle .tron-shared-disc {
                 lyrics.replaceChildren(status);
             }
 
+            function typeTerminalLyric(row, duration) {
+                const text = row.textContent;
+                const letters = Array.from(text);
+                const typingTime = Math.min(1050, letters.length * 32, duration);
+                if (typingTime < 90) return;
+
+                const typed = doc.createElement("span");
+                typed.className = "tron-terminal-typed";
+                typed.setAttribute("aria-hidden", "true");
+                const pending = doc.createElement("span");
+                pending.className = "tron-terminal-pending";
+                pending.setAttribute("aria-hidden", "true");
+                pending.textContent = text;
+                row.setAttribute("aria-label", text);
+                row.classList.add("tron-terminal-typing");
+                row.replaceChildren(typed, pending);
+
+                let frame = 0;
+                let lastCount = 0;
+                const start = performance.now();
+                stopLyricTyping = () => {
+                    cancelAnimationFrame(frame);
+                    row.textContent = text;
+                    row.removeAttribute("aria-label");
+                    row.classList.remove("tron-terminal-typing");
+                    stopLyricTyping = null;
+                };
+
+                function step(now) {
+                    const count = Math.floor((now - start) / typingTime * letters.length);
+                    if (count >= letters.length || H.matches) {
+                        stopLyricTyping();
+                        return;
+                    }
+                    if (count > lastCount) {
+                        typed.textContent = letters.slice(0, count).join("");
+                        pending.textContent = letters.slice(count).join("");
+                        lastCount = count;
+                    }
+                    frame = requestAnimationFrame(step);
+                }
+                frame = requestAnimationFrame(step);
+            }
+
+            function centerActiveLyric(smooth = true) {
+                const line = lyrics.children[activeLyric];
+                if (!line || !followLyrics) return;
+                lyrics.scrollTo({
+                    top: line.offsetTop - (lyrics.clientHeight - line.offsetHeight) / 2,
+                    behavior: smooth && !H.matches ? "smooth" : "instant"
+                });
+            }
+
             function highlightLyric(progress, smooth = true) {
                 if (!lyricData?.synced) return;
-                const next = lastStartedIndex(lyricData.lines, progress);
+                const lyricPosition = progress + lyricOffset;
+                const next = lastStartedIndex(lyricData.lines, lyricPosition);
                 if (next === activeLyric) return;
+                stopLyricTyping?.();
                 lyrics.children[activeLyric]?.removeAttribute("aria-current");
                 activeLyric = next;
                 const line = lyrics.children[next];
                 if (!line) return;
                 line.setAttribute("aria-current", "true");
-                lyrics.scrollTo({
-                    top:
-                        line.offsetTop -
-                        (lyrics.clientHeight - line.offsetHeight) / 2,
-                    behavior: smooth && !H.matches ? "smooth" : "instant"
-                });
+                if (!H.matches) {
+                    const nextStart = lyricData.lines[next + 1]?.start ?? Infinity;
+                    typeTerminalLyric(line, nextStart - lyricPosition);
+                }
+                centerActiveLyric(smooth);
             }
 
-            async function updatePipLyrics(uri) {
+            async function updatePipLyrics(uri, force = false) {
                 lyricsUri = uri;
                 const request = ++lyricsRequest;
+                stopLyricTyping?.();
                 lyricData = null;
                 activeLyric = -1;
+                setLyricOffset(0);
+                setLyricsSource(uri ? "CONNECTING" : "OFFLINE");
                 showLyricStatus(
                     uri
                         ? "Carregando letra…"
@@ -2886,7 +3465,7 @@ body.tron-idle .tron-shared-disc {
                 );
                 if (!uri) return;
                 try {
-                    const data = await getTrackLyrics(uri);
+                    const data = await getTrackLyrics(uri, force);
                     if (
                         !lyricsOpen ||
                         !panel.isConnected ||
@@ -2894,12 +3473,12 @@ body.tron-idle .tron-shared-disc {
                     )
                         return;
                     if (!data) {
-                        showLyricStatus(
-                            "O Spotify não tem a letra desta faixa."
-                        );
+                        setLyricsSource("NO SIGNAL");
+                        showLyricStatus("O Spotify não tem a letra desta faixa.");
                         return;
                     }
                     lyricData = data;
+                    setLyricsSource(data.synced ? "LINE SYNC" : "STATIC");
                     const rows = doc.createDocumentFragment();
                     for (const [index, line] of data.lines.entries()) {
                         const row = doc.createElement(
@@ -2922,6 +3501,7 @@ body.tron-idle .tron-shared-disc {
                         panel.isConnected &&
                         request === lyricsRequest
                     ) {
+                        setLyricsSource("NO SIGNAL");
                         showLyricStatus("Não foi possível carregar a letra.");
                     }
                 }
@@ -2929,20 +3509,47 @@ body.tron-idle .tron-shared-disc {
 
             function toggleLyrics() {
                 lyricsOpen = !lyricsOpen;
+                stopLyricTyping?.();
                 lyricsRequest++;
                 lyricsUri = null;
                 lyricData = null;
                 lyricsButton.setAttribute("aria-pressed", String(lyricsOpen));
                 panel.classList.toggle("tron-pip-lyrics-mode", lyricsOpen);
-                lyrics.hidden = !lyricsOpen;
+                lyricsPanel.hidden = !lyricsOpen;
                 refresh();
             }
 
             lyrics.addEventListener("click", (event) => {
                 const row = event.target.closest("[data-lyric-index]");
                 const line = row && lyricData?.lines[row.dataset.lyricIndex];
-                if (lyricData?.synced && line) ne().seek?.(line.start);
+                if (lyricData?.synced && line) ne().seek?.(Math.max(0, line.start - lyricOffset));
             });
+
+            if (lyricsToolbar) {
+                const autoButton = lyricsToolbar.querySelector('[data-lyric-action="auto"]');
+                function setLyricFollow(follow) {
+                    followLyrics = follow;
+                    autoButton.setAttribute("aria-pressed", String(follow));
+                    if (follow) centerActiveLyric();
+                }
+                function stopFollowingLyrics() {
+                    if (lyricData?.synced && followLyrics) setLyricFollow(false);
+                }
+                lyrics.addEventListener("wheel", stopFollowingLyrics, { passive: true });
+                lyrics.addEventListener("touchmove", stopFollowingLyrics, { passive: true });
+                lyricsToolbar.addEventListener("click", (event) => {
+                    const action = event.target.closest("button:enabled")?.dataset.lyricAction;
+                    if (action === "auto") {
+                        setLyricFollow(!followLyrics);
+                    } else if (action === "retry" && lyricsUri) {
+                        updatePipLyrics(lyricsUri, true);
+                    } else if (lyricData?.synced && ["minus", "plus", "reset"].includes(action)) {
+                        const offsets = { minus: lyricOffset - 250, plus: lyricOffset + 250, reset: 0 };
+                        setLyricOffset(offsets[action]);
+                        highlightLyric(Number(ne().getProgress?.()) || 0, false);
+                    }
+                });
+            }
 
             function refresh() {
                 const root = document.documentElement;
@@ -2970,20 +3577,23 @@ body.tron-idle .tron-shared-disc {
                 updatePipLinks(item);
                 const player = ne();
                 syncShuffleButton(shuffleButton, currentShuffleMode(player));
+                if (repeatButton) {
+                    const mode = Number(player.getRepeat?.()) || 0;
+                    if (repeatButton.dataset.mode !== String(mode)) {
+                        const label = repeatLabels[mode] || repeatLabels[0];
+                        repeatButton.dataset.mode = String(mode);
+                        repeatButton.title = label;
+                        repeatButton.setAttribute("aria-label", label);
+                        repeatButton.setAttribute("aria-pressed", String(mode > 0));
+                    }
+                }
                 const position = Number(player.getProgress?.()) || 0;
                 if (lyricsOpen) {
                     const uri = item?.uri || metadata.uri || "";
                     if (uri !== lyricsUri) updatePipLyrics(uri);
                     highlightLyric(position);
                 }
-                const length = Number(player.getDuration?.()) || 0;
-                seek.max = String(length);
-                seek.disabled = !length;
-                if (!seeking) {
-                    seek.value = String(position);
-                    setText(elapsed, Kt(position));
-                }
-                setText(duration, Kt(length));
+                syncPipSeek(position, Number(player.getDuration?.()) || 0);
                 const level = d(Number(player.getVolume?.()) || 0, 0, 1);
                 if (!volume.matches(":active")) volume.value = String(level);
                 if (muted !== (level === 0)) {
@@ -3006,35 +3616,35 @@ body.tron-idle .tron-shared-disc {
                 }
             }
 
-            panel.addEventListener("click", openPlaybackLink);
+            panel.addEventListener("click", (event) => {
+                if (openPlaybackLink(event) && fullscreen) close();
+            });
             panel.addEventListener("click", (event) => {
                 const action = event.target.closest("button")?.dataset.pip;
                 if (action === "close") close();
                 else if (action === "lyrics") toggleLyrics();
                 else if (
-                    ["mute", "shuffle", "prev", "play", "next"].includes(action)
+                    ["mute", "shuffle", "prev", "play", "next", "repeat"].includes(action)
                 )
                     ae[action]();
             });
             panel.addEventListener("keydown", (event) => {
                 if (event.key === "Escape") {
                     event.preventDefault();
+                    event.stopPropagation();
                     close();
                 }
+                if (fullscreen && event.key === "Tab") {
+                    const focusable = [...panel.querySelectorAll('button:enabled, input:enabled, a[href], [tabindex="0"]')]
+                        .filter((element) => element.getClientRects().length);
+                    const first = focusable[0];
+                    const last = focusable.at(-1);
+                    if (event.shiftKey ? doc.activeElement === first : doc.activeElement === last) {
+                        event.preventDefault();
+                        (event.shiftKey ? last : first)?.focus();
+                    }
+                }
             });
-            seek.addEventListener("input", () => {
-                seeking = true;
-                setText(elapsed, Kt(seek.value));
-            });
-            seek.addEventListener("change", () => {
-                ne().seek?.(Number(seek.value));
-                seeking = false;
-            });
-            for (const event of ["blur", "pointercancel"]) {
-                seek.addEventListener(event, () => {
-                    seeking = false;
-                });
-            }
             volume.addEventListener("input", () =>
                 ne().setVolume?.(Number(volume.value))
             );
@@ -3045,16 +3655,32 @@ body.tron-idle .tron-shared-disc {
                 },
                 { once: true }
             );
+            view.stopLyricTyping = () => stopLyricTyping?.();
             view.timer = setInterval(refresh, 250);
-            refresh();
+            if (fullscreen) toggleLyrics();
+            else refresh();
+            return panel;
         }
 
-        async function toggle() {
+        async function toggle(trigger) {
             if (view) {
                 close();
                 return;
             }
-            if (opening) return;
+            if (opening || i) return;
+            if (fullscreen) {
+                const panel = mount(null, trigger);
+                const closeButton = panel.querySelector('[data-pip="close"]');
+                closeButton.focus();
+                try {
+                    await panel.requestFullscreen?.();
+                    if (panel.isConnected) closeButton.focus();
+                } catch (error) {
+                    // The panel still covers the Spotify window if native fullscreen is unavailable.
+                    console.debug("TRON fullscreen", error);
+                }
+                return;
+            }
             opening = true;
             let pipWindow;
             try {
@@ -3076,7 +3702,14 @@ body.tron-idle .tron-shared-disc {
             }
         }
 
-        const nativeSelector = NATIVE.pip.join(", ");
+        if (fullscreen) {
+            h(document, "fullscreenchange", () => {
+                if (!view) return;
+                if (document.fullscreenElement === view.panel) view.enteredFullscreen = true;
+                else if (view.enteredFullscreen) close();
+            });
+        }
+        const nativeSelector = NATIVE[fullscreen ? "full" : "pip"].join(", ");
         h(
             document,
             "click",
@@ -3090,7 +3723,7 @@ body.tron-idle .tron-shared-disc {
                     return;
                 event.preventDefault();
                 event.stopImmediatePropagation();
-                toggle();
+                toggle(button.closest("button") || button);
             },
             true
         );
@@ -3098,7 +3731,8 @@ body.tron-idle .tron-shared-disc {
         return { toggle };
     }
 
-    const pictureInPicture = createPictureInPicture();
+    const pictureInPicture = createPlaybackView();
+    const fullscreenPlayer = createPlaybackView(true);
 
     function createLyricsScreen() {
         const panel = document.createElement("section");
@@ -3136,10 +3770,6 @@ body.tron-idle .tron-shared-disc {
         let lines = [];
         let synced = false;
         let active = -1;
-
-        function updateText(element, text) {
-            if (element.textContent !== text) element.textContent = text;
-        }
 
         function centerActiveLine(behavior = "smooth") {
             const line = list.children[active];
@@ -3446,7 +4076,7 @@ body.tron-idle .tron-shared-disc {
     function $e() {
         if (i) return;
         Ue();
-        dt();
+        mountWindowBackdrop();
         Mt();
         if (!document.body.classList.contains("tron-no-bar")) We();
     }
@@ -3504,8 +4134,8 @@ body.tron-idle .tron-shared-disc {
             to = t;
         }
         if (B() && CONFIG.pulse) {
-            x(st, 0.72 + 0.28 * S.beat);
-            x(lt, 0.82 + 0.18 * S.bar);
+            x(cityLights, 0.72 + 0.28 * S.beat);
+            x(cityHaze, 0.82 + 0.18 * S.bar);
             x(_t, S.beat * 0.9);
         }
         if (trackQuality) {
@@ -3650,10 +4280,10 @@ body.tron-idle .tron-shared-disc {
         m.set("fx", t);
         document.body.classList.toggle("tron-fx-off", !t);
         if (t) {
-            dt();
-            document.body.classList.add("tron-js");
+            mountWindowBackdrop();
         } else {
-            document.body.classList.remove("tron-js");
+            x(cityLights, 1);
+            x(cityHaze, 1);
             qe();
             j.clearRect(0, 0, Z, tt);
         }
@@ -3680,12 +4310,12 @@ body.tron-idle .tron-shared-disc {
         }
         $.remove();
         Ot.remove();
-        nt?.remove();
-        at?.disconnect();
+        cityBackdrop?.remove();
+        canvasViewObserver?.disconnect();
         document.querySelectorAll(".tron-runner").forEach((t) => t.remove());
         a(".Root__top-container")?.style.removeProperty("grid-template-rows");
         document.body.classList.remove(
-            "tron-js",
+            "tron-has-backdrop",
             "tron-fx-off",
             "tron-ambient",
             "tron-derezz",
@@ -3717,10 +4347,10 @@ body.tron-idle .tron-shared-disc {
             return;
         }
         W();
-        const discStyles = document.createElement("style");
-        discStyles.textContent = identityDiscStyles;
-        document.head.append(discStyles);
-        n.push(() => discStyles.remove());
+        const sharedStyles = document.createElement("style");
+        sharedStyles.textContent = backdropStyles + identityDiscStyles + lightCycleStyles;
+        document.head.append(sharedStyles);
+        n.push(() => sharedStyles.remove());
         document.body.prepend($);
         document.body.append(Ot);
         updateHudPosition();
@@ -3735,7 +4365,7 @@ body.tron-idle .tron-shared-disc {
         try {
             k(C, true);
             jt();
-            dt();
+            mountWindowBackdrop();
             Mt();
             F();
             rt(true);
