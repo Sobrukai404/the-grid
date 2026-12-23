@@ -1753,71 +1753,24 @@ body.tron-fx-off #tron-fx {
   flex: none;
   width: 100px;
   height: 100px;
-  border-radius: 50%;
-  padding: 6px;
-  background: radial-gradient(
-    circle,
-    #000 40%,
-    var(--spice-card) 60%,
-    #000 75%
-  );
-  border: 1px solid var(--grid-light);
-  box-shadow:
-    0 0 22px rgba(var(--grid-rgb), 0.5),
-    inset 0 0 9px #000;
 }
 
 .tron-rotor {
   position: relative;
   width: 100%;
   height: 100%;
-  border-radius: 50%;
   display: grid;
   place-items: center;
-  background: repeating-conic-gradient(
-    from 0deg,
-    var(--grid-light) 0 12deg,
-    #081016 12deg 45deg
-  );
-  box-shadow: inset 0 0 0 5px #070b10;
-  animation: tron-spin 12s linear infinite paused;
+  /* Fit the SVG rim and cover together inside the 100px player slot. */
+  scale: calc(100 / 97.4);
 }
 
-.tron-rotor::before {
-  content: "";
-  position: absolute;
-  inset: 12%;
-  border: 2px solid var(--grid-light);
-  border-radius: 50%;
-  background: var(--spice-main);
-  box-shadow: 0 0 9px var(--grid-light);
+:is([data-tron-disc-scheme="flynn"], [data-tron-disc-scheme="quorra"]) .tron-rotor {
+  scale: calc(100 / 95.525);
 }
 
 .tron-rotor img {
   position: relative;
-  width: 62%;
-  height: 62%;
-  border-radius: 50%;
-  object-fit: cover;
-  box-shadow: 0 0 0 2px #000;
-}
-
-.tron-playing .tron-rotor {
-  animation-play-state: running;
-}
-
-/* Ares uses the triangular SVG as the entire HUD frame. */
-[data-tron-disc-scheme="ares"] #tron-hud :is(.tron-disc, .tron-rotor) {
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: none;
-  box-shadow: none;
-}
-
-[data-tron-disc-scheme="ares"] #tron-hud .tron-rotor::before,
-[data-tron-disc-scheme="ares"] #tron-hud .tron-rotor::after {
-  content: none;
 }
 
 .tron-info {
