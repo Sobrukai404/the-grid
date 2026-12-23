@@ -2033,21 +2033,28 @@ ${Object.keys(o)
     })
     .join("\n")}
 
-.tron-disc {
+/* Marketplace can append an older user.css after the SVG styles. */
+#tron-hud .tron-disc,
+#tron-hud .tron-rotor {
   padding: 0;
   border: 0;
+  border-radius: 0;
   background: none;
   box-shadow: none;
 }
 
-.tron-rotor {
-  background: none;
-  box-shadow: none;
-  animation: none !important;
+#tron-hud .tron-rotor {
+  animation: none;
   isolation: isolate;
+  /* Scale the cover and rim together, compensating for the SVG margins. */
+  scale: calc(100 / 97.4);
 }
 
-.tron-rotor::before {
+:is([data-tron-disc-scheme="flynn"], [data-tron-disc-scheme="quorra"]) #tron-hud .tron-rotor {
+  scale: calc(100 / 95.525);
+}
+
+#tron-hud .tron-rotor::before {
   content: none;
 }
 
@@ -2082,7 +2089,7 @@ ${Object.keys(o)
   --tron-disc-art-inset: calc((100% - var(--tron-disc-art-size)) / 2);
 }
 
-.tron-rotor img,
+#tron-hud .tron-rotor img,
 .tron-npv-disc > .tron-npv-art,
 .tron-pip-disc > .tron-pip-art {
   width: var(--tron-disc-art-size);

@@ -1761,12 +1761,6 @@ body.tron-fx-off #tron-fx {
   height: 100%;
   display: grid;
   place-items: center;
-  /* Fit the SVG rim and cover together inside the 100px player slot. */
-  scale: calc(100 / 97.4);
-}
-
-:is([data-tron-disc-scheme="flynn"], [data-tron-disc-scheme="quorra"]) .tron-rotor {
-  scale: calc(100 / 95.525);
 }
 
 .tron-rotor img {
